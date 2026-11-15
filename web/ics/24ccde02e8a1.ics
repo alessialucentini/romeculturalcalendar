@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:24ccde02e8a1@linceo
+DTSTAMP:20261115T100949Z
+DTSTART:20261206T190000Z
+DTEND:20261206T210000Z
+SUMMARY:Macy Gray – “The Trouble With The Truth Tour”
+LOCATION:Auditorium Parco della Musica · Sala Sinopoli\, Viale Pietro de
+  Coubertin 30\, Roma
+DESCRIPTION:Pop/Rock\n\nInfo: https://www.auditorium.com/it/event/macy-gr
+ ay-the-trouble-with-the-truth-tour/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/macy-gray-the-trouble-with-the-tr
+ uth-tour/
+END:VEVENT
+END:VCALENDAR

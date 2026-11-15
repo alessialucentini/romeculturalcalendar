@@ -26,6 +26,7 @@
 ],
 "agorart - clivo rutario, 53|": null,
 "agriturismo cobragor|agriturismo cobragor, roma": null,
+"albumarte|albumarte, roma": null,
 "alcazar|alcazar, roma": [
 41.887269,
 12.4720752
@@ -41,6 +42,10 @@
 "anna marra contemporanea|anna marra contemporanea, roma": null,
 "appartamenti segreti doria pamphilj|appartamenti segreti doria pamphilj, roma": null,
 "arcade club|arcade club, roma": null,
+"arco di giano|arco di giano, roma": [
+41.8893563,
+12.4827682
+],
 "auditorium parco della musica / casa del jazz|viale pietro de coubertin 30": [
 41.93,
 12.4747
@@ -137,6 +142,7 @@
 41.8665472,
 12.478015
 ],
+"centrale preneste teatro|centrale preneste teatro, roma": null,
 "chiesa di san francesco a ripa|chiesa di san francesco a ripa, roma": [
 41.8850552,
 12.4733065
@@ -187,6 +193,10 @@
 12.4871887
 ],
 "curva pura|curva pura, roma": null,
+"defrag|defrag, roma": [
+41.9487346,
+12.5311663
+],
 "domus aurea|via della domus aurea 1": [
 41.8904857,
 12.4981453
@@ -217,6 +227,10 @@
 41.8923425,
 12.569105
 ],
+"forte trionfale|forte trionfale, roma": [
+41.936482,
+12.4343241
+],
 "francesca antonini arte contemporanea|francesca antonini arte contemporanea, roma": null,
 "frissón|frissón, roma": null,
 "fusolab|fusolab, roma": [
@@ -224,6 +238,11 @@
 12.5822329
 ],
 "g-rough|g-rough, roma": null,
+"gagosian gallery|gagosian gallery, roma": null,
+"gagosian|gagosian, roma": [
+41.9033963,
+12.4856484
+],
 "galerie rolando anselmi|galerie rolando anselmi, roma": null,
 "galleria biblioteca angelica|galleria biblioteca angelica, roma": null,
 "galleria borghese|galleria borghese, roma": [
@@ -288,9 +307,14 @@
 41.9063729,
 12.4876342
 ],
+"iuno|iuno, roma": null,
 "kina|kina, roma": [
 41.8666323,
 12.5465379
+],
+"l863|l863, roma": [
+41.8933203,
+12.4829321
 ],
 "la berta|la berta, roma": [
 41.8781845,
@@ -544,6 +568,7 @@
 "sacripante|sacripante, roma": null,
 "sala 1 - centro internazionale d'arte contemporanea|sala 1 - centro internazionale d'arte contemporanea, roma": null,
 "sala 1 – centro internazionale d’arte contemporanea|sala 1 – centro internazionale d’arte contemporanea, roma": null,
+"sala dalì|sala dalì, roma": null,
 "santedicola|santedicola, roma": null,
 "sant’andrea de scaphis|sant’andrea de scaphis, roma": null,
 "sazio celestino e casa del quartiere|roma, roma rm, italia": null,
@@ -570,6 +595,10 @@
 "spaziotempo|spaziotempo, roma": null,
 "studio 33|studio 33, roma": null,
 "studio dfb|studio dfb, roma": null,
+"studio massimo napoli|piazza adriana, 00193, roma": [
+41.9054644,
+12.4663564
+],
 "supernaturale bottega|supernaturale bottega, roma": null,
 "swan song tattoo|swan song tattoo, roma": null,
 "t293|t293, roma": [
@@ -694,8 +723,16 @@
 41.8893885,
 12.5247246
 ],
+"twm factory|twm factory, roma": [
+41.8969179,
+12.5395375
+],
 "uccelliere farnesiane sul palatino|uccelliere farnesiane sul palatino, roma": null,
 "una vetrina|una vetrina, roma": null,
+"vaccheria|vaccheria, roma": [
+42.0315878,
+12.3632054
+],
 "valentina bonomo|valentina bonomo, roma": null,
 "via brembio|via brembio, roma, rm, italia": [
 41.9949574,

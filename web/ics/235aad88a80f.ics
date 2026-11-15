@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:235aad88a80f@linceo
+DTSTAMP:20261115T100949Z
+DTSTART:20261119T180000Z
+DTEND:20261119T200000Z
+SUMMARY:Henge
+LOCATION:Monk\, Monk\, Roma
+DESCRIPTION:Tra rave e progressive rock con la pazza band inglese. In ape
+ rtura il chitarrista italiano Mark the Hammer.\n\nInfo: https://zero.eu/i
+ t/eventi/382407-henge-mark-the-hammer\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/382407-henge-mark-the-hammer,roma/
+END:VEVENT
+END:VCALENDAR

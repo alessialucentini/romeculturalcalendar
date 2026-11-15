@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a950cef7bbf0@linceo
+DTSTAMP:20261115T100949Z
+DTSTART:20261121T200000Z
+DTEND:20261121T220000Z
+SUMMARY:OKOKOK
+LOCATION:Metro Core\, Metro Core\, Roma
+DESCRIPTION:Jazz contemporaneo con Marco Cerri Ciommei al sax alto\, Giac
+ omo Ancillotto alla chitarra e Alessandra D'Alessandro alla batteria con 
+ special\n\nInfo: https://zero.eu/it/eventi/384296-okokok\,roma/\n\nDa Lin
+ ceo
+URL:https://zero.eu/it/eventi/384296-okokok,roma/
+END:VEVENT
+END:VCALENDAR

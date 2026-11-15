@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0b92997dc2df@linceo
+DTSTAMP:20261115T100949Z
+DTSTART;VALUE=DATE:20270205
+DTEND;VALUE=DATE:20270208
+SUMMARY:SERATA OMICIDIO
+LOCATION:Teatro Ghione
+DESCRIPTION:[vc_row][vc_column][vc_raw_html css=””]JTVCZXNzX2dyaWQlMj
+ BhbGlhcyUzRCUyMmdyaWQtNDQlMjIlNUQlNUIlMkZlc3NfZ3JpZCU1RA==[/vc_raw_html][
+ vc_empty_space height=”55px”][/vc_column][/vc_row][vc_row][vc_column 
+ width=”1/4″ css=”.vc_custom_1659605420797{margin-top: -8px !importa
+ nt\;}”][vc_single_image image=”16674″ img_size=”full” alignment
+ =”center” css=””][vc_empty_space height=”25px”][/vc_column][v
+ c_column w…\n\nInfo: https://www.teatroghione.it/spettacoli/serata-omic
+ idio/\n\nDa Linceo
+URL:https://www.teatroghione.it/spettacoli/serata-omicidio/
+END:VEVENT
+END:VCALENDAR

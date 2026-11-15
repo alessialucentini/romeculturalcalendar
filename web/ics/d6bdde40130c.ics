@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d6bdde40130c@linceo
+DTSTAMP:20261115T100949Z
+DTSTART:20261121T210000Z
+DTEND:20261121T230000Z
+SUMMARY:Expansion Team Soundsystem
+LOCATION:Palazzo San Lorenzo\, Palazzo San Lorenzo\, Roma
+DESCRIPTION:DJ Babu e Rakaa: un duo che fonde tradizione hip-hop e vision
+ e contemporanea con un’attitudine puramente party-rocking.\n\nInfo: htt
+ ps://zero.eu/it/eventi/382646-expansion-team-soundsystem-palazzo-san-lore
+ nzo\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/382646-expansion-team-soundsystem-palazzo-s
+ an-lorenzo,roma/
+END:VEVENT
+END:VCALENDAR

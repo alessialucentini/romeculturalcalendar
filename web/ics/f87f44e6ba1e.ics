@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f87f44e6ba1e@linceo
+DTSTAMP:20261115T100949Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261122
+SUMMARY:UN DIVANO PER DUE
+LOCATION:Teatro Tor Bella Monaca\, Teatro Tor Bella Monaca\, Roma
+DESCRIPTION:Una commedia degli equivoci\, di ribaltamenti dei ruoli\, di 
+ situazioni comiche e surreali. | SALA PICCOLA\n\nInfo: https://teatriinco
+ mune.roma.it/events/un-divano-per-due/\n\nDa Linceo
+URL:https://teatriincomune.roma.it/events/un-divano-per-due/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bb65cf49ba8c@linceo
+DTSTAMP:20261115T100949Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261121
+SUMMARY:C.A Castro Lobato & Nicolás Salgado Gómez - "Antes de la Piel"
+LOCATION:MAGMA\, MAGMA\, Roma
+DESCRIPTION:I lavori dell'artista messicano e di quello colombiano costru
+ iscono una narrazione stratificata che pone domande radicali\, riflettend
+ o criticamente sul concetto\n\nInfo: https://zero.eu/it/eventi/383990-c-a
+ -castro-lobato-nicolas-salgado-gomez-antes-de-la-piel\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/383990-c-a-castro-lobato-nicolas-salgado-go
+ mez-antes-de-la-piel,roma/
+END:VEVENT
+END:VCALENDAR

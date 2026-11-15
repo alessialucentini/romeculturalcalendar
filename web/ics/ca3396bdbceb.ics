@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ca3396bdbceb@linceo
+DTSTAMP:20261115T100949Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261123
+SUMMARY:I custodi della soglia
+LOCATION:Vaccheria\, Vaccheria\, Roma
+DESCRIPTION:Artisti\, curatori e comunità si ritrovano\, trasformando La
+  Vaccheria in uno spazio condiviso di mostra\, dialogo\, workshop e parte
+ cipazione collettiva.\n\nInfo: https://zero.eu/it/eventi/382707-i-custodi
+ -della-soglia\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/382707-i-custodi-della-soglia,roma/
+END:VEVENT
+END:VCALENDAR

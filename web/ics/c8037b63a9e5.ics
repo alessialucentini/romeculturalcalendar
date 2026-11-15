@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c8037b63a9e5@linceo
+DTSTAMP:20261115T100949Z
+DTSTART;VALUE=DATE:20260925
+DTEND;VALUE=DATE:20270111
+SUMMARY:Il barocco italiano a Dresda. Disegni architettonici dal Landesam
+ t für Denkmalpflege Sachsen
+LOCATION:Museo Napoleonico\, Museo Napoleonico\, Roma
+DESCRIPTION:Info: https://www.arte.it/calendario-arte/roma/mostra-il-baro
+ cco-italiano-a-dresda-disegni-architettonici-dal-landesamt-für-denkmalpf
+ lege-sachsen-103749\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-il-barocco-italiano-a
+ -dresda-disegni-architettonici-dal-landesamt-für-denkmalpflege-sachsen-1
+ 03749
+END:VEVENT
+END:VCALENDAR

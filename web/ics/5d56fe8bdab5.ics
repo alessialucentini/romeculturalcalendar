@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5d56fe8bdab5@linceo
+DTSTAMP:20261115T100949Z
+DTSTART:20261126T163000Z
+DTEND:20261126T183000Z
+SUMMARY:Stefano Mancuso
+LOCATION:MAXXI\, Via Guido Reni 4A\, Roma
+DESCRIPTION:evento · lectio magistralis · La città vivente. Imparare d
+ alla natura per ripensare il futuro delle città\n\nInfo: https://www.max
+ xi.art/events/lectio-magistralis-stefano-mancuso/\n\nDa Linceo
+URL:https://www.maxxi.art/events/lectio-magistralis-stefano-mancuso/
+END:VEVENT
+END:VCALENDAR

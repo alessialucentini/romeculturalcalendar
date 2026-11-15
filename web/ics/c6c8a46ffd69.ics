@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c6c8a46ffd69@linceo
+DTSTAMP:20261115T100949Z
+DTSTART:20261121T100000Z
+DTEND:20261121T120000Z
+SUMMARY:Ace In the Hole
+LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
+DESCRIPTION:Un cinico giornalista decaduto sfrutta cinicamente la tragedi
+ a di un uomo intrappolato in una grotta per creare un enorme circo mediat
+ ico e rilanciare la propria carriera\n\nInfo: https://www.cinematroisi.it
+ \n\nDa Linceo
+URL:https://www.cinematroisi.it
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6d528834f88f@linceo
+DTSTAMP:20261115T100949Z
+DTSTART;VALUE=DATE:20261105
+DTEND;VALUE=DATE:20261202
+SUMMARY:John Chamberlain & Robert Rauschenberg
+LOCATION:Gagosian\, Gagosian\, Roma
+DESCRIPTION:Tra le figure più influenti dell'arte americana del secondo 
+ dopoguerra\, Robert Rauschenberg (1925–2008) e John Chamberlain (1927
+ –20\n\nInfo: https://www.arte.it/calendario-arte/roma/mostra-john-chamb
+ erlain-robert-rauschenberg-104771\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-john-chamberlain-robe
+ rt-rauschenberg-104771
+END:VEVENT
+END:VCALENDAR

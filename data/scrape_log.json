@@ -1,5 +1,5 @@
 {
- "run": "2026-11-08T09:48:31+00:00",
+ "run": "2026-11-15T10:09:30+00:00",
  "sources": [
   {
    "source": "roma-culture-zètema-estate-romana",
@@ -10,20 +10,20 @@
   {
    "source": "roma-culture-manifestazioni",
    "url": "https://culture.roma.it/manifestazione/",
-   "status": "ok",
-   "events": 44
+   "status": "vuoto (nessun JSON-LD/ICS: serve un parser dedicato)",
+   "events": 0
   },
   {
    "source": "artribune",
    "url": "https://www.artribune.com",
-   "status": "vuoto (nessun JSON-LD/ICS: serve un parser dedicato)",
-   "events": 0
+   "status": "ok",
+   "events": 1
   },
   {
    "source": "maxxi",
    "url": "https://www.maxxi.art",
    "status": "ok",
-   "events": 46
+   "events": 38
   },
   {
    "source": "macro",
@@ -83,7 +83,7 @@
    "source": "palazzo-merulana",
    "url": "https://www.palazzomerulana.it/events/",
    "status": "ok",
-   "events": 2
+   "events": 1
   },
   {
    "source": "operativa-arte-contemporanea",
@@ -119,7 +119,7 @@
    "source": "teatro-dell-opera-di-roma",
    "url": "https://www.operaroma.it",
    "status": "ok",
-   "events": 123
+   "events": 127
   },
   {
    "source": "romaeuropa-festival",
@@ -149,13 +149,13 @@
    "source": "teatro-quirino",
    "url": "https://www.teatroquirino.it/calendario/",
    "status": "ok",
-   "events": 102
+   "events": 96
   },
   {
    "source": "teatro-biblioteca-quarticciolo",
    "url": "https://teatrobibliotecaquarticciolo.it/",
    "status": "ok",
-   "events": 17
+   "events": 14
   },
   {
    "source": "short-theatre",
@@ -167,7 +167,7 @@
    "source": "auditorium-parco-della-musica",
    "url": "https://www.auditorium.com",
    "status": "ok",
-   "events": 69
+   "events": 66
   },
   {
    "source": "accademia-nazionale-di-santa-cecilia",
@@ -185,13 +185,13 @@
    "source": "casa-del-cinema",
    "url": "https://www.casadelcinema.it/it/",
    "status": "ok",
-   "events": 7
+   "events": 5
   },
   {
    "source": "cinema-troisi",
    "url": "https://www.cinematroisi.it",
    "status": "ok",
-   "events": 68
+   "events": 180
   },
   {
    "source": "la-feltrinelli-eventi",
@@ -209,13 +209,13 @@
    "source": "arte-it",
    "url": "https://www.arte.it/calendario-arte/roma",
    "status": "ok",
-   "events": 46
+   "events": 50
   },
   {
    "source": "zero-roma",
    "url": "https://zero.eu/it/roma/eventi/",
    "status": "ok",
-   "events": 153
+   "events": 147
   },
   {
    "source": "romadiffusa",
@@ -227,7 +227,7 @@
    "source": "teatro-brancaccio",
    "url": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/",
    "status": "ok",
-   "events": 156
+   "events": 157
   },
   {
    "source": "teatro-vittoria",
@@ -238,8 +238,8 @@
   {
    "source": "teatro-ambra-jovinelli",
    "url": "https://www.ambrajovinelli.org/",
-   "status": "vuoto (nessun JSON-LD/ICS: serve un parser dedicato)",
-   "events": 0
+   "status": "ok",
+   "events": 8
   },
   {
    "source": "teatro-ghione",

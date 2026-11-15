@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b4d72e0d8a63@linceo
+DTSTAMP:20261115T100949Z
+DTSTART:20261121T225900Z
+DTEND:20261122T005900Z
+SUMMARY:2001: Odissea nello spazio
+LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
+DESCRIPTION:Un gigantesco monolite\, individuato sulla superficie lunare\
+ , trasmette dei messaggi radio in direzione del pianeta Giove. Per seguir
+ e il fascio di onde elettromagnetiche viene organizzata una spedizione ch
+ e ben presto però si trova in balia del computer che governa l'astronave
+ . La lotta avrà un solo vincitore.\n\nInfo: https://www.cinematroisi.it\
+ n\nDa Linceo
+URL:https://www.cinematroisi.it
+END:VEVENT
+END:VCALENDAR

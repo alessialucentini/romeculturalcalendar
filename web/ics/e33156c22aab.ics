@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e33156c22aab@linceo
+DTSTAMP:20261115T100949Z
+DTSTART:20261130T093000Z
+DTEND:20261130T113000Z
+SUMMARY:Pierino e il lupo
+LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia\, Viale Piet
+ ro de Coubertin 30\, Roma
+DESCRIPTION:Rassegne\n\nInfo: https://santacecilia.it/concerto/pierino-e-
+ il-lupo-2026-27/?replica=1815\n\nDa Linceo
+URL:https://santacecilia.it/concerto/pierino-e-il-lupo-2026-27/?replica=1
+ 815
+END:VEVENT
+END:VCALENDAR

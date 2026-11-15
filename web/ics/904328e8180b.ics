@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:904328e8180b@linceo
+DTSTAMP:20261115T100949Z
+DTSTART:20261118T200000Z
+DTEND:20261118T220000Z
+SUMMARY:Su:ggestiva w/ Radwan Ghazi Moumneh & Frédéric D Oberland
+LOCATION:Teatro Basilica\, Teatro Basilica\, Roma
+DESCRIPTION:Moumneh (Jerusalem In My Heart) e Oberland (Oiseaux-Tempête)
+  presentano dal vivo il loro album di debutto come duo\, fondendo un’el
+ ettronica\n\nInfo: https://zero.eu/it/eventi/383081-radwan-ghazi-moumneh-
+ frederic-d-oberland\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/383081-radwan-ghazi-moumneh-frederic-d-ober
+ land,roma/
+END:VEVENT
+END:VCALENDAR

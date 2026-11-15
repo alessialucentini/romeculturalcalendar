@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:40ceed5ad24f@linceo
+DTSTAMP:20261115T100949Z
+DTSTART:20261119T190000Z
+DTEND:20261119T210000Z
+SUMMARY:The Music of “Stranger Things” performed live by Kyle Dixon &
+  Michael Stein
+LOCATION:Auditorium Parco della Musica Ennio Morricone\, Auditorium Parco
+  della Musica Ennio Morricone\, Roma
+DESCRIPTION:I compositori e vincitori dell'Emmy Kyle Dixon e Michael Stei
+ n\, membri della band S U R V I V E\n\nInfo: https://zero.eu/it/eventi/38
+ 1229-the-music-of-stranger-things\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/381229-the-music-of-stranger-things,roma/
+END:VEVENT
+END:VCALENDAR

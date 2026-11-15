@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5def178c0b95@linceo
+DTSTAMP:20261115T100949Z
+DTSTART:20271013T190000Z
+DTEND:20271013T210000Z
+SUMMARY:Sempre In Due
+LOCATION:Teatro Brancaccio\, Via Merulana 244\, Roma
+DESCRIPTION:Benji & Fede debuttano in Sempre in due uno spettacolo intimo
+  e coinvolgente che racconta la loro evoluzione artistica e personale.\n\
+ nInfo: https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/sempre-i
+ n-due/\n\nDa Linceo
+URL:https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/sempre-in-d
+ ue/
+END:VEVENT
+END:VCALENDAR

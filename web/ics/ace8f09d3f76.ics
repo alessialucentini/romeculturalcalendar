@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ace8f09d3f76@linceo
+DTSTAMP:20261115T100949Z
+DTSTART;VALUE=DATE:20270208
+DTEND;VALUE=DATE:20270209
+SUMMARY:CRISTINA MARIANI
+LOCATION:Teatro Ghione
+DESCRIPTION:[vc_row][vc_column css=”.vc_custom_1659605420797{margin-top
+ : -8px !important\;}”] CRISTINA MARIANI Rivisto e scorretto [vc_empty_s
+ pace height=”15px”] 8 febbraio 2027 ore 20:30 [vc_empty_space height=
+ ”15px”][vc_column_text][/vc_column_text][vc_empty_space height=”15p
+ x”][/vc_column][/vc_row][vc_row css_animation=”bounceIn”][vc_column
+  css=”.vc_custom_1659605420797{margin-top: -8px !important\;}”][vc_e
+ …\n\nInfo: https://www.teatroghione.it/spettacoli/cristina-mariani/\n\n
+ Da Linceo
+URL:https://www.teatroghione.it/spettacoli/cristina-mariani/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0b72d99efd13@linceo
+DTSTAMP:20261115T100949Z
+DTSTART:20261118T180000Z
+DTEND:20261118T200000Z
+SUMMARY:Davide Sgambaro - "Isolation caved in. I adore you"
+LOCATION:IUNO\, IUNO\, Roma
+DESCRIPTION:Dopo la tappa alla Fondazione Merz di Torino\, arriva a Roma 
+ il progetto vincitore della quattordicesima edizione di "Italian Council"
+ \n\nInfo: https://zero.eu/it/eventi/384286-davide-sgambaro-isolation-cave
+ d-in-i-adore-you\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/384286-davide-sgambaro-isolation-caved-in-i
+ -adore-you,roma/
+END:VEVENT
+END:VCALENDAR

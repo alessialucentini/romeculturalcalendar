@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:afad456330ff@linceo
+DTSTAMP:20261115T100949Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261127
+SUMMARY:Francesco Villa - "Mirage Hotel"
+LOCATION:Porte Rosse\, Porte Rosse\, Roma
+DESCRIPTION:In mostra un progetto fotografico realizzato tra Dubai e gli 
+ Emirati Arabi Uniti che intreccia metaforicamente hotel e miraggi\, indag
+ ando\n\nInfo: https://zero.eu/it/eventi/383265-mirage-hotel-porte-rosse\,
+ roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/383265-mirage-hotel-porte-rosse,roma/
+END:VEVENT
+END:VCALENDAR

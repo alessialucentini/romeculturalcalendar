@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d87bf2bf620e@linceo
+DTSTAMP:20261115T100949Z
+DTSTART:20261117T170000Z
+DTEND:20261117T190000Z
+SUMMARY:Visual Economies: María Ruido
+LOCATION:IUNO\, IUNO\, Roma
+DESCRIPTION:Come contribuiscono le immagini a costruire le gerarchie soci
+ ali\, a definire le identità e a distribuire il potere? Con questa\n\nIn
+ fo: https://zero.eu/it/eventi/384284-visual-economies-maria-ruido\,roma/\
+ n\nDa Linceo
+URL:https://zero.eu/it/eventi/384284-visual-economies-maria-ruido,roma/
+END:VEVENT
+END:VCALENDAR

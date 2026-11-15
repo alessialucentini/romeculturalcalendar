@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1b0008a63ead@linceo
+DTSTAMP:20261115T100949Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261123
+SUMMARY:LA FAVOLA DELLA MANDRAGOLA
+LOCATION:Teatro Tor Bella Monaca\, Teatro Tor Bella Monaca\, Roma
+DESCRIPTION:Una Mandragola di maschere\, inganni e desideri\, dove la com
+ media dell’arte incontra la graffiante ironia di Machiavelli. | SALA GR
+ ANDE\n\nInfo: https://teatriincomune.roma.it/events/la-favola-della-mandr
+ agola/\n\nDa Linceo
+URL:https://teatriincomune.roma.it/events/la-favola-della-mandragola/
+END:VEVENT
+END:VCALENDAR

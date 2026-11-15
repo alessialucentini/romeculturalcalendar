@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:56bf6131194a@linceo
+DTSTAMP:20261115T100949Z
+DTSTART:20261220T100000Z
+DTEND:20261220T120000Z
+SUMMARY:Versi perversi
+LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
+DESCRIPTION:Premiato in vari festival internazionali e con una nomination
+  agli Oscar come migliore corto d'animazione\, giunge in Italia lo straor
+ dinario special animato "Versi x Versi" ispirato alla collezione di racco
+ nti di Roald Dahl pubblicata nel 1982\, in cui lo scrittore ripropone in 
+ chiave ironica temi e personaggi dei sei famose favole e stupisce il lett
+ ore con straordinari finali a sorpresa al posto…\n\nInfo: https://www.c
+ inematroisi.it\n\nDa Linceo
+URL:https://www.cinematroisi.it
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dae6f7f14ce4@linceo
+DTSTAMP:20261115T100949Z
+DTSTART:20261125T093000Z
+DTEND:20261125T113000Z
+SUMMARY:Conoscere per competere: l’impronta della storia nel futuro del
+ le stazioni di servizio
+LOCATION:MAXXI\, Via Guido Reni 4A\, Roma
+DESCRIPTION:evento · giornata di studi\n\nInfo: https://www.maxxi.art/ev
+ ents/conoscere-per-competere-limpronta-della-storia-nel-futuro-delle-staz
+ ioni-di-servizio/\n\nDa Linceo
+URL:https://www.maxxi.art/events/conoscere-per-competere-limpronta-della-
+ storia-nel-futuro-delle-stazioni-di-servizio/
+END:VEVENT
+END:VCALENDAR

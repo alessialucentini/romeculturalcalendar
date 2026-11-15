@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:df5e1169e42a@linceo
+DTSTAMP:20261115T100949Z
+DTSTART:20261128T173000Z
+DTEND:20261128T193000Z
+SUMMARY:Il principe e la rosa. Concerto a favore della Fondazione Di Lieg
+ ro
+LOCATION:Auditorium Parco della Musica · Sala Petrassi\, Viale Pietro de
+  Coubertin 30\, Roma
+DESCRIPTION:Info: https://www.auditorium.com/it/event/il-principe-e-la-ro
+ sa-concerto-a-favore-della-fondazione-di-liegro/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/il-principe-e-la-rosa-concerto-a-
+ favore-della-fondazione-di-liegro/
+END:VEVENT
+END:VCALENDAR

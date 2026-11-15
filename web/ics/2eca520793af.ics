@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2eca520793af@linceo
+DTSTAMP:20261115T100949Z
+DTSTART:20261121T200000Z
+DTEND:20261121T220000Z
+SUMMARY:Altro
+LOCATION:Wishlist Club\, Wishlist Club\, Roma
+DESCRIPTION:Festone autunnale con la storica band hardcore che presenta i
+ l nuovo album e poi Giovanni Pedersini\, Doglie Blu\, Guglielmo Contro\n\
+ nInfo: https://zero.eu/it/eventi/383734-altro\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/383734-altro,roma/
+END:VEVENT
+END:VCALENDAR

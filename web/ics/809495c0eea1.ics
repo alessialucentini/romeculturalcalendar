@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:809495c0eea1@linceo
+DTSTAMP:20261115T100949Z
+DTSTART:20261206T100000Z
+DTEND:20261206T120000Z
+SUMMARY:“A carte scoperte” – Incontro con Raul Cremona e Carlo Negr
+ i
+LOCATION:Auditorium Parco della Musica · Teatro Studio Borgna\, Viale Pi
+ etro de Coubertin 30\, Roma
+DESCRIPTION:Magia | Rassegne\n\nInfo: https://www.auditorium.com/it/event
+ /a-carte-scoperte-incontro-con-raul-cremona-e-carlo-negri/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/a-carte-scoperte-incontro-con-rau
+ l-cremona-e-carlo-negri/
+END:VEVENT
+END:VCALENDAR

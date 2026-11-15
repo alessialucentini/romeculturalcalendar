@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b2c537af5c93@linceo
+DTSTAMP:20261115T100949Z
+DTSTART:20261206T190000Z
+DTEND:20261206T210000Z
+SUMMARY:Il Circo delle Pulci del Professor Bustric
+LOCATION:Auditorium Parco della Musica · Teatro Studio Borgna\, Viale Pi
+ etro de Coubertin 30\, Roma
+DESCRIPTION:Magia | Rassegne\n\nInfo: https://www.auditorium.com/it/event
+ /il-circo-delle-pulci-del-professor-bustric-2/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/il-circo-delle-pulci-del-professo
+ r-bustric-2/
+END:VEVENT
+END:VCALENDAR

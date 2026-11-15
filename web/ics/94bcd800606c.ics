@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:94bcd800606c@linceo
+DTSTAMP:20261115T100949Z
+DTSTART:20261205T190000Z
+DTEND:20261205T210000Z
+SUMMARY:Philippe Manoury
+LOCATION:Auditorium Parco della Musica · Teatro Studio Borgna\, Viale Pi
+ etro de Coubertin 30\, Roma
+DESCRIPTION:Contemporanea | Festival\n\nInfo: https://www.auditorium.com/
+ it/event/festival-di-nuova-consonanza-philippe-manoury/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/festival-di-nuova-consonanza-phil
+ ippe-manoury/
+END:VEVENT
+END:VCALENDAR

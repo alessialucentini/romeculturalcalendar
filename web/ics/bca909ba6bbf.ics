@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bca909ba6bbf@linceo
+DTSTAMP:20261115T100949Z
+DTSTART:20261124T200000Z
+DTEND:20261124T220000Z
+SUMMARY:Once Upon a Time in Harlem
+LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
+DESCRIPTION:William Greaves\, pilastro del cinema indipendente americano 
+ scomparso nel 2014\, nella sua carriera ha affrontato le tematiche più d
+ isparate\, dalla vita delle comunità afroamericane all’integrazione de
+ lle minoranze di lingua spagnola\, passando per ritratti di Mohammed Ali 
+ e film sperimentali sul principio di indeterminazione di Heisenberg. Non 
+ è riuscito però a concludere quello che lui stesso con…\n\nInfo: http
+ s://www.cinematroisi.it\n\nDa Linceo
+URL:https://www.cinematroisi.it
+END:VEVENT
+END:VCALENDAR

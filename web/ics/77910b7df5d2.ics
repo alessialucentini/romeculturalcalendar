@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:77910b7df5d2@linceo
+DTSTAMP:20261115T100949Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261116
+SUMMARY:Digital Odissey
+LOCATION:TWM Factory\, TWM Factory\, Roma
+DESCRIPTION:Bluecheese Project presenta una videoinstallazione performati
+ va\, frutto anche di un percorso laboratoriale con Fabritia D'Intino e Sa
+ lvo Lombardo (CHIASMA)\, che\n\nInfo: https://zero.eu/it/eventi/383708-bl
+ uecheese-project-digital-odissey\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/383708-bluecheese-project-digital-odissey,r
+ oma/
+END:VEVENT
+END:VCALENDAR

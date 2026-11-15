@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f222278e29fd@linceo
+DTSTAMP:20261115T100949Z
+DTSTART;VALUE=DATE:20261115
+DTEND;VALUE=DATE:20261122
+SUMMARY:Yuri Casagrande Conti - "Lettere dall'aldilà"
+LOCATION:Carrozzerie_n.o.t\, Carrozzerie_n.o.t\, Roma
+DESCRIPTION:Elio non sa piangere\, non ci riesce proprio. Lui\, che ha pe
+ rso entrambi i genitori in un incidente stradale quando\n\nInfo: https://
+ zero.eu/it/eventi/382519-yuri-casagrande-conti-lettere-dallaldila\,roma/\
+ n\nDa Linceo
+URL:https://zero.eu/it/eventi/382519-yuri-casagrande-conti-lettere-dallal
+ dila,roma/
+END:VEVENT
+END:VCALENDAR

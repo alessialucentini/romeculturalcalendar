@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0f5a1ca079e2@linceo
+DTSTAMP:20261115T100949Z
+DTSTART:20261217T150000Z
+DTEND:20261217T170000Z
+SUMMARY:Dune - Parte tre
+LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
+DESCRIPTION:Paul Atreides è diventato Imperatore dell’universo. Ma il 
+ suo dominio è minacciato dai numerosi nemici e pur avendo previsto quest
+ o futuro\, Paul lo considera il meno distruttivo possibile per l’umanit
+ à. Sposato con la principessa Irulan ma innamorato di Chani\, Paul non r
+ iesce ad avere figli a causa di un complotto delle Bene Gesserit. Intanto
+  queste\, insieme alla Gilda Spaziale e ai Tleilaxu\, tra…\n\nInfo: htt
+ ps://www.cinematroisi.it\n\nDa Linceo
+URL:https://www.cinematroisi.it
+END:VEVENT
+END:VCALENDAR

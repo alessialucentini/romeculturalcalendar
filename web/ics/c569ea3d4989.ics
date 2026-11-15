@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c569ea3d4989@linceo
+DTSTAMP:20261115T100949Z
+DTSTART:20261127T210000Z
+DTEND:20261127T230000Z
+SUMMARY:The Moment
+LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
+DESCRIPTION:La popstar Charli XCX affronta la visibilità globale alla vi
+ gilia del tour di Brat\, l’album che ha acceso un incendio culturale. M
+ entre l’attenzione del pubblico si intensifica\, la fama porta pression
+ i\, dubbi e nuove sfide: restare sulla cresta dell’onda e soddisfare as
+ pettative sempre più alte.\n\nInfo: https://www.cinematroisi.it\n\nDa Li
+ nceo
+URL:https://www.cinematroisi.it
+END:VEVENT
+END:VCALENDAR
