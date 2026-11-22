@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3c8a2032f14d@linceo
+DTSTAMP:20261122T103501Z
+DTSTART:20261123T190000Z
+DTEND:20261123T210000Z
+SUMMARY:Kronos Quartet – “Steve Reich at 90”
+LOCATION:Auditorium Parco della Musica Ennio Morricone\, Auditorium Parco
+  della Musica Ennio Morricone\, Roma
+DESCRIPTION:Il quartetto d'archi contemporaneo capitanato da David Harrin
+ gton celebra i novant'anni di Steve Reich con un concerto speciale in cui
+ \n\nInfo: https://zero.eu/it/eventi/382287-kronos-quartet-steve-reich-at-
+ 90\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/382287-kronos-quartet-steve-reich-at-90,rom
+ a/
+END:VEVENT
+END:VCALENDAR

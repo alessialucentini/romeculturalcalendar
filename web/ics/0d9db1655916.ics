@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0d9db1655916@linceo
+DTSTAMP:20261122T103501Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20270301
+SUMMARY:GORDON MATTA-CLARK
+LOCATION:MAXXI\, Via Guido Reni 4A\, Roma
+DESCRIPTION:mostra · Not the Work... The Worker\n\nInfo: https://www.max
+ xi.art/events/gordon-matta-clark/\n\nDa Linceo
+URL:https://www.maxxi.art/events/gordon-matta-clark/
+END:VEVENT
+END:VCALENDAR

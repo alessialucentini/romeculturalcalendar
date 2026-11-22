@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4537b82583b0@linceo
+DTSTAMP:20261122T103501Z
+DTSTART:20261208T160000Z
+DTEND:20261208T180000Z
+SUMMARY:Flowing Chords
+LOCATION:Auditorium Parco della Musica · Cavea\, Viale Pietro de Coubert
+ in 30\, Roma
+DESCRIPTION:Pop/Rock | Rassegne\n\nInfo: https://www.auditorium.com/it/ev
+ ent/flowing-chords-2/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/flowing-chords-2/
+END:VEVENT
+END:VCALENDAR

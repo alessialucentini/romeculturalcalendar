@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d7422cc3d719@linceo
+DTSTAMP:20261122T103501Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Marea
+LOCATION:Forte Prenestino\, Forte Prenestino\, Roma
+DESCRIPTION:Al Forte una mostra che celebra i dieci anni di lotte di Non 
+ Una Di Meno. Giorni di visita 8\,\n\nInfo: https://zero.eu/it/eventi/3834
+ 19-marea\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/383419-marea,roma/
+END:VEVENT
+END:VCALENDAR

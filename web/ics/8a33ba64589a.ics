@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8a33ba64589a@linceo
+DTSTAMP:20261122T103501Z
+DTSTART:20261212T190000Z
+DTEND:20261212T210000Z
+SUMMARY:EVENTO RINVIATO – Ghemon – “La prima volta\, l’ultima vol
+ ta\, l’unica volta”
+LOCATION:Auditorium Parco della Musica · Sala Petrassi\, Viale Pietro de
+  Coubertin 30\, Roma
+DESCRIPTION:Teatro\n\nInfo: https://www.auditorium.com/it/event/ghemon-la
+ -prima-volta-lultima-volta-lunica-volta/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/ghemon-la-prima-volta-lultima-vol
+ ta-lunica-volta/
+END:VEVENT
+END:VCALENDAR

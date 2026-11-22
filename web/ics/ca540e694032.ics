@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ca540e694032@linceo
+DTSTAMP:20261122T103501Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Lavinia
+LOCATION:Villa Borghese\, Villa Borghese\, Roma
+DESCRIPTION:Nuova tappa per il progetto d’arte ideato e prodotto da Ghe
+ lla e a cura di Salvatore Lacagnina\, nato per dialogare\n\nInfo: https:/
+ /zero.eu/it/eventi/384954-lavinia-novembre-2026\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/384954-lavinia-novembre-2026,roma/
+END:VEVENT
+END:VCALENDAR

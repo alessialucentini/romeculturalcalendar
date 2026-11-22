@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d0df98960f18@linceo
+DTSTAMP:20261122T103501Z
+DTSTART:20261207T190000Z
+DTEND:20261207T210000Z
+SUMMARY:Vanni De Luca – “Prodigi”
+LOCATION:Auditorium Parco della Musica · Sala Petrassi\, Viale Pietro de
+  Coubertin 30\, Roma
+DESCRIPTION:Magia | Rassegne\n\nInfo: https://www.auditorium.com/it/event
+ /vanni-de-luca-prodigi/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/vanni-de-luca-prodigi/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:169ab343834f@linceo
+DTSTAMP:20261122T103501Z
+DTSTART:20261211T190000Z
+DTEND:20261211T210000Z
+SUMMARY:Bach: Oratorio di Natale / Enrico Onofri
+LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia\, Viale Piet
+ ro de Coubertin 30\, Roma
+DESCRIPTION:Classica | Rassegne\n\nInfo: https://santacecilia.it/concerto
+ /bach-oratorio-di-natale-enrico-onofri/?replica=1683\n\nDa Linceo
+URL:https://santacecilia.it/concerto/bach-oratorio-di-natale-enrico-onofr
+ i/?replica=1683
+END:VEVENT
+END:VCALENDAR

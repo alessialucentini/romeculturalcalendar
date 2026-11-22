@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:433bbe7b2bb4@linceo
+DTSTAMP:20261122T103501Z
+DTSTART:20261128T200000Z
+DTEND:20261128T220000Z
+SUMMARY:CasaBranca 04
+LOCATION:Brancaleone\, Brancaleone\, Roma
+DESCRIPTION:Torna il format nato dalla collaborazione tra Collective Mood
+  e il Brancalone\, per riportare a suonare artiste e artisti in\n\nInfo: 
+ https://zero.eu/it/eventi/382970-casabranca-04\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/382970-casabranca-04,roma/
+END:VEVENT
+END:VCALENDAR

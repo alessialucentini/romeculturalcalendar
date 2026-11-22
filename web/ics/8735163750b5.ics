@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8735163750b5@linceo
+DTSTAMP:20261122T103501Z
+DTSTART:20261212T190000Z
+DTEND:20261212T210000Z
+SUMMARY:Chuck Ragan
+LOCATION:Auditorium Parco della Musica · Teatro Studio Borgna\, Viale Pi
+ etro de Coubertin 30\, Roma
+DESCRIPTION:Pop/Rock\n\nInfo: https://www.auditorium.com/it/event/chuck-r
+ agan/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/chuck-ragan/
+END:VEVENT
+END:VCALENDAR

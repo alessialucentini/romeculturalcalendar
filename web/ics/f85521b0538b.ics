@@ -5,15 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:f85521b0538b@linceo
-DTSTAMP:20261115T100949Z
+DTSTAMP:20261122T103501Z
 DTSTART:20261128T100000Z
 DTEND:20261128T120000Z
 SUMMARY:SABRINA
 LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
-DESCRIPTION:LA GIOVANE FIGLIA DELL'AUTISTA DI UNA RICCHISSIMA FAMIGLIA DI
-  LONG ISLAND TORNA DA PARIGI COMPLETAMENTE TRASFORMATA E CONQUISTA IL RAM
- POLLO PLAYBOY DI CUI Ãˆ SEMPRE STATA SEGRETAMENTE INNAMORATA\, SPING\n\
- nInfo: https://www.cinematroisi.it\n\nDa Linceo
+DESCRIPTION:Nella bella residenza estiva della famiglia Larrabee\, vivono
+  anche vari domestici\, fra cui l'autista Thomas Fairchild e sua figlia S
+ abrina. Sabrina è da sempre innamorata del più giovane rampollo dei Lar
+ rabee\, David\, un donnaiolo impenitente con già tre matrimoni falliti a
+ lle spalle. Una volta arrivata a Parigi\, Sabrina impara l'arte della cuc
+ ina e quella di credere nei propri sogni\, così che qua…\n\nInfo: http
+ s://www.cinematroisi.it\n\nDa Linceo
 URL:https://www.cinematroisi.it
 END:VEVENT
 END:VCALENDAR

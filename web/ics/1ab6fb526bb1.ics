@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1ab6fb526bb1@linceo
+DTSTAMP:20261122T103501Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20270130
+SUMMARY:Ludovica Anzaldi. Manifestə
+LOCATION:AlbumArte Roma\, AlbumArte Roma\, Roma
+DESCRIPTION:Dal 18 novembre 2026 al 29 gennaio 2027 AlbumArte\, centro di
+  produzione artistica indipendente di Roma\, presenta MANIFESTƏ\, la pri
+ ma mostra personale\n\nInfo: https://www.arte.it/calendario-arte/roma/mos
+ tra-ludovica-anzaldi-manifest-104785\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-ludovica-anzaldi-mani
+ fest-104785
+END:VEVENT
+END:VCALENDAR

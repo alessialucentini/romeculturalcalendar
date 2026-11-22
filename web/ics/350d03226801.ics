@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:350d03226801@linceo
+DTSTAMP:20261122T103501Z
+DTSTART:20261122T150000Z
+DTEND:20261122T170000Z
+SUMMARY:M.E.L.D.
+LOCATION:Portale Ostiense\, Portale Ostiense\, Roma
+DESCRIPTION:L'artista Caùl presenta una performance audiovisiva live che
+  attraversa il tema dell’identità e del modo in cui prende forma nello
+ \n\nInfo: https://zero.eu/it/eventi/384180-m-e-l-d\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/384180-m-e-l-d,roma/
+END:VEVENT
+END:VCALENDAR

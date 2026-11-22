@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e4aeec6cffbf@linceo
+DTSTAMP:20261122T103501Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261123
+SUMMARY:Roma Arte in Nuvola 2026
+LOCATION:La Nuvola\, La Nuvola\, Roma
+DESCRIPTION:Dal 20 al 22 novembre la Capitale torna a essere crocevia del
+ l’arte moderna e contemporanea con la sesta edizione di Roma Arte in Nu
+ vola. L\n\nInfo: https://www.arte.it/calendario-arte/roma/mostra-roma-art
+ e-in-nuvola-2026-104579\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-roma-arte-in-nuvola-2
+ 026-104579
+END:VEVENT
+END:VCALENDAR

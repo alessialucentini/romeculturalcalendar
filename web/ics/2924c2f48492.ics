@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2924c2f48492@linceo
+DTSTAMP:20261122T103501Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261218
+SUMMARY:Celestino Ferraresi - "Fissare la malinconia della luce"
+LOCATION:MLAC - Museo Laboratorio Di Arte Contemporanea\, MLAC - Museo La
+ boratorio Di Arte Contemporanea\, Roma
+DESCRIPTION:La mostra ricorda i dieci anni dalla morte dell’artista con
+  una scelta di una trentina di dipinti\, a olio e\n\nInfo: https://zero.e
+ u/it/eventi/381323-celestino-ferraresi-fissare-la-malinconia-della-luce\,
+ roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/381323-celestino-ferraresi-fissare-la-malin
+ conia-della-luce,roma/
+END:VEVENT
+END:VCALENDAR

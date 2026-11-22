@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:16e23c25cba2@linceo
+DTSTAMP:20261122T103501Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261207
+SUMMARY:Oltremare. Geografie Astratte
+LOCATION:Studio Quipu\, Studio Quipu\, Roma
+DESCRIPTION:La mostra presenta le serie pittoriche di Carlos Atoche "Acqu
+ ari Metropolitani" e "Cenizas Culturales"\, dove la città\, la memoria e
+ \n\nInfo: https://zero.eu/it/eventi/384520-oltremare-geografie-astratte\,
+ roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/384520-oltremare-geografie-astratte,roma/
+END:VEVENT
+END:VCALENDAR

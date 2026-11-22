@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4698a838ad9a@linceo
+DTSTAMP:20261122T103501Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20270405
+SUMMARY:Marina Abramović: Historical Works and Transforming Energy
+LOCATION:Galleria Nazionale d’Arte Moderna e Contemporanea\, Galleria N
+ azionale d’Arte Moderna e Contemporanea\, Roma
+DESCRIPTION:La Galleria Nazionale d’Arte Moderna e Contemporanea (GNAMC
+ ) presenta Marina Abramović: Historical Works and Transforming Energy\, 
+ che inaugurer\n\nInfo: https://www.arte.it/calendario-arte/roma/mostra-ma
+ rina-abramovi-historical-works-and-transforming-energy-104568\n\nDa Lince
+ o
+URL:https://www.arte.it/calendario-arte/roma/mostra-marina-abramovi-histo
+ rical-works-and-transforming-energy-104568
+END:VEVENT
+END:VCALENDAR

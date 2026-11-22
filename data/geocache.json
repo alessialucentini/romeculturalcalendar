@@ -5,6 +5,10 @@
 "21art|21art, roma": null,
 "30formiche|30formiche, roma": null,
 "aaie center for contemporary art|aaie center for contemporary art, roma": null,
+"accademia di belle arti - roma|accademia di belle arti - roma, roma": [
+41.9073592,
+12.4753361
+],
 "accademia di belle arti di roma|accademia di belle arti di roma, roma": [
 41.9073592,
 12.4753361
@@ -26,6 +30,7 @@
 ],
 "agorart - clivo rutario, 53|": null,
 "agriturismo cobragor|agriturismo cobragor, roma": null,
+"albumarte roma|albumarte roma, roma": null,
 "albumarte|albumarte, roma": null,
 "alcazar|alcazar, roma": [
 41.887269,
@@ -42,6 +47,10 @@
 "anna marra contemporanea|anna marra contemporanea, roma": null,
 "appartamenti segreti doria pamphilj|appartamenti segreti doria pamphilj, roma": null,
 "arcade club|arcade club, roma": null,
+"archivio di stato di roma|archivio di stato di roma, roma": [
+41.8983822,
+12.4748166
+],
 "arco di giano|arco di giano, roma": [
 41.8893563,
 12.4827682
@@ -278,6 +287,10 @@
 41.9172359,
 12.4825309
 ],
+"galleria nazionale d’arte moderna e contemporanea|galleria nazionale d’arte moderna e contemporanea, roma": [
+41.9172359,
+12.4825309
+],
 "gallerie nazionali barberini corsini – palazzo barberini|via delle quattro fontane 13": [
 41.9033252,
 12.4898746
@@ -312,6 +325,10 @@
 41.8666323,
 12.5465379
 ],
+"l'alibi|l'alibi, roma": [
+41.8753581,
+12.47443
+],
 "l863|l863, roma": [
 41.8933203,
 12.4829321
@@ -321,6 +338,10 @@
 12.5410317
 ],
 "la nuova pesa|la nuova pesa, roma": null,
+"la nuvola|la nuvola, roma": [
+41.8306694,
+12.4722451
+],
 "la nuvola|viale asia 40": [
 41.830872,
 12.4715943
@@ -531,6 +552,7 @@
 ],
 "piazze e strade di tor bella monaca|tor bella monaca, roma, rm, italia": null,
 "pm23 - fondazione valentino garavani e giancarlo giammetti|pm23 - fondazione valentino garavani e giancarlo giammetti, roma": null,
+"portale ostiense|portale ostiense, roma": null,
 "porte rosse|porte rosse, roma": null,
 "posta di tor bella monaca, centro commerciale delle torri e spazi di transito tor bella monaca|tor bella monaca, roma, rm, italia": null,
 "primalinea studio|primalinea studio, roma": null,
@@ -562,6 +584,10 @@
 12.5354337
 ],
 "roma cinema vari|roma cinema vari, roma": null,
+"roma convention center la nuvola|roma convention center la nuvola, roma": [
+41.830872,
+12.4715943
+],
 "roma luoghi vari|roma luoghi vari, roma": null,
 "romadiffusa|esquilino, roma": null,
 "rufa space|rufa space, roma": null,
@@ -594,11 +620,16 @@
 "spazio supernova|spazio supernova, roma": null,
 "spaziotempo|spaziotempo, roma": null,
 "studio 33|studio 33, roma": null,
+"studio 54|studio 54, roma": [
+41.8420459,
+12.4846701
+],
 "studio dfb|studio dfb, roma": null,
 "studio massimo napoli|piazza adriana, 00193, roma": [
 41.9054644,
 12.4663564
 ],
+"studio quipu|studio quipu, roma": null,
 "supernaturale bottega|supernaturale bottega, roma": null,
 "swan song tattoo|swan song tattoo, roma": null,
 "t293|t293, roma": [
@@ -746,7 +777,15 @@
 41.8841346,
 12.5074426
 ],
+"vigneto|vigneto, roma": [
+41.8870489,
+12.5353073
+],
 "villa borghese - loggia dei vini|villa borghese - loggia dei vini, roma": null,
+"villa borghese|villa borghese, roma": [
+41.9144111,
+12.4848439
+],
 "villa di massenzio|villa di massenzio, roma": [
 41.8559222,
 12.5195946
@@ -760,6 +799,10 @@
 "villaggio globale|villaggio globale, roma": [
 41.8735602,
 12.4723561
+],
+"vinificio|vinificio, roma": [
+41.8824095,
+12.4762122
 ],
 "von buren contemporary|von buren contemporary, roma": null,
 "wishlist club|wishlist club, roma": [

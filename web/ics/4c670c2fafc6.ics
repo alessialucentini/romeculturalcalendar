@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4c670c2fafc6@linceo
+DTSTAMP:20261122T103501Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261126
+SUMMARY:On Improvisation: Sound\, Space\, Thought
+LOCATION:Roma luoghi vari\, Roma luoghi vari\, Roma
+DESCRIPTION:Tre giorni dedicati all'improvvisazione tra Villa Aurelia e A
+ uditorium\, a cura del pioniere George E. Lewis. Con conferenze di livell
+ o\n\nInfo: https://zero.eu/it/eventi/383772-on-improvisation-sound-space-
+ thought\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/383772-on-improvisation-sound-space-thought
+ ,roma/
+END:VEVENT
+END:VCALENDAR

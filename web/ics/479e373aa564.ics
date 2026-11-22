@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:479e373aa564@linceo
+DTSTAMP:20261122T103501Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261207
+SUMMARY:Daria Deflorian - "Che dolore terribile è l’amore"
+LOCATION:Teatro Valle\, Teatro Valle\, Roma
+DESCRIPTION:Daria Deflorian porta in scena il romnanzo "Non dico addio" d
+ i Han Kang\, Premio Nobel per la Letteratura 2024. Al\n\nInfo: https://ze
+ ro.eu/it/eventi/382457-daria-deflorian-che-dolore-terribile-e-lamore-2\,r
+ oma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/382457-daria-deflorian-che-dolore-terribile
+ -e-lamore-2,roma/
+END:VEVENT
+END:VCALENDAR

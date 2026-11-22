@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:626710202bbd@linceo
+DTSTAMP:20261122T103501Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261128
+SUMMARY:Manifesto Cinema
+LOCATION:Roma luoghi vari\, Roma luoghi vari\, Roma
+DESCRIPTION:Oltre ai concerti e al clubbing\, per il suo decennale Manife
+ sto ci regala tre proiezioni cinematografiche dedicate alla musica. In\n\
+ nInfo: https://zero.eu/it/eventi/384143-manifesto-cinema\,roma/\n\nDa Lin
+ ceo
+URL:https://zero.eu/it/eventi/384143-manifesto-cinema,roma/
+END:VEVENT
+END:VCALENDAR

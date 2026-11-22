@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:76d353fd803c@linceo
+DTSTAMP:20261122T103501Z
+DTSTART:20261226T100000Z
+DTEND:20261226T120000Z
+SUMMARY:A qualcuno piace caldo
+LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
+DESCRIPTION:Joe e Jerry\, due musicisti assistono per errore al massacro 
+ del giorno di San Valentino\, a Chicago\, nel 1929 e sono costretti a sca
+ ppare. Per nascondersi si inseriscono un una piccola orchestra tutta femm
+ inile\, fingendosi donne. Ma per per "Josephine" e "Daphne" sarà l'inizi
+ o di una lunga serie di equivoci...\n\nInfo: https://www.cinematroisi.it\
+ n\nDa Linceo
+URL:https://www.cinematroisi.it
+END:VEVENT
+END:VCALENDAR

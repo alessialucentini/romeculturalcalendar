@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:13d492022f7f@linceo
+DTSTAMP:20261122T103501Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261220
+SUMMARY:Zorica Čolić - "Part II – The Thing That Enjoys Itself"
+LOCATION:Reception Rome\, Reception Rome\, Roma
+DESCRIPTION:Seconda e ultima parte di "Short Cuts"\, prima mostra persona
+ le in Italia di Zorica Čolić. Protagonista un'installazione video a due
+ \n\nInfo: https://zero.eu/it/eventi/381865-zorica-colic-part-ii-the-thing
+ -that-enjoys-itself\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/381865-zorica-colic-part-ii-the-thing-that-
+ enjoys-itself,roma/
+END:VEVENT
+END:VCALENDAR

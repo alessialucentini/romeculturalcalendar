@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ee64c9c05b29@linceo
+DTSTAMP:20261122T103501Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20270112
+SUMMARY:The Romantics
+LOCATION:Von Buren Contemporary\, Von Buren Contemporary\, Roma
+DESCRIPTION:Info: https://www.arte.it/calendario-arte/roma/mostra-the-rom
+ antics-104754\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-the-romantics-104754
+END:VEVENT
+END:VCALENDAR

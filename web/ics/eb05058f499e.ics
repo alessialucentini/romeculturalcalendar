@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eb05058f499e@linceo
+DTSTAMP:20261122T103501Z
+DTSTART:20261205T180000Z
+DTEND:20261205T200000Z
+SUMMARY:A Hole in the Sky
+LOCATION:MAXXI\, Via Guido Reni 4A\, Roma
+DESCRIPTION:evento · performance · di Laurie Anderson\n\nInfo: https://
+ www.maxxi.art/events/a-hole-in-the-sky/\n\nDa Linceo
+URL:https://www.maxxi.art/events/a-hole-in-the-sky/
+END:VEVENT
+END:VCALENDAR

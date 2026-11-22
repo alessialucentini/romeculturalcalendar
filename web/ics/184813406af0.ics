@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:184813406af0@linceo
+DTSTAMP:20261122T103501Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20270201
+SUMMARY:Amelia Rosselli. Improvvisi
+LOCATION:Palazzo Esposizioni Roma\, Palazzo Esposizioni Roma\, Roma
+DESCRIPTION:La mostra presenta la grande poetessa italiana\, Amelia Rosse
+ lli (1930-1996)\, in una veste inedita\, quella di disegnatrice. Saranno 
+ esposti 37 disegni\,\n\nInfo: https://www.arte.it/calendario-arte/roma/mo
+ stra-amelia-rosselli-improvvisi-104769\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-amelia-rosselli-impro
+ vvisi-104769
+END:VEVENT
+END:VCALENDAR

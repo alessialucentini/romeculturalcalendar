@@ -1,5 +1,5 @@
 {
- "run": "2026-11-15T10:09:30+00:00",
+ "run": "2026-11-22T10:34:42+00:00",
  "sources": [
   {
    "source": "roma-culture-zètema-estate-romana",
@@ -16,14 +16,14 @@
   {
    "source": "artribune",
    "url": "https://www.artribune.com",
-   "status": "ok",
-   "events": 1
+   "status": "vuoto (nessun JSON-LD/ICS: serve un parser dedicato)",
+   "events": 0
   },
   {
    "source": "maxxi",
    "url": "https://www.maxxi.art",
    "status": "ok",
-   "events": 38
+   "events": 46
   },
   {
    "source": "macro",
@@ -82,8 +82,8 @@
   {
    "source": "palazzo-merulana",
    "url": "https://www.palazzomerulana.it/events/",
-   "status": "ok",
-   "events": 1
+   "status": "vuoto (nessun JSON-LD/ICS: serve un parser dedicato)",
+   "events": 0
   },
   {
    "source": "operativa-arte-contemporanea",
@@ -149,13 +149,13 @@
    "source": "teatro-quirino",
    "url": "https://www.teatroquirino.it/calendario/",
    "status": "ok",
-   "events": 96
+   "events": 90
   },
   {
    "source": "teatro-biblioteca-quarticciolo",
    "url": "https://teatrobibliotecaquarticciolo.it/",
-   "status": "ok",
-   "events": 14
+   "status": "errore: SSLError: HTTPSConnectionPool(host='teatrobibliotecaquarticciolo.it', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)')))",
+   "events": 0
   },
   {
    "source": "short-theatre",
@@ -167,7 +167,7 @@
    "source": "auditorium-parco-della-musica",
    "url": "https://www.auditorium.com",
    "status": "ok",
-   "events": 66
+   "events": 64
   },
   {
    "source": "accademia-nazionale-di-santa-cecilia",
@@ -185,13 +185,13 @@
    "source": "casa-del-cinema",
    "url": "https://www.casadelcinema.it/it/",
    "status": "ok",
-   "events": 5
+   "events": 4
   },
   {
    "source": "cinema-troisi",
    "url": "https://www.cinematroisi.it",
    "status": "ok",
-   "events": 180
+   "events": 120
   },
   {
    "source": "la-feltrinelli-eventi",
@@ -209,13 +209,13 @@
    "source": "arte-it",
    "url": "https://www.arte.it/calendario-arte/roma",
    "status": "ok",
-   "events": 50
+   "events": 52
   },
   {
    "source": "zero-roma",
    "url": "https://zero.eu/it/roma/eventi/",
    "status": "ok",
-   "events": 147
+   "events": 144
   },
   {
    "source": "romadiffusa",
@@ -227,7 +227,7 @@
    "source": "teatro-brancaccio",
    "url": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/",
    "status": "ok",
-   "events": 157
+   "events": 158
   },
   {
    "source": "teatro-vittoria",
@@ -239,13 +239,13 @@
    "source": "teatro-ambra-jovinelli",
    "url": "https://www.ambrajovinelli.org/",
    "status": "ok",
-   "events": 8
+   "events": 2
   },
   {
    "source": "teatro-ghione",
    "url": "https://www.teatroghione.it/",
-   "status": "ok",
-   "events": 30
+   "status": "errore: ReadTimeout: HTTPSConnectionPool(host='www.teatroghione.it', port=443): Read timed out. (read timeout=20)",
+   "events": 0
   }
  ]
 }

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2d76a1fda131@linceo
+DTSTAMP:20261122T103501Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Arte in Nuvola
+LOCATION:Roma Convention Center La Nuvola\, Roma Convention Center La Nuv
+ ola\, Roma
+DESCRIPTION:Torna la fiera d'arte moderna e contemporanea ideata e organi
+ zzata da Alessandro Nicosia\, con la direzione artistica di Adriana Polve
+ roni\,\n\nInfo: https://zero.eu/it/eventi/375429-arte-in-nuvola-2026\,rom
+ a/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/375429-arte-in-nuvola-2026,roma/
+END:VEVENT
+END:VCALENDAR

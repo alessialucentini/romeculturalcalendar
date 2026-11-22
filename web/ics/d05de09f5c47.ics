@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d05de09f5c47@linceo
+DTSTAMP:20261122T103501Z
+DTSTART:20261211T190000Z
+DTEND:20261211T210000Z
+SUMMARY:Giovanni Tommaso & ONJGT Orchestra Nazionale Jazz Giovani Talenti
+  – direzione Paolo Damiani
+LOCATION:Auditorium Parco della Musica · Teatro Studio Borgna\, Viale Pi
+ etro de Coubertin 30\, Roma
+DESCRIPTION:Info: https://www.auditorium.com/it/event/giovanni-tommaso-on
+ jgt-orchestra-nazionale-giovani-talenti-direzione-paolo-damiani/\n\nDa Li
+ nceo
+URL:https://www.auditorium.com/it/event/giovanni-tommaso-onjgt-orchestra-
+ nazionale-giovani-talenti-direzione-paolo-damiani/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:37de7dd22b67@linceo
+DTSTAMP:20261122T103501Z
+DTSTART:20261122T170000Z
+DTEND:20261122T190000Z
+SUMMARY:Rosa Brunello: “We Are Surging Waters”
+LOCATION:Auditorium Parco della Musica Ennio Morricone\, Auditorium Parco
+  della Musica Ennio Morricone\, Roma
+DESCRIPTION:La bassista presenta l'ultimo splendido album di nu world jaz
+ z con un quintetto d'eccezione: Yazz Ahmed alla tromba e flicorno\,\n\nIn
+ fo: https://zero.eu/it/eventi/384653-rosa-brunello-we-are-surging-waters\
+ ,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/384653-rosa-brunello-we-are-surging-waters,
+ roma/
+END:VEVENT
+END:VCALENDAR

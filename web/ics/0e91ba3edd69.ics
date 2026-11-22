@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0e91ba3edd69@linceo
+DTSTAMP:20261122T103501Z
+DTSTART:20261227T100000Z
+DTEND:20261227T120000Z
+SUMMARY:FANTASTIC MR. FOX
+LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
+DESCRIPTION:Il signor e la Signora Fox vivono pacifici col figlioletto As
+ h e il nipotino Kristofferson\, loro ospite\, dentro un grande albero in 
+ cima alla collina che fronteggia gli stabilimenti dei più cattivi contad
+ ini della zona: Boggis\, Bunce e Bean. Ma la natura selvatica del signor 
+ Fox gli impedisce di trovare soddisfazione come giornalista e lo spinge a
+  cercare di far fessi i tre uomini e a saccheggiar…\n\nInfo: https://ww
+ w.cinematroisi.it\n\nDa Linceo
+URL:https://www.cinematroisi.it
+END:VEVENT
+END:VCALENDAR

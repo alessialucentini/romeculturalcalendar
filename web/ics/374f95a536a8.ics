@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:374f95a536a8@linceo
+DTSTAMP:20261122T103501Z
+DTSTART:20261122T110000Z
+DTEND:20261122T130000Z
+SUMMARY:Per Bacco!
+LOCATION:Vigneto\, Vigneto\, Roma
+DESCRIPTION:Vigneto compie 11 anni e festeggia con una lunga giornata a b
+ ase di vino\, cibo e musica.\n\nInfo: https://zero.eu/it/eventi/385142-pe
+ r-bacco\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385142-per-bacco,roma/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0a630dc7b93f@linceo
+DTSTAMP:20261122T103501Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+SUMMARY:Voci dal silenzio
+LOCATION:Teatro di Roma · Teatro Valle
+DESCRIPTION:Info: https://www.teatrodiroma.net/progetti/collaborazioni/vo
+ ci-dal-silenzio/\n\nDa Linceo
+URL:https://www.teatrodiroma.net/progetti/collaborazioni/voci-dal-silenzi
+ o/
+END:VEVENT
+END:VCALENDAR

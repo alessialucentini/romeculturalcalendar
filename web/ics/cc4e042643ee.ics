@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cc4e042643ee@linceo
+DTSTAMP:20261122T103501Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+SUMMARY:Misurare il cambiamento: dati\, esperienze e visioni
+LOCATION:MAXXI\, Via Guido Reni 4A\, Roma
+DESCRIPTION:segnaliamo · a cura di Associazione PARI.\n\nInfo: https://w
+ ww.maxxi.art/events/misurare-il-cambiamento-dati-esperienze-e-visioni/\n\
+ nDa Linceo
+URL:https://www.maxxi.art/events/misurare-il-cambiamento-dati-esperienze-
+ e-visioni/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aa09eed0b769@linceo
+DTSTAMP:20261122T103501Z
+DTSTART:20261207T190000Z
+DTEND:20261207T210000Z
+SUMMARY:Paolo Angeli & Tenore Murales de Orgosolo – “Vinti ‘e Maju
+ ”
+LOCATION:Auditorium Parco della Musica · Teatro Studio Borgna\, Viale Pi
+ etro de Coubertin 30\, Roma
+DESCRIPTION:World\n\nInfo: https://www.auditorium.com/it/event/paolo-ange
+ li-tenore-murales-de-orgosolo-vinti-e-maju/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/paolo-angeli-tenore-murales-de-or
+ gosolo-vinti-e-maju/
+END:VEVENT
+END:VCALENDAR

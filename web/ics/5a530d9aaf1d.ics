@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5a530d9aaf1d@linceo
+DTSTAMP:20261122T103501Z
+DTSTART:20261211T173000Z
+DTEND:20261211T193000Z
+SUMMARY:Spirito Classico – Stefano Catucci
+LOCATION:Auditorium Parco della Musica · Spazio Risonanze\, Viale Pietro
+  de Coubertin 30\, Roma
+DESCRIPTION:Classica | Rassegne\n\nInfo: https://santacecilia.it/concerto
+ /spirito-classico-stefano-catucci-2/?replica=1851\n\nDa Linceo
+URL:https://santacecilia.it/concerto/spirito-classico-stefano-catucci-2/?
+ replica=1851
+END:VEVENT
+END:VCALENDAR

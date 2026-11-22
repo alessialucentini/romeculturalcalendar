@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:091d42f4ff0f@linceo
+DTSTAMP:20261122T103501Z
+DTSTART:20261122T150000Z
+DTEND:20261122T170000Z
+SUMMARY:Due Cuticole
+LOCATION:Studio 54\, Studio 54\, Roma
+DESCRIPTION:DITO Publishing presenta due nuove pubblicazioni per la sua c
+ ollana "cuticole": "Ti tengo correndo" di Livia De Magistris e "punta"\n\
+ nInfo: https://zero.eu/it/eventi/385135-due-cuticole\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385135-due-cuticole,roma/
+END:VEVENT
+END:VCALENDAR

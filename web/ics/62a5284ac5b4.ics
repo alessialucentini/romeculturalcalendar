@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:62a5284ac5b4@linceo
+DTSTAMP:20261122T103501Z
+DTSTART:20261129T140000Z
+DTEND:20261129T160000Z
+SUMMARY:Bom Dia - 1st Wedding Anniversary
+LOCATION:L'Alibi\, L'Alibi\, Roma
+DESCRIPTION:Bom Dia festeggia un anno di dancefloor: di notte e\, sopratt
+ utto\, di giorno. Festa a tema matrimonio\, così come lo\n\nInfo: https:
+ //zero.eu/it/eventi/384934-bom-dia-1st-wedding-anniversary\,roma/\n\nDa L
+ inceo
+URL:https://zero.eu/it/eventi/384934-bom-dia-1st-wedding-anniversary,roma
+ /
+END:VEVENT
+END:VCALENDAR

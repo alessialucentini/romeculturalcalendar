@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:377378575e17@linceo
+DTSTAMP:20261122T103501Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20270116
+SUMMARY:Il Colosseo svelato. Architetti\, antiquari e artisti a confronto
+  nella Roma di Napoleone
+LOCATION:Archivio di Stato di Roma\, Archivio di Stato di Roma\, Roma
+DESCRIPTION:Mercoledì 18 novembre sarà inaugurata alle ore 18\, presso 
+ la Sala Alessandrina\, la mostra “Il Colosseo svelato. Ar\n\nInfo: http
+ s://www.arte.it/calendario-arte/roma/mostra-il-colosseo-svelato-architett
+ i-antiquari-e-artisti-a-confronto-nella-roma-di-napoleone-104784\n\nDa Li
+ nceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-il-colosseo-svelato-a
+ rchitetti-antiquari-e-artisti-a-confronto-nella-roma-di-napoleone-104784
+END:VEVENT
+END:VCALENDAR

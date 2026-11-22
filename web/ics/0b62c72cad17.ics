@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0b62c72cad17@linceo
+DTSTAMP:20261122T103501Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20270601
+SUMMARY:HyperMedia
+LOCATION:MAM – Media Art Museum\, MAM – Media Art Museum\, Roma
+DESCRIPTION:Con una collettiva di trentacinque artisti\, quarantotto pers
+ one provenienti da undici Paesi e trentatré opere tra Immersive Art\, AI
+  Art\,\n\nInfo: https://zero.eu/it/eventi/380310-hypermedia\,roma/\n\nDa 
+ Linceo
+URL:https://zero.eu/it/eventi/380310-hypermedia,roma/
+END:VEVENT
+END:VCALENDAR

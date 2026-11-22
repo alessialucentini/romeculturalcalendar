@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:488add369b81@linceo
+DTSTAMP:20261122T103501Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20270118
+SUMMARY:FUTURA UMANITÀ. IL MOVIMENTO DELLE LAVORATRICI E DEI LAVORATORI
+LOCATION:Mattatoio di Roma\, Mattatoio di Roma\, Roma
+DESCRIPTION:Dal 20 novembre2026 al 17 gennaio 2027\, il Mattatoio di Roma
+  presenta la mostra FUTURA UMANITÀ. Il movimento dell\n\nInfo: https://w
+ ww.arte.it/calendario-arte/roma/mostra-futura-umanità-il-movimento-delle
+ -lavoratrici-e-dei-lavoratori-104816\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-futura-umanità-il-mo
+ vimento-delle-lavoratrici-e-dei-lavoratori-104816
+END:VEVENT
+END:VCALENDAR

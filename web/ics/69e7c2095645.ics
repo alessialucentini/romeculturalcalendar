@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:69e7c2095645@linceo
+DTSTAMP:20261122T103501Z
+DTSTART:20261208T133000Z
+DTEND:20261208T153000Z
+SUMMARY:Laboratorio di Magia con Norbert Fazio
+LOCATION:Auditorium Parco della Musica · Sala Ospiti\, Viale Pietro de C
+ oubertin 30\, Roma
+DESCRIPTION:Educational | Rassegne\n\nInfo: https://www.auditorium.com/it
+ /event/laboratorio-di-magia-con-norbert-fazio-2/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/laboratorio-di-magia-con-norbert-
+ fazio-2/
+END:VEVENT
+END:VCALENDAR

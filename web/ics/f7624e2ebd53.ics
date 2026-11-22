@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f7624e2ebd53@linceo
+DTSTAMP:20261122T103501Z
+DTSTART:20261122T110000Z
+DTEND:20261122T130000Z
+SUMMARY:Il Tempo Vola
+LOCATION:Bar Volo\, Bar Volo\, Roma
+DESCRIPTION:Il Baro Volo festeggia i suoi primi due anni con una lunga gi
+ ornata a abse di musica\, tra live e\n\nInfo: https://zero.eu/it/eventi/3
+ 84969-il-tempo-vola-2026-bar-volo-compleanno\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/384969-il-tempo-vola-2026-bar-volo-complean
+ no,roma/
+END:VEVENT
+END:VCALENDAR

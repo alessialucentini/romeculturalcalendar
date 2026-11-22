@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d93f49e60cbb@linceo
+DTSTAMP:20261122T103501Z
+DTSTART:20261210T190000Z
+DTEND:20261210T210000Z
+SUMMARY:Mauro Di Maggio
+LOCATION:Auditorium Parco della Musica · Teatro Studio Borgna\, Viale Pi
+ etro de Coubertin 30\, Roma
+DESCRIPTION:Pop/Rock\n\nInfo: https://www.auditorium.com/it/event/mauro-d
+ i-maggio/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/mauro-di-maggio/
+END:VEVENT
+END:VCALENDAR

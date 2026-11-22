@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:24e3a861de75@linceo
+DTSTAMP:20261122T103501Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261130
+SUMMARY:Manifesto 10 Years
+LOCATION:Roma luoghi vari\, Roma luoghi vari\, Roma
+DESCRIPTION:Un decennio tondo tondo per il festival romano dedicato all'e
+ lettronica contemporanea. Un'edizione diffusa in vari luoghi e con\, tra 
+ gli\n\nInfo: https://zero.eu/it/eventi/380844-manifesto-10-years\,roma/\n
+ \nDa Linceo
+URL:https://zero.eu/it/eventi/380844-manifesto-10-years,roma/
+END:VEVENT
+END:VCALENDAR

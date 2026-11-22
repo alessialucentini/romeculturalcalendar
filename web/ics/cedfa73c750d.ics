@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cedfa73c750d@linceo
+DTSTAMP:20261122T103501Z
+DTSTART:20261209T190000Z
+DTEND:20261209T210000Z
+SUMMARY:Jordi Savall: Vivaldi
+LOCATION:Auditorium Parco della Musica · Sala Sinopoli\, Viale Pietro de
+  Coubertin 30\, Roma
+DESCRIPTION:Classica | Rassegne\n\nInfo: https://santacecilia.it/concerto
+ /jordi-savall-vivaldi/?replica=1659\n\nDa Linceo
+URL:https://santacecilia.it/concerto/jordi-savall-vivaldi/?replica=1659
+END:VEVENT
+END:VCALENDAR

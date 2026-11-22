@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c3f68c8038b2@linceo
+DTSTAMP:20261122T103501Z
+DTSTART:20261212T190000Z
+DTEND:20261212T210000Z
+SUMMARY:Paolo Fresu – “Christmas Songs”
+LOCATION:Auditorium Parco della Musica · Sala Sinopoli\, Viale Pietro de
+  Coubertin 30\, Roma
+DESCRIPTION:Jazz\n\nInfo: https://www.auditorium.com/it/event/paolo-fresu
+ -christmas-songs/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/paolo-fresu-christmas-songs/
+END:VEVENT
+END:VCALENDAR

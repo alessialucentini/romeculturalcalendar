@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f5f79112c000@linceo
+DTSTAMP:20261122T103501Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261123
+SUMMARY:Mentre se ne va
+LOCATION:TWM Factory\, TWM Factory\, Roma
+DESCRIPTION:Una mostra che diventa spettacolo\, ideata dal collettivo und
+ er 30 Sala Sola\, con la regia di Flavio Santandrea\, i performer\n\nInfo
+ : https://zero.eu/it/eventi/383711-mentre-se-ne-va\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/383711-mentre-se-ne-va,roma/
+END:VEVENT
+END:VCALENDAR

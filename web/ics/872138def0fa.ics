@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:872138def0fa@linceo
+DTSTAMP:20261122T103501Z
+DTSTART:20261206T173000Z
+DTEND:20261206T193000Z
+SUMMARY:Houdini: l’arte dell’impossibile
+LOCATION:Auditorium Parco della Musica · Libreria NoteBook all’Auditor
+ ium\, Viale Pietro de Coubertin 30\, Roma
+DESCRIPTION:Incontri\n\nInfo: https://www.auditorium.com/it/event/houdini
+ -larte-dellimpossibile/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/houdini-larte-dellimpossibile/
+END:VEVENT
+END:VCALENDAR

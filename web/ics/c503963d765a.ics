@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c503963d765a@linceo
+DTSTAMP:20261122T103501Z
+DTSTART;VALUE=DATE:20261122
+DTEND;VALUE=DATE:20261130
+SUMMARY:Massimiliano Civica - "Quinto: non uccidere"
+LOCATION:Teatro Vascello\, Teatro Vascello\, Roma
+DESCRIPTION:Si può chiedere perdono per un gesto irreparabile? Si può p
+ erdonare chi ha ucciso il proprio figlio? Durante la Prima\n\nInfo: https
+ ://zero.eu/it/eventi/381733-massimiliano-civica-quinto-non-uccidere\,roma
+ /\n\nDa Linceo
+URL:https://zero.eu/it/eventi/381733-massimiliano-civica-quinto-non-uccid
+ ere,roma/
+END:VEVENT
+END:VCALENDAR

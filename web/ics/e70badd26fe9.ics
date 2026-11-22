@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e70badd26fe9@linceo
+DTSTAMP:20261122T103501Z
+DTSTART:20261129T193000Z
+DTEND:20261129T213000Z
+SUMMARY:Belle and Sebastian
+LOCATION:Orion (Ciampino)\, Ciampino\, Orion (Ciampino)\, Ciampino\, Roma
+DESCRIPTION:Il circo indie-pop scozzese di Stuart Murdoch arriva a Roma p
+ er celebrare i trent'anni dell'album "If You're Feeling Sinister".\n\nInf
+ o: https://zero.eu/it/eventi/381226-belle-and-sebastian-orion\,ciampino/\
+ n\nDa Linceo
+URL:https://zero.eu/it/eventi/381226-belle-and-sebastian-orion,ciampino/
+END:VEVENT
+END:VCALENDAR

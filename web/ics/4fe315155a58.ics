@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4fe315155a58@linceo
+DTSTAMP:20261122T103501Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20270501
+SUMMARY:AMAZING WONDERS – Immersive Experience
+LOCATION:Forte Trionfale\, Forte Trionfale\, Roma
+DESCRIPTION:Apre al pubblico AMAZING WONDERS – Immersive Experience\, l
+ a più grande mostra di arte contemporanea e tecnologia immersiva mai rea
+ lizzata\n\nInfo: https://www.arte.it/calendario-arte/roma/mostra-amazing-
+ wonders-immersive-experience-104783\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-amazing-wonders-immer
+ sive-experience-104783
+END:VEVENT
+END:VCALENDAR

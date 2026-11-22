@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:23465b868cc6@linceo
+DTSTAMP:20261122T103501Z
+DTSTART:20261127T210000Z
+DTEND:20261127T230000Z
+SUMMARY:scivoliiii w/ Js Donny
+LOCATION:30Formiche\, 30Formiche\, Roma
+DESCRIPTION:Dal vivo la chitarrista e producer francese\, tra alternative
+  rock e doom folk. A seguire dj set di Portamento.\n\nInfo: https://zero.
+ eu/it/eventi/382957-js-donny\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/382957-js-donny,roma/
+END:VEVENT
+END:VCALENDAR

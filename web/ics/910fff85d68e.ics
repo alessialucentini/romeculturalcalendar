@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:910fff85d68e@linceo
+DTSTAMP:20261122T103501Z
+DTSTART:20261211T190000Z
+DTEND:20261211T210000Z
+SUMMARY:Sergio Cammariere
+LOCATION:Auditorium Parco della Musica · Sala Sinopoli\, Viale Pietro de
+  Coubertin 30\, Roma
+DESCRIPTION:Info: https://www.auditorium.com/it/event/sergio-cammariere-9
+ /\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/sergio-cammariere-9/
+END:VEVENT
+END:VCALENDAR
