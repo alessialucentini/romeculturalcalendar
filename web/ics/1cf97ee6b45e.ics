@@ -5,16 +5,16 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:1cf97ee6b45e@linceo
-DTSTAMP:20261122T103501Z
+DTSTAMP:20261129T111739Z
 DTSTART;VALUE=DATE:20261113
-DTEND;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270301
 SUMMARY:Ordinare il mondo. L’Archivio di Nanda Lanfranco
 LOCATION:MAXXI Museo nazionale delle arti del XXI secolo\, MAXXI Museo na
  zionale delle arti del XXI secolo\, Roma
-DESCRIPTION:Uno sguardo discreto ma decisivo\, che ha attraversato decenn
- i di arte contemporanea. Il focus è dedicato alla valorizzazione dell’
- archiv\n\nInfo: https://www.arte.it/calendario-arte/roma/mostra-ordinare-
- il-mondo-l-archivio-di-nanda-lanfranco-104483\n\nDa Linceo
+DESCRIPTION:Ordinare il mondo. L’Archivio di Nanda Lanfranco\, a cura d
+ i Lara Conte\, è il focus espositivo con cui il MAXXI Museo nazionale de
+ lle arti\n\nInfo: https://www.arte.it/calendario-arte/roma/mostra-ordinar
+ e-il-mondo-l-archivio-di-nanda-lanfranco-104483\n\nDa Linceo
 URL:https://www.arte.it/calendario-arte/roma/mostra-ordinare-il-mondo-l-a
  rchivio-di-nanda-lanfranco-104483
 END:VEVENT

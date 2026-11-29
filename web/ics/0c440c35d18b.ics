@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0c440c35d18b@linceo
+DTSTAMP:20261129T111739Z
+DTSTART:20261213T170000Z
+DTEND:20261213T190000Z
+SUMMARY:Melodees From Heaven
+LOCATION:Auditorium Parco della Musica · Sala Sinopoli\, Viale Pietro de
+  Coubertin 30\, Roma
+DESCRIPTION:Festival\n\nInfo: https://www.auditorium.com/it/event/melodee
+ s-from-heaven/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/melodees-from-heaven/
+END:VEVENT
+END:VCALENDAR

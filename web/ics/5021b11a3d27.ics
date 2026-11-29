@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5021b11a3d27@linceo
+DTSTAMP:20261129T111739Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20270301
+SUMMARY:Lee Gil Rae. The Road to Eternity from Millennium Pine Tree
+LOCATION:Museo Carlo Bilotti Aranciera di Villa Borghese\, Museo Carlo Bi
+ lotti Aranciera di Villa Borghese\, Roma
+DESCRIPTION:Dal 28 novembre\, il Museo Carlo Bilotti Aranciera di Villa B
+ orgheseospita Lee Gil Rae: The Road to Eternity from Millennium Pine Tree
+ \, la&nb\n\nInfo: https://www.arte.it/calendario-arte/roma/mostra-lee-gil
+ -rae-the-road-to-eternity-from-millennium-pine-tree-104898\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-lee-gil-rae-the-road-
+ to-eternity-from-millennium-pine-tree-104898
+END:VEVENT
+END:VCALENDAR

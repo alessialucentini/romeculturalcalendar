@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:270f90387fbb@linceo
+DTSTAMP:20261129T111739Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261214
+SUMMARY:Omaggio a Fritz Lang
+LOCATION:Casa del Cinema\, Largo Marcello Mastroianni 1\, Roma
+DESCRIPTION:In arrivo\n\nInfo: https://www.casadelcinema.it/it/event/omag
+ gio-fritz-lang/\n\nDa Linceo
+URL:https://www.casadelcinema.it/it/event/omaggio-fritz-lang/
+END:VEVENT
+END:VCALENDAR

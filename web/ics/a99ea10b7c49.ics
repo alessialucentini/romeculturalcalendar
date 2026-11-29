@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a99ea10b7c49@linceo
+DTSTAMP:20261129T111739Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261220
+SUMMARY:Equus
+LOCATION:Teatro di Roma · Teatro Valle
+DESCRIPTION:Info: https://www.teatrodiroma.net/spettacoli/il-teatro-e-vit
+ a-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/equus/\n\nDa Linc
+ eo
+URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-
+ 2026-2027-del-teatro-di-roma/teatro-valle/equus/
+END:VEVENT
+END:VCALENDAR

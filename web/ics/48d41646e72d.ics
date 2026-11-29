@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:48d41646e72d@linceo
+DTSTAMP:20261129T111739Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20261206
+SUMMARY:Hush\, Hush\, Monster
+LOCATION:Spazio In Situ\, Spazio In Situ\, Roma
+DESCRIPTION:Gli artisti danesi Sophia Ioannou Gjerding e Mark Tholander p
+ ortano per la prima volta fuori dalla Danimarca un progetto curato\n\nInf
+ o: https://zero.eu/it/eventi/385657-hush-hush-monster\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385657-hush-hush-monster,roma/
+END:VEVENT
+END:VCALENDAR

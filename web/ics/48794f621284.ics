@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:48794f621284@linceo
+DTSTAMP:20261129T111739Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20270301
+SUMMARY:Alessio Deli - Arkeologica
+LOCATION:MAUSOLEO DI CECILIA METELLA E CASTRUM CAETANI\, Via Appia Antica
+ \, 00179\, Roma
+DESCRIPTION:La mostra ARKEOLOGICA. L’ambra del tempo è il nuovo proget
+ to espositivo site-specific dello scultore Alessio Deli\, promosso dal Pa
+ rco Archeologico dell’Appia Antica.\n\nInfo: https://www.artribune.com/
+ mostre-evento-arte/alessio-deli-arkeologica/\n\nDa Linceo
+URL:https://www.artribune.com/mostre-evento-arte/alessio-deli-arkeologica
+ /
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cf1c592d62e4@linceo
+DTSTAMP:20261129T111739Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:Tienilo per te. Dell’amore e di altre ostinazioni
+LOCATION:Spazio Giallo Interiors\, Spazio Giallo Interiors\, Roma
+DESCRIPTION:Una collettiva di Spazio Giallo e Casa Musumeci Greco\, dedic
+ ata al sentimento dei sentimenti. Con lavori di Sofia Cacciapaglia\, less
+ ico\n\nInfo: https://zero.eu/it/eventi/385671-tienilo-per-te-dellamore-e-
+ di-altre-ostinazioni\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385671-tienilo-per-te-dellamore-e-di-altre-
+ ostinazioni,roma/
+END:VEVENT
+END:VCALENDAR

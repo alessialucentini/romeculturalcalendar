@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9eecda1edce4@linceo
+DTSTAMP:20261129T111739Z
+DTSTART:20261205T163000Z
+DTEND:20261205T183000Z
+SUMMARY:A/Conversation with Toby Mott
+LOCATION:PRIMALINEA Studio\, PRIMALINEA Studio\, Roma
+DESCRIPTION:Talk e finissage della mostra "My Self by Toby Mott". Sarà p
+ resente l'artista stesso insieme a Luca Giordani (Osservatorio Futura)\,\
+ n\nInfo: https://zero.eu/it/eventi/385807-a-conversation-with-toby-mott\,
+ roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385807-a-conversation-with-toby-mott,roma/
+END:VEVENT
+END:VCALENDAR

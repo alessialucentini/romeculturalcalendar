@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3e9cf75e7276@linceo
+DTSTAMP:20261129T111739Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261205
+SUMMARY:Harmony of Dissonance
+LOCATION:MAGMA\, MAGMA\, Roma
+DESCRIPTION:Mostra collettiva multidisciplinare con lavori di Asya Julian
+ a Alberto\, BodySnatchers\, Michele Maria Criscuolo\, NikeNinja\, Flavio 
+ Orlando\, Adriano Tisba\, Alfredo Valerio.\n\nInfo: https://zero.eu/it/ev
+ enti/385325-harmony-of-dissonance\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385325-harmony-of-dissonance,roma/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6e6f3f48e2f9@linceo
+DTSTAMP:20261129T111739Z
+DTSTART:20270102T100000Z
+DTEND:20270102T120000Z
+SUMMARY:BACIAMI STUPIDO (KISS ME\, STUPID)
+LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
+DESCRIPTION:Orville è un maestro di pianoforte di una cittadina di provi
+ ncia con il vezzo di scrivere canzoni. Un giorno è costretto a ospitare 
+ un famoso cantante\, nonché famoso dongiovanni\, in casa sua. È l’occ
+ asione per fargli ascoltare le sue canzoni e diventare famoso\, ma il ris
+ chio che il cantante provi a sedurre sua moglie è troppo forte. Allora O
+ rville chiede a Polly\, la cameriera del Belly-Button caf…\n\nInfo: htt
+ ps://www.cinematroisi.it\n\nDa Linceo
+URL:https://www.cinematroisi.it
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4f47904c33f6@linceo
+DTSTAMP:20261129T111739Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20270201
+SUMMARY:Sensing the Future
+LOCATION:MAXXI - Museo nazionale delle arti del XXI secolo\, MAXXI - Muse
+ o nazionale delle arti del XXI secolo\, Roma
+DESCRIPTION:La mostra cerca di portare “i futuristi nel loro futuro”\
+ , cioè oggi\, in quanto teorici e anticipatori del nostro presente.\n\nI
+ nfo: https://zero.eu/it/eventi/381957-sensing-the-future\,roma/\n\nDa Lin
+ ceo
+URL:https://zero.eu/it/eventi/381957-sensing-the-future,roma/
+END:VEVENT
+END:VCALENDAR

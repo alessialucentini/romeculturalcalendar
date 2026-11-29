@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:86a83cca3214@linceo
+DTSTAMP:20261129T111739Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261213
+SUMMARY:Ho Fiutato il Mondo: Lamberto Pignotti &amp\; Co
+LOCATION:Accademia di Belle Arti - Roma\, Accademia di Belle Arti - Roma\
+ , Roma
+DESCRIPTION:Una piccola retrospettiva celebra i cento anni dell'artista\,
+  poeta\, scrittore\, giornalista e saggista\, considerato il padre della 
+ poesia\n\nInfo: https://zero.eu/it/eventi/385257-ho-fiutato-il-mondo-lamb
+ erto-pignotti-co\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385257-ho-fiutato-il-mondo-lamberto-pignott
+ i-co,roma/
+END:VEVENT
+END:VCALENDAR

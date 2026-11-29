@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1ce648f53d81@linceo
+DTSTAMP:20261129T111739Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261206
+SUMMARY:Frissón 5 Years Birthday
+LOCATION:Frissón\, Frissón\, Roma
+DESCRIPTION:Frissón compie cinque anni e spegne le candeline per un inte
+ ra settimana speciale\, tra dj set\, talk\, listening session e\n\nInfo: 
+ https://zero.eu/it/eventi/385366-frisson-5-years-birthday\,roma/\n\nDa Li
+ nceo
+URL:https://zero.eu/it/eventi/385366-frisson-5-years-birthday,roma/
+END:VEVENT
+END:VCALENDAR

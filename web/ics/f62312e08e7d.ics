@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f62312e08e7d@linceo
+DTSTAMP:20261129T111739Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20270213
+SUMMARY:GRANDI MAESTRI DELLA FOTOGRAFIA: Martin Munkacsi (1896-1963)
+LOCATION:Accademia d’Ungheria\, Accademia d’Ungheria\, Roma
+DESCRIPTION:L’Accademia d’Ungheria in Roma inaugura il prossimo 26 no
+ vembre 2026 la mostra "GRANDI MAESTRI DELLA FOTOGRAFIA: Martin Munkacsi (
+ 1896-196\n\nInfo: https://www.arte.it/calendario-arte/roma/mostra-grandi-
+ maestri-della-fotografia-martin-munkacsi-1896-1963-104879\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-grandi-maestri-della-
+ fotografia-martin-munkacsi-1896-1963-104879
+END:VEVENT
+END:VCALENDAR

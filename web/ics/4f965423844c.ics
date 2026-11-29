@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4f965423844c@linceo
+DTSTAMP:20261129T111739Z
+DTSTART:20261208T080000Z
+DTEND:20261208T100000Z
+SUMMARY:Se domani non torno
+LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
+DESCRIPTION:Giulia è la figlia ideale. Studia\, disegna\, sogna di viver
+ e in una brughiera\, colleziona scatole e regala sorrisi dolcissimi. Poi 
+ una sera scompare\, inghiottita da una morte assurda: un femminicidio. Tr
+ avolto dal dolore più atroce che un padre possa sopportare\, Gino Cecche
+ ttin sceglie di non stare in silenzio\, si interroga sugli esiti più eff
+ erati di una cultura patriarcale che ancora ci riguarda…\n\nInfo: https
+ ://www.cinematroisi.it\n\nDa Linceo
+URL:https://www.cinematroisi.it
+END:VEVENT
+END:VCALENDAR

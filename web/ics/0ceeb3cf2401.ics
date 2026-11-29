@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0ceeb3cf2401@linceo
+DTSTAMP:20261129T111739Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261206
+SUMMARY:Perillo/Scarcella - "Come essere una persona migliore"
+LOCATION:Carrozzerie_n.o.t\, Carrozzerie_n.o.t\, Roma
+DESCRIPTION:Volersi migliorare è lodevole\, ma la spinta al cambiamento 
+ nasce davvero da noi? Oggi tutto deve essere misurabile e\, cercando\n\nI
+ nfo: https://zero.eu/it/eventi/384618-perillo-scarcella-come-essere-una-p
+ ersona-migliore\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/384618-perillo-scarcella-come-essere-una-pe
+ rsona-migliore,roma/
+END:VEVENT
+END:VCALENDAR

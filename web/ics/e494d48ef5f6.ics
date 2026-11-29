@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e494d48ef5f6@linceo
+DTSTAMP:20261129T111739Z
+DTSTART:20261217T183000Z
+DTEND:20261217T203000Z
+SUMMARY:Juraj Valčuha / Ettore Pagano
+LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia\, Viale Piet
+ ro de Coubertin 30\, Roma
+DESCRIPTION:Classica | Rassegne\n\nInfo: https://santacecilia.it/concerto
+ /juraj-valcuha-ettore-pagano/?replica=1685\n\nDa Linceo
+URL:https://santacecilia.it/concerto/juraj-valcuha-ettore-pagano/?replica
+ =1685
+END:VEVENT
+END:VCALENDAR

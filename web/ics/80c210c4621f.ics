@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:80c210c4621f@linceo
+DTSTAMP:20261129T111739Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20270222
+SUMMARY:Che ne sarà di noi?
+LOCATION:Teatro di Roma · Teatro Valle
+DESCRIPTION:Info: https://www.teatrodiroma.net/spettacoli/il-teatro-e-vit
+ a-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/che-ne-sara-di-no
+ i/\n\nDa Linceo
+URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-
+ 2026-2027-del-teatro-di-roma/teatro-valle/che-ne-sara-di-noi/
+END:VEVENT
+END:VCALENDAR

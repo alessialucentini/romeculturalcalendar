@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6eaf63336069@linceo
+DTSTAMP:20261129T111739Z
+DTSTART:20261219T190000Z
+DTEND:20261219T210000Z
+SUMMARY:“La rivolta della gioia” – Silvia Gallerano e Cristian Cere
+ soli
+LOCATION:Auditorium Parco della Musica · Teatro Studio Borgna\, Viale Pi
+ etro de Coubertin 30\, Roma
+DESCRIPTION:Teatro\n\nInfo: https://www.auditorium.com/it/event/la-rivolt
+ a-della-gioia-silvia-gallerano-e-cristian-ceresoli-2/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/la-rivolta-della-gioia-silvia-gal
+ lerano-e-cristian-ceresoli-2/
+END:VEVENT
+END:VCALENDAR

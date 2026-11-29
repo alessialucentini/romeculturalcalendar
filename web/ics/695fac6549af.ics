@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:695fac6549af@linceo
+DTSTAMP:20261129T111739Z
+DTSTART:20261209T214500Z
+DTEND:20261209T234500Z
+SUMMARY:Club Kid
+LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
+DESCRIPTION:Diretto da Jordan Firstman\n\nInfo: https://www.cinematroisi.
+ it\n\nDa Linceo
+URL:https://www.cinematroisi.it
+END:VEVENT
+END:VCALENDAR

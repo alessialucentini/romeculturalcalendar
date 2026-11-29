@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9c86e9c877a7@linceo
+DTSTAMP:20261129T111739Z
+DTSTART:20261219T114500Z
+DTEND:20261219T134500Z
+SUMMARY:Natale con Crescendo Corale
+LOCATION:Auditorium Parco della Musica · Sala Petrassi\, Viale Pietro de
+  Coubertin 30\, Roma
+DESCRIPTION:Rassegne\n\nInfo: https://santacecilia.it/concerto/natale-con
+ -crescendo-corale-2/?replica=1868\n\nDa Linceo
+URL:https://santacecilia.it/concerto/natale-con-crescendo-corale-2/?repli
+ ca=1868
+END:VEVENT
+END:VCALENDAR

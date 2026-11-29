@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:875363f00d4e@linceo
+DTSTAMP:20261129T111739Z
+DTSTART:20261128T130000Z
+DTEND:20261128T150000Z
+SUMMARY:Musicassette
+LOCATION:Nuovo Mercato Esquilino\, Nuovo Mercato Esquilino\, Roma
+DESCRIPTION:Uno degli storici mercati rionali di Roma si anima con un wor
+ kshop creativo a cura di Laura Angelucci e la\n\nInfo: https://zero.eu/it
+ /eventi/385775-musicassette-esquilino-28-novembre\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385775-musicassette-esquilino-28-novembre,r
+ oma/
+END:VEVENT
+END:VCALENDAR

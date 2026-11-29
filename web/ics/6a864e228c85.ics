@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6a864e228c85@linceo
+DTSTAMP:20261129T111739Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261214
+SUMMARY:Peccato che fosse una sgualdrina
+LOCATION:Teatro di Roma · Teatro Argentina
+DESCRIPTION:Info: https://www.teatrodiroma.net/spettacoli/il-teatro-e-vit
+ a-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/peccato-che-f
+ osse-una-sgualdrina/\n\nDa Linceo
+URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-
+ 2026-2027-del-teatro-di-roma/teatro-argentina/peccato-che-fosse-una-sgual
+ drina/
+END:VEVENT
+END:VCALENDAR

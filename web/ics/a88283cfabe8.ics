@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a88283cfabe8@linceo
+DTSTAMP:20261129T111739Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20270128
+SUMMARY:Spielberg 80
+LOCATION:Casa del Cinema\, Largo Marcello Mastroianni 1\, Roma
+DESCRIPTION:In arrivo\n\nInfo: https://www.casadelcinema.it/it/event/spie
+ lberg-80/\n\nDa Linceo
+URL:https://www.casadelcinema.it/it/event/spielberg-80/
+END:VEVENT
+END:VCALENDAR

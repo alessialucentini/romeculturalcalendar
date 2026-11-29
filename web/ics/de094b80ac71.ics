@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:de094b80ac71@linceo
+DTSTAMP:20261129T111739Z
+DTSTART:20261205T190000Z
+DTEND:20261205T210000Z
+SUMMARY:Fabio Breccia - "Ari"
+LOCATION:The Cineclub\, The Cineclub\, Roma
+DESCRIPTION:The Cineclub ospita la proiezione del documentario dedicato a
+ d Ari\, dungeon master in uno dei club BDSM più iconici al\n\nInfo: http
+ s://zero.eu/it/eventi/385363-fabio-breccia-ari\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385363-fabio-breccia-ari,roma/
+END:VEVENT
+END:VCALENDAR

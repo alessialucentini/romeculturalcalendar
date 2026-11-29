@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:987d0197af45@linceo
+DTSTAMP:20261129T111739Z
+DTSTART:20261229T173000Z
+DTEND:20261229T193000Z
+SUMMARY:La tragedia di un uomo ridicolo
+LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
+DESCRIPTION:Un industriale caseario della Bassa Padana si vede rapito il 
+ figlio ventenne il giorno del suo compleanno. Cerca di mettersi in contat
+ to con i rapitori\, ma a poco a poco si convince che il figlio è stato u
+ cciso. Allora l'uomo decide di tentare una truffa. Il miliardo che ha rac
+ imolato tra gli usurai gli servirà per salvare la sua azienda (che era i
+ n dissesto).\n\nInfo: https://www.cinematroisi.it\n\nDa Linceo
+URL:https://www.cinematroisi.it
+END:VEVENT
+END:VCALENDAR

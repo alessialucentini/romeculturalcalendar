@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7aa4b9ef5da6@linceo
+DTSTAMP:20261129T111739Z
+DTSTART:20261213T160000Z
+DTEND:20261213T180000Z
+SUMMARY:Coro di Santa Lucia
+LOCATION:Auditorium Parco della Musica · Cavea\, Viale Pietro de Coubert
+ in 30\, Roma
+DESCRIPTION:Rassegne\n\nInfo: https://www.auditorium.com/it/event/coro-di
+ -santa-lucia/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/coro-di-santa-lucia/
+END:VEVENT
+END:VCALENDAR

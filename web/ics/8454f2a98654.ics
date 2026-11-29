@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8454f2a98654@linceo
+DTSTAMP:20261129T111739Z
+DTSTART:20261205T180000Z
+DTEND:20261205T200000Z
+SUMMARY:Laurie Anderson - " A Hole in the Sky "
+LOCATION:MAXXI - Museo nazionale delle arti del XXI secolo\, MAXXI - Muse
+ o nazionale delle arti del XXI secolo\, Roma
+DESCRIPTION:Nell'ambito della mostra "Not the Work... The Worker" a lui d
+ edicata\, Laurie Anderson rende omaggio all’amico Gordon Matta-Clark in
+  una\n\nInfo: https://zero.eu/it/eventi/385631-laurie-anderson-a-hole-in-
+ the-sky\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385631-laurie-anderson-a-hole-in-the-sky,ro
+ ma/
+END:VEVENT
+END:VCALENDAR

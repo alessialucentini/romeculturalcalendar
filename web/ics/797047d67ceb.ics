@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:797047d67ceb@linceo
+DTSTAMP:20261129T111739Z
+DTSTART:20261219T100000Z
+DTEND:20261219T120000Z
+SUMMARY:Natale con il Laboratorio Corale
+LOCATION:Auditorium Parco della Musica · Sala Petrassi\, Viale Pietro de
+  Coubertin 30\, Roma
+DESCRIPTION:Rassegne\n\nInfo: https://santacecilia.it/concerto/saggio-lab
+ oratorio-corale/?replica=814\n\nDa Linceo
+URL:https://santacecilia.it/concerto/saggio-laboratorio-corale/?replica=8
+ 14
+END:VEVENT
+END:VCALENDAR

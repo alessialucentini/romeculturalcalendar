@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ad24475d889c@linceo
+DTSTAMP:20261129T111739Z
+DTSTART:20261204T213000Z
+DTEND:20261204T233000Z
+SUMMARY:Butterfly Jam
+LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
+DESCRIPTION:Il sedicenne Temir chiamato anche Pyteh dagli amici\, divide 
+ le sue giornate tra gli allenamenti di wrestling agonistico e il ristoran
+ te di famiglia a Newark\, che fatica a restare a galla.\n\nInfo: https://
+ www.cinematroisi.it\n\nDa Linceo
+URL:https://www.cinematroisi.it
+END:VEVENT
+END:VCALENDAR

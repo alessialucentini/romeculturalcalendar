@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ba1ffb5b67fb@linceo
+DTSTAMP:20261129T111739Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20270130
+SUMMARY:Ludovica Anzaldi - "Manifestə"
+LOCATION:AlbumArte\, AlbumArte\, Roma
+DESCRIPTION:Un percorso immersivo che integra fotografia\, video e suono\
+ , inediti e site specific\, in cui emerge con forza il taglio\n\nInfo: ht
+ tps://zero.eu/it/eventi/380703-ludovica-anzaldi-manifest%c9%99\,roma/\n\n
+ Da Linceo
+URL:https://zero.eu/it/eventi/380703-ludovica-anzaldi-manifest%c9%99,roma
+ /
+END:VEVENT
+END:VCALENDAR

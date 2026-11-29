@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:270785c6f02e@linceo
+DTSTAMP:20261129T111739Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20270201
+SUMMARY:Dove il cielo mette radici. Risonanze artistiche\, un ascolto com
+ une
+LOCATION:Roma luoghi vari\, Roma luoghi vari\, Roma
+DESCRIPTION:Il Museo Pietro Canonica e il Padiglione dell'Uccelleria di G
+ alleria Borghese ospitano un dialogo tra l’incisore italiano Andrea Lel
+ ari e\n\nInfo: https://zero.eu/it/eventi/384006-dove-il-cielo-mette-radic
+ i-risonanze-artistiche-un-ascolto-comune\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/384006-dove-il-cielo-mette-radici-risonanze
+ -artistiche-un-ascolto-comune,roma/
+END:VEVENT
+END:VCALENDAR

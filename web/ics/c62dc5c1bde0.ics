@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c62dc5c1bde0@linceo
+DTSTAMP:20261129T111739Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20270215
+SUMMARY:Frammenti\, citazioni e passaggi. Artisti spagnoli nella Collezio
+ ne d’Arte Contemporanea della Fondazione ”la Caixa” (1940–1976)
+LOCATION:Ambasciata del Regno di Spagna\, Ambasciata del Regno di Spagna\
+ , Roma
+DESCRIPTION:Info: https://www.arte.it/calendario-arte/roma/mostra-frammen
+ ti-citazioni-e-passaggi-artisti-spagnoli-nella-collezione-d-arte-contempo
+ ranea-della-fondazione-la-caixa-1940-1976-104904\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-frammenti-citazioni-e
+ -passaggi-artisti-spagnoli-nella-collezione-d-arte-contemporanea-della-fo
+ ndazione-la-caixa-1940-1976-104904
+END:VEVENT
+END:VCALENDAR

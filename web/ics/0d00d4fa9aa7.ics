@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0d00d4fa9aa7@linceo
+DTSTAMP:20261129T111739Z
+DTSTART:20261220T170000Z
+DTEND:20261220T190000Z
+SUMMARY:Eric Waddell & The Abundant Life Singers
+LOCATION:Auditorium Parco della Musica · Sala Sinopoli\, Viale Pietro de
+  Coubertin 30\, Roma
+DESCRIPTION:Gospel | Festival\n\nInfo: https://www.auditorium.com/it/even
+ t/eric-waddell-the-abundant-life-singers-4/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/eric-waddell-the-abundant-life-si
+ ngers-4/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:86fefbc0d39b@linceo
+DTSTAMP:20261129T111739Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261208
+SUMMARY:Branchie: Fuori Luogo
+LOCATION:Roma luogo segreto\, Roma luogo segreto\, Roma
+DESCRIPTION:Tre giorni in un luogo segreto poco fuori Roma\, con un'infin
+ ità di musica\, arte\, workshop e ospiti speciali.\n\nInfo: https://zero
+ .eu/it/eventi/385464-branchie-fuori-luogo\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385464-branchie-fuori-luogo,roma/
+END:VEVENT
+END:VCALENDAR

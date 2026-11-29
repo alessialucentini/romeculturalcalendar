@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:208ae72751aa@linceo
+DTSTAMP:20261129T111739Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20270111
+SUMMARY:ARE YOU IN LOVE? YES\, I’M IN ROME di Pietro Terzini
+LOCATION:Palazzo Merulana\, Palazzo Merulana\, Roma
+DESCRIPTION:Palazzo Merulana\, sede della Fondazione Elena e Claudio Cera
+ si gestito e valorizzato dalla direzione artistica di CoopCulture\, prese
+ nta la mostraARE Y\n\nInfo: https://www.arte.it/calendario-arte/roma/most
+ ra-are-you-in-love-yes-i-m-in-rome-di-pietro-terzini-104882\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-are-you-in-love-yes-i
+ -m-in-rome-di-pietro-terzini-104882
+END:VEVENT
+END:VCALENDAR

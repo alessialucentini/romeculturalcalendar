@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:53adf90d7d76@linceo
+DTSTAMP:20261129T111739Z
+DTSTART:20261210T160000Z
+DTEND:20261210T180000Z
+SUMMARY:Gordon Matta-Clark
+LOCATION:MAXXI\, Via Guido Reni 4A\, Roma
+DESCRIPTION:evento · presentazione del catalogo + curator's tour · Not 
+ the Work... The Worker\n\nInfo: https://www.maxxi.art/events/gordon-matta
+ -clark-curators-tour/\n\nDa Linceo
+URL:https://www.maxxi.art/events/gordon-matta-clark-curators-tour/
+END:VEVENT
+END:VCALENDAR

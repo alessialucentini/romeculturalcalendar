@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fe8c7d582b4c@linceo
+DTSTAMP:20261129T111739Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261221
+SUMMARY:Nordic Film Fest
+LOCATION:Casa del Cinema\, Largo Marcello Mastroianni 1\, Roma
+DESCRIPTION:In arrivo\n\nInfo: https://www.casadelcinema.it/it/event/nord
+ ic-film-fest-2026/\n\nDa Linceo
+URL:https://www.casadelcinema.it/it/event/nordic-film-fest-2026/
+END:VEVENT
+END:VCALENDAR

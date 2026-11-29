@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1973c65ce1f8@linceo
+DTSTAMP:20261129T111739Z
+DTSTART:20261201T173000Z
+DTEND:20261201T193000Z
+SUMMARY:DECOLONIZZ/AZIONE
+LOCATION:Nuovo Cinema Aquila\, Nuovo Cinema Aquila\, Roma
+DESCRIPTION:Serata conclusiva per il ciclo di quattro appuntamenti curato
+  da Arene Decoloniali. In programma "Camp de Thiaroye" di Ousmane Sembèn
+ e\,\n\nInfo: https://zero.eu/it/eventi/386004-decolonizz-azione\,roma/\n\
+ nDa Linceo
+URL:https://zero.eu/it/eventi/386004-decolonizz-azione,roma/
+END:VEVENT
+END:VCALENDAR

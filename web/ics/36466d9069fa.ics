@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:36466d9069fa@linceo
+DTSTAMP:20261129T111739Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20270301
+SUMMARY:Lee Gil Rae - "The Road to Eternity from Millennium Pine Tree"
+LOCATION:Museo Carlo Bilotti\, Museo Carlo Bilotti\, Roma
+DESCRIPTION:Prima mostra monografica romana dedicata al maestro della scu
+ ltura contemporanea asiatica. A cura di Vittoria Biasi\, con un contribut
+ o di\n\nInfo: https://zero.eu/it/eventi/385112-lee-gil-rae-the-road-to-et
+ ernity-from-millennium-pine-tree\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385112-lee-gil-rae-the-road-to-eternity-fro
+ m-millennium-pine-tree,roma/
+END:VEVENT
+END:VCALENDAR

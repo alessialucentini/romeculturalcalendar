@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:4b5382dca42a@linceo
-DTSTAMP:20261122T103501Z
+DTSTAMP:20261129T111739Z
 DTSTART;VALUE=DATE:20261218
 DTEND;VALUE=DATE:20270426
 SUMMARY:IL VILLAGGIO OLIMPICO DI ROMA
 LOCATION:MAXXI\, Via Guido Reni 4A\, Roma
 DESCRIPTION:focus · architetture dagli archivi del MAXXI · Il mondo in 
- 300.000 mq\n\nInfo: https://www.maxxi.art/events/il-villaggio-olimpico-di
- -roma/\n\nDa Linceo
+ trecentomila metri quadri\n\nInfo: https://www.maxxi.art/events/il-villag
+ gio-olimpico-di-roma/\n\nDa Linceo
 URL:https://www.maxxi.art/events/il-villaggio-olimpico-di-roma/
 END:VEVENT
 END:VCALENDAR

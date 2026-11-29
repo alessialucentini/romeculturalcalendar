@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:75307b9e3112@linceo
+DTSTAMP:20261129T111739Z
+DTSTART:20261202T184500Z
+DTEND:20261202T204500Z
+SUMMARY:Saranno Cult
+LOCATION:Greenwich\, Greenwich\, Roma
+DESCRIPTION:Bei Ricordi e Anomalìa Media presentano una rassegna cinemat
+ ografica di nuovi cult\, curata da Marcello Caporiccio\, in collaborazion
+ e con il\n\nInfo: https://zero.eu/it/eventi/386262-saranno-cult-girlt-2-d
+ icembre\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/386262-saranno-cult-girlt-2-dicembre,roma/
+END:VEVENT
+END:VCALENDAR

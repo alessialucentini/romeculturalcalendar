@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5a08fa56b1b1@linceo
+DTSTAMP:20261129T111739Z
+DTSTART:20261220T110000Z
+DTEND:20261220T130000Z
+SUMMARY:Natale con la JuniOrchestra Kids e Teen
+LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia\, Viale Piet
+ ro de Coubertin 30\, Roma
+DESCRIPTION:Rassegne\n\nInfo: https://santacecilia.it/concerto/natale-con
+ -la-juniorchestra-kids-e-teen/?replica=1617\n\nDa Linceo
+URL:https://santacecilia.it/concerto/natale-con-la-juniorchestra-kids-e-t
+ een/?replica=1617
+END:VEVENT
+END:VCALENDAR

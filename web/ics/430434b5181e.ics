@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:430434b5181e@linceo
+DTSTAMP:20261129T111739Z
+DTSTART:20261207T191500Z
+DTEND:20261207T211500Z
+SUMMARY:È andata così
+LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
+DESCRIPTION:Cecilia (Valentina Lodovini)\, determinata e appassionata\, d
+ ue figli a carico e tre relazioni fallite alle spalle. Per fronteggiare u
+ n’improvvisa situazione di crisi chiede aiuto agli uomini della sua vit
+ a: Christophe (Valerio Mastandrea)\, il suo primo grande amore e padre de
+ lla sua figlia maggiore\, regista teatrale che vive nel ricordo della sua
+  sfolgorante carriera. Guido (Leonardo Lidi)\, padre…\n\nInfo: https://
+ www.cinematroisi.it\n\nDa Linceo
+URL:https://www.cinematroisi.it
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:09086099a0fe@linceo
+DTSTAMP:20261129T111739Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+SUMMARY:“Laboratorio Arte Musica e Movimento” per “FormAzione per i
+ l Museo Gentile Open Merulana 2025-2026”
+LOCATION:Palazzo Merulana\, Via Merulana 121\, Roma
+DESCRIPTION:Info: https://www.palazzomerulana.it/events/laboratorio-arte-
+ musica-e-movimento-per-formazione-per-il-museo-gentile-open-merulana-2025
+ -2026/\n\nDa Linceo
+URL:https://www.palazzomerulana.it/events/laboratorio-arte-musica-e-movim
+ ento-per-formazione-per-il-museo-gentile-open-merulana-2025-2026/
+END:VEVENT
+END:VCALENDAR

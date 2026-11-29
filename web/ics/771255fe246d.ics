@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:771255fe246d@linceo
+DTSTAMP:20261129T111739Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261218
+SUMMARY:UnderGRAund III
+LOCATION:WSP photography\, WSP photography\, Roma
+DESCRIPTION:In mostra i risultati finali della edizione 2025-2026 dell’
+ omonimo laboratorio a cura di Daniela Silvestri e Massimiliano Tempesta\,
+  con il\n\nInfo: https://zero.eu/it/eventi/385646-undergraund-iii\,roma/\
+ n\nDa Linceo
+URL:https://zero.eu/it/eventi/385646-undergraund-iii,roma/
+END:VEVENT
+END:VCALENDAR

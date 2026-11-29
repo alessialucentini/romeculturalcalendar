@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:919c2f761edc@linceo
+DTSTAMP:20261129T111739Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261130
+SUMMARY:Zeptoverso
+LOCATION:Spazio Supernova\, Spazio Supernova\, Roma
+DESCRIPTION:Ventiquattrore di musica e luce dal vivo\, dalle 18:00 di sab
+ ato alle 18:00 di domenica. Con Daniele Rienzo\, Sebastiano Bottaro\,\n\n
+ Info: https://zero.eu/it/eventi/385328-zeptoverso\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385328-zeptoverso,roma/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fa785111e353@linceo
+DTSTAMP:20261129T111739Z
+DTSTART:20261203T200000Z
+DTEND:20261203T220000Z
+SUMMARY:Angel Bat Dawid
+LOCATION:Chiesa Evangelica Valdese\, Chiesa Evangelica Valdese\, Roma
+DESCRIPTION:Una vera chicca: l'artista della prolifica famiglia Internati
+ onal Anthem torna a Roma. Free e spiritual jazz\, spoken word poetry\; un
+ 'esperienza\n\nInfo: https://zero.eu/it/eventi/384434-angel-bat-dawid-chi
+ esa-valdese\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/384434-angel-bat-dawid-chiesa-valdese,roma/
+END:VEVENT
+END:VCALENDAR

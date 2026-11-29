@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7ed245c992b1@linceo
+DTSTAMP:20261129T111739Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20270124
+SUMMARY:Street Art for Planet Earth
+LOCATION:Rosso20sette arte contemporanea\, Rosso20sette arte contemporane
+ a\, Roma
+DESCRIPTION:Sabato 28 novembre 2026 alle ore 18.00\, Rosso20sette arte co
+ ntemporanea presenta Street Art for Planet Earth a cura e con un testo di
+  Edoardo Marcenar\n\nInfo: https://www.arte.it/calendario-arte/roma/mostr
+ a-street-art-for-planet-earth-104881\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-street-art-for-planet
+ -earth-104881
+END:VEVENT
+END:VCALENDAR

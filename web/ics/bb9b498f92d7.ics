@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bb9b498f92d7@linceo
+DTSTAMP:20261129T111739Z
+DTSTART:20261203T210000Z
+DTEND:20261203T230000Z
+SUMMARY:Le Motel
+LOCATION:30Formiche\, 30Formiche\, Roma
+DESCRIPTION:Il producer e dj belga\, fondatore di Maloca Records\, per la
+  prima volta a Roma. In serata anche Mistero Tirreno\,\n\nInfo: https://z
+ ero.eu/it/eventi/386172-le-motel\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/386172-le-motel,roma/
+END:VEVENT
+END:VCALENDAR

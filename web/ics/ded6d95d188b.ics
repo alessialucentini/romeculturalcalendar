@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ded6d95d188b@linceo
+DTSTAMP:20261129T111739Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261207
+SUMMARY:Vinàmico Festival
+LOCATION:Brancaleone\, Brancaleone\, Roma
+DESCRIPTION:Al Brancaleone un nuovo appuntamento dedicato al vino natural
+ e e artigianale. In programma degustazioni\, banchi d'assaggio\, incontri
+ \, dibattiti\, talk\, vinili\n\nInfo: https://zero.eu/it/eventi/381983-vi
+ namico-festival-dicembre-2026\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/381983-vinamico-festival-dicembre-2026,roma
+ /
+END:VEVENT
+END:VCALENDAR

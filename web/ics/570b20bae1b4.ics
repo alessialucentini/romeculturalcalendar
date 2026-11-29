@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:570b20bae1b4@linceo
+DTSTAMP:20261129T111739Z
+DTSTART;VALUE=DATE:20261129
+DTEND;VALUE=DATE:20261202
+SUMMARY:Rauschenberg & Chamberlain
+LOCATION:Gagosian Gallery\, Gagosian Gallery\, Roma
+DESCRIPTION:La sede romana della Gagosian Roma ospita una serie di instal
+ lazioni di Robert Rauschenberg e John Chamberlain\, tra cui tre\n\nInfo: 
+ https://zero.eu/it/eventi/384360-rauschenberg-chamberlain\,roma/\n\nDa Li
+ nceo
+URL:https://zero.eu/it/eventi/384360-rauschenberg-chamberlain,roma/
+END:VEVENT
+END:VCALENDAR

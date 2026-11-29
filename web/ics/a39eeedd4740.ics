@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a39eeedd4740@linceo
+DTSTAMP:20261129T111739Z
+DTSTART;VALUE=DATE:20261128
+DTEND;VALUE=DATE:20270330
+SUMMARY:Impressionisti in Normandia
+LOCATION:CASTELLO CONTI ACQUAVIVA D'ARAGONA
+DESCRIPTION:Un grande appuntamento culturale dedicato agli artisti più a
+ mati di sempre.\n\nInfo: https://www.artribune.com/mostre-evento-arte/imp
+ ressionisti-in-normandia-2/\n\nDa Linceo
+URL:https://www.artribune.com/mostre-evento-arte/impressionisti-in-norman
+ dia-2/
+END:VEVENT
+END:VCALENDAR
