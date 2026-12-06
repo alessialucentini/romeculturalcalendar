@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8aaccd8000bb@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20270226
+DTEND;VALUE=DATE:20270227
+SUMMARY:DANIELE NOVARA - NON MI SOMIGLIA PER NIENTE
+LOCATION:Teatro Ghione
+DESCRIPTION:[vc_row][vc_column][vc_single_image image=”18311″ img_siz
+ e=”full” alignment=”center” css=””][vc_empty_space height=”
+ 55px”][/vc_column][/vc_row][vc_row][vc_column width=”1/4″ css=”.v
+ c_custom_1659605420797{margin-top: -8px !important\;}”][vc_single_image
+  image=”18310″ img_size=”full” alignment=”center” css=””]
+ [vc_empty_space height=”25px”][/vc_column][vc_column width=”3/4″]
+  DANIELE NOVARA - NON MI S…\n\nInfo: https://www.teatroghione.it/spetta
+ coli/daniele-novara-non-mi-somiglia-per-niente/\n\nDa Linceo
+URL:https://www.teatroghione.it/spettacoli/daniele-novara-non-mi-somiglia
+ -per-niente/
+END:VEVENT
+END:VCALENDAR

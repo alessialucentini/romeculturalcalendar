@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:50dfa3fb223e@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261214
+SUMMARY:Filippo Quezel - "Tirannosauro"
+LOCATION:Teatro Basilica\, Teatro Basilica\, Roma
+DESCRIPTION:Un'indagine sulla famiglia\, i suoi ruoli e le sue tossicità
+ . Protagoniste due persone distanti che possono solo scriversi lettere: a
+ lcune\n\nInfo: https://zero.eu/it/eventi/385503-filippo-quezel-tirannosau
+ ro-teatrobasilica\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385503-filippo-quezel-tirannosauro-teatroba
+ silica,roma/
+END:VEVENT
+END:VCALENDAR

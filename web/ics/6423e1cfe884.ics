@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6423e1cfe884@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Galaxy '27 Opening
+LOCATION:Galaxy '27\, Galaxy '27\, Roma
+DESCRIPTION:Apre un nuovo spazio indipendente per l'arte a Montespaccato\
+ , su iniziativa degli artisti Edoardo Aruta e Theresa Maria Schlichtherle
+ . Un\n\nInfo: https://zero.eu/it/eventi/386941-galaxy-27-opening\,roma/\n
+ \nDa Linceo
+URL:https://zero.eu/it/eventi/386941-galaxy-27-opening,roma/
+END:VEVENT
+END:VCALENDAR

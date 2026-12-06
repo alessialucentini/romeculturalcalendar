@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:60375376959d@linceo
+DTSTAMP:20261206T111112Z
+DTSTART:20261207T190000Z
+DTEND:20261207T210000Z
+SUMMARY:Apollo 11: Riapertura straordinaria
+LOCATION:Apollo Undici\, Apollo Undici\, Roma
+DESCRIPTION:La sala dell'Esquilino riapre eccezionalmente\, approfittando
+  di una breve pausa dei lunghi lavori in corso. In programma stasera la p
+ roiezione\n\nInfo: https://zero.eu/it/eventi/386896-apollo-11-riapertura-
+ straordinaria\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/386896-apollo-11-riapertura-straordinaria,r
+ oma/
+END:VEVENT
+END:VCALENDAR

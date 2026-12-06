@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:97a8ec346667@linceo
+DTSTAMP:20261206T111112Z
+DTSTART:20261215T183000Z
+DTEND:20261215T203000Z
+SUMMARY:Sonic Yolk x Shhh/Peaceful
+LOCATION:30Formiche\, 30Formiche\, Roma
+DESCRIPTION:I due progetti insieme all'Istituto Italiano di Cultura Polac
+ ca presentano i live hardcore rap sperimentale di TONFA e Krenz da\n\nInf
+ o: https://zero.eu/it/eventi/386029-sonic-yolk-x-shhh-peaceful\,roma/\n\n
+ Da Linceo
+URL:https://zero.eu/it/eventi/386029-sonic-yolk-x-shhh-peaceful,roma/
+END:VEVENT
+END:VCALENDAR

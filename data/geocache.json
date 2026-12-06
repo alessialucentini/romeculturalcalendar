@@ -5,6 +5,10 @@
 "21art|21art, roma": null,
 "30formiche|30formiche, roma": null,
 "aaie center for contemporary art|aaie center for contemporary art, roma": null,
+"accademia d'ungheria|accademia d'ungheria, roma": [
+41.8945994,
+12.4695192
+],
 "accademia di belle arti - roma|accademia di belle arti - roma, roma": [
 41.9073592,
 12.4753361
@@ -50,6 +54,7 @@
 12.4621171
 ],
 "anna marra contemporanea|anna marra contemporanea, roma": null,
+"apollo undici|apollo undici, roma": null,
 "appartamenti segreti doria pamphilj|appartamenti segreti doria pamphilj, roma": null,
 "arcade club|arcade club, roma": null,
 "archivio di stato di roma|archivio di stato di roma, roma": [
@@ -79,6 +84,10 @@
 "auditorium parco della musica|viale pietro de coubertin 30, roma": [
 41.93,
 12.4747
+],
+"bar san calisto|bar san calisto, roma": [
+41.8890547,
+12.4707375
 ],
 "bar volo|bar volo, roma": [
 41.8793311,
@@ -123,13 +132,22 @@
 41.8733879,
 12.4937668
 ],
+"casa del jazz|casa del jazz, roma": [
+41.8733879,
+12.4937668
+],
 "casa dell'architettura|casa dell'architettura, roma": [
 41.8977085,
 12.5029203
 ],
+"casa di goethe|casa di goethe, roma": [
+41.9090468,
+12.4771678
+],
 "casa internazionale delle donne|casa internazionale delle donne, roma": null,
 "casa museo boncompagni ludovisi|casa museo boncompagni ludovisi, roma": null,
 "casa museo hendrik christian andersen|casa museo hendrik christian andersen, roma": null,
+"casa pasolini|casa pasolini, roma": null,
 "casa vuota|casa vuota, roma": null,
 "casale dei cedrati|casale dei cedrati, roma": [
 41.8890832,
@@ -142,6 +160,10 @@
 "casetta rossa|casetta rossa, roma": [
 41.8648911,
 12.4886712
+],
+"casina di raffaello|casina di raffaello, roma": [
+41.9128269,
+12.4865731
 ],
 "casino dei principi - musei di villa torlonia|casino dei principi - musei di villa torlonia, roma": null,
 "castel sant'angelo|castel sant'angelo, roma": [
@@ -263,7 +285,9 @@
 41.9033963,
 12.4856484
 ],
+"galaxy '27|galaxy '27, roma": null,
 "galerie rolando anselmi|galerie rolando anselmi, roma": null,
+"galleria alessandra bonomo|galleria alessandra bonomo, roma": null,
 "galleria biblioteca angelica|galleria biblioteca angelica, roma": null,
 "galleria borghese|galleria borghese, roma": [
 41.9141133,
@@ -308,6 +332,14 @@
 ],
 "gallerie, fondazioni, studi e istituti in tutta roma|mappa e calendario su romeartweek.com": null,
 "gallery morphè|gallery morphè, roma": null,
+"gazometro ostiense|gazometro ostiense, roma": [
+41.8695039,
+12.4746983
+],
+"gazometro|gazometro, roma": [
+41.8695039,
+12.4746983
+],
 "greenwich|greenwich, roma": [
 41.8788587,
 12.4741095
@@ -372,6 +404,7 @@
 ],
 "lateral|lateral, roma": null,
 "lavatoio contumaciale|lavatoio contumaciale, roma": null,
+"libreria sotterranea|libreria sotterranea, roma": null,
 "liminal space|liminal space, roma": null,
 "linea bar|linea bar, roma": null,
 "lorcan o'neill|lorcan o'neill, roma": [
@@ -389,6 +422,10 @@
 12.540208
 ],
 "mam – media art museum|mam – media art museum, roma": null,
+"mashroom|mashroom, roma": [
+41.854987,
+12.4790066
+],
 "mattatoio di roma|mattatoio di roma, roma": [
 41.9013511,
 12.5775934
@@ -450,6 +487,7 @@
 41.8926663,
 12.482201
 ],
+"musei di san salvatore in lauro|musei di san salvatore in lauro, roma": null,
 "musei di villa torlonia|musei di villa torlonia, roma": null,
 "museo boncompagni ludovisi|museo boncompagni ludovisi, roma": [
 41.9086748,
@@ -476,6 +514,10 @@
 12.488288
 ],
 "museo del corso - polo museale|museo del corso - polo museale, roma": null,
+"museo del genio|museo del genio, roma": [
+41.9228836,
+12.4609327
+],
 "museo dell'ara pacis|museo dell'ara pacis, roma": [
 41.9061386,
 12.4754631
@@ -518,6 +560,7 @@
 41.895756,
 12.5061957
 ],
+"nuovo teatro ateneo|nuovo teatro ateneo, roma": null,
 "officine fotografiche roma|officine fotografiche roma, roma": [
 41.864708,
 12.4809347
@@ -554,6 +597,7 @@
 41.8937,
 12.5041
 ],
+"palazzo poli - istituto centrale per la grafica|palazzo poli - istituto centrale per la grafica, roma": null,
 "palazzo san lorenzo|palazzo san lorenzo, roma": null,
 "palazzo uffici dell'eur|palazzo uffici dell'eur, roma": null,
 "palazzo uffici|palazzo uffici, roma": [
@@ -848,6 +892,10 @@
 12.4762122
 ],
 "von buren contemporary|von buren contemporary, roma": null,
+"wegil|wegil, roma": [
+41.8846619,
+12.4720736
+],
 "wishlist club|wishlist club, roma": [
 41.8994468,
 12.5182211
@@ -855,5 +903,9 @@
 "wsp photography|wsp photography, roma": null,
 "wunderkammern|wunderkammern, roma": null,
 "z2o project|z2o project, roma": null,
-"z2o sara zanin|z2o sara zanin, roma": null
+"z2o sara zanin|z2o sara zanin, roma": null,
+"zazie nel metró|zazie nel metró, roma": [
+41.8911016,
+12.5313104
+]
 }

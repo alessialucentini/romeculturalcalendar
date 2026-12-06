@@ -5,10 +5,10 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:3121e39a83a8@linceo
-DTSTAMP:20261129T111739Z
+DTSTAMP:20261206T111112Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261214
-SUMMARY:Racconti romani
+SUMMARY:Racconti Romani
 LOCATION:Teatro di Roma · Teatro Torlonia
 DESCRIPTION:Info: https://www.teatrodiroma.net/spettacoli/il-teatro-e-vit
  a-la-stagione-2026-2027-del-teatro-di-roma/teatro-torlonia/racconti-roman

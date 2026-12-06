@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9f2d854a73a3@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20270208
+SUMMARY:Tommaso Ragnisco. Antropolis - Fiori della conoscenza
+LOCATION:Palazzo Poli - Istituto Centrale per la Grafica\, Palazzo Poli -
+  Istituto Centrale per la Grafica\, Roma
+DESCRIPTION:Dal 4 dicembre 2026 al 7 febbraio 2027 Palazzo Poli\, sede de
+ ll’Istituto Centrale per la Grafica\, ospita Antropolis - Fiori della c
+ onoscenza\, la \n\nInfo: https://www.arte.it/calendario-arte/roma/mostra-
+ tommaso-ragnisco-antropolis-fiori-della-conoscenza-104912\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-tommaso-ragnisco-antr
+ opolis-fiori-della-conoscenza-104912
+END:VEVENT
+END:VCALENDAR

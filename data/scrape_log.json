@@ -1,5 +1,5 @@
 {
- "run": "2026-11-29T11:17:14+00:00",
+ "run": "2026-12-06T11:10:43+00:00",
  "sources": [
   {
    "source": "roma-culture-zètema-estate-romana",
@@ -16,14 +16,14 @@
   {
    "source": "artribune",
    "url": "https://www.artribune.com",
-   "status": "ok",
-   "events": 2
+   "status": "vuoto (nessun JSON-LD/ICS: serve un parser dedicato)",
+   "events": 0
   },
   {
    "source": "maxxi",
    "url": "https://www.maxxi.art",
    "status": "ok",
-   "events": 47
+   "events": 49
   },
   {
    "source": "macro",
@@ -71,7 +71,7 @@
    "source": "gallerie-nazionali-barberini-corsini",
    "url": "https://barberinicorsini.org/calendario/",
    "status": "ok",
-   "events": 2
+   "events": 3
   },
   {
    "source": "palazzo-bonaparte",
@@ -82,8 +82,8 @@
   {
    "source": "palazzo-merulana",
    "url": "https://www.palazzomerulana.it/events/",
-   "status": "ok",
-   "events": 1
+   "status": "vuoto (nessun JSON-LD/ICS: serve un parser dedicato)",
+   "events": 0
   },
   {
    "source": "operativa-arte-contemporanea",
@@ -149,7 +149,7 @@
    "source": "teatro-quirino",
    "url": "https://www.teatroquirino.it/calendario/",
    "status": "ok",
-   "events": 84
+   "events": 100
   },
   {
    "source": "teatro-biblioteca-quarticciolo",
@@ -167,7 +167,7 @@
    "source": "auditorium-parco-della-musica",
    "url": "https://www.auditorium.com",
    "status": "ok",
-   "events": 65
+   "events": 64
   },
   {
    "source": "accademia-nazionale-di-santa-cecilia",
@@ -185,13 +185,13 @@
    "source": "casa-del-cinema",
    "url": "https://www.casadelcinema.it/it/",
    "status": "ok",
-   "events": 8
+   "events": 6
   },
   {
    "source": "cinema-troisi",
    "url": "https://www.cinematroisi.it",
    "status": "ok",
-   "events": 192
+   "events": 120
   },
   {
    "source": "la-feltrinelli-eventi",
@@ -209,13 +209,13 @@
    "source": "arte-it",
    "url": "https://www.arte.it/calendario-arte/roma",
    "status": "ok",
-   "events": 53
+   "events": 59
   },
   {
    "source": "zero-roma",
    "url": "https://zero.eu/it/roma/eventi/",
    "status": "ok",
-   "events": 140
+   "events": 152
   },
   {
    "source": "romadiffusa",
@@ -227,7 +227,7 @@
    "source": "teatro-brancaccio",
    "url": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/",
    "status": "ok",
-   "events": 157
+   "events": 165
   },
   {
    "source": "teatro-vittoria",
@@ -244,8 +244,8 @@
   {
    "source": "teatro-ghione",
    "url": "https://www.teatroghione.it/",
-   "status": "errore: ReadTimeout: HTTPSConnectionPool(host='www.teatroghione.it', port=443): Read timed out. (read timeout=20)",
-   "events": 0
+   "status": "ok",
+   "events": 30
   }
  ]
 }

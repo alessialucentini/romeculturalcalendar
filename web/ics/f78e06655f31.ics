@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f78e06655f31@linceo
+DTSTAMP:20261206T111112Z
+DTSTART:20261226T153000Z
+DTEND:20261226T173000Z
+SUMMARY:Ritroviamoci!
+LOCATION:MAXXI\, Via Guido Reni 4A\, Roma
+DESCRIPTION:attività educativa · MAXXI in famiglia\n\nInfo: https://www
+ .maxxi.art/events/ritroviamoci/\n\nDa Linceo
+URL:https://www.maxxi.art/events/ritroviamoci/
+END:VEVENT
+END:VCALENDAR

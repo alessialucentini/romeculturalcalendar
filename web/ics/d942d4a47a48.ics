@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d942d4a47a48@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20270208
+SUMMARY:Callas e Pasolini. Medea e il mito.
+LOCATION:Casa Pasolini\, Casa Pasolini\, Roma
+DESCRIPTION:Una mostra racconta il rapporto (strettissimo) tra il regista
+  e la grande soprano\, nato sul set del film "Medea".\n\nInfo: https://ze
+ ro.eu/it/eventi/386359-callas-e-pasolini-medea-e-il-mito\,roma/\n\nDa Lin
+ ceo
+URL:https://zero.eu/it/eventi/386359-callas-e-pasolini-medea-e-il-mito,ro
+ ma/
+END:VEVENT
+END:VCALENDAR

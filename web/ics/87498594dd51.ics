@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:87498594dd51@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20270118
+SUMMARY:Futura Umanità\, il movimento delle lavoratrici e dei lavoratori
+LOCATION:Mattatoio\, Mattatoio\, Roma
+DESCRIPTION:Una mostra ricorda l'anniversario dello sciopero generale del
+  1969 e Sciopero Generale dell’Autunno Caldo e celebra contemporaneamen
+ te i 135 anni\n\nInfo: https://zero.eu/it/eventi/384504-futura-umanita-il
+ -movimento-delle-lavoratrici-e-dei-lavoratori\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/384504-futura-umanita-il-movimento-delle-la
+ voratrici-e-dei-lavoratori,roma/
+END:VEVENT
+END:VCALENDAR

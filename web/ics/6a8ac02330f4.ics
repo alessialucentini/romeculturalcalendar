@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6a8ac02330f4@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20270207
+SUMMARY:Elena Bellantoni - "Nessuna lingua è innocente"
+LOCATION:z2o Project\, z2o Project\, Roma
+DESCRIPTION:Prima mostra dell'artista negli spazi della galleria\, a cura
+  di Cecilia Canziani. Opening martedì 2 dicembre dalle 18:00 alle 21:00.
+ \n\nInfo: https://zero.eu/it/eventi/385130-elena-bellantoni-nessuna-lingu
+ a-e-innocente-nemmeno-la-mia\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385130-elena-bellantoni-nessuna-lingua-e-in
+ nocente-nemmeno-la-mia,roma/
+END:VEVENT
+END:VCALENDAR

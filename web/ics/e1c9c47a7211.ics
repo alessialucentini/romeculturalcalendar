@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e1c9c47a7211@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Joan Jonas - "Drawings Past and Present"
+LOCATION:Galleria Alessandra Bonomo\, Galleria Alessandra Bonomo\, Roma
+DESCRIPTION:Dopo dieci anni la galleria presenta una nuova personale di J
+ oan Jonas\, concepita dall’artista per gli spazi della galleria. La\n\n
+ Info: https://zero.eu/it/eventi/383464-joan-jonas-drawings-past-and-prese
+ nt\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/383464-joan-jonas-drawings-past-and-present
+ ,roma/
+END:VEVENT
+END:VCALENDAR

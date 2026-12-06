@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1b479cc43e1f@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20270316
+DTEND;VALUE=DATE:20270317
+SUMMARY:L'UOMO\, LA BESTIA E LA VIRTU'
+LOCATION:Teatro Quirino\, Via delle Vergini 7\, Roma
+DESCRIPTION:Info: https://www.teatroquirino.it/eventi/luomo-la-bestia-e-l
+ a-virtu-2027-03-16/\n\nDa Linceo
+URL:https://www.teatroquirino.it/eventi/luomo-la-bestia-e-la-virtu-2027-0
+ 3-16/
+END:VEVENT
+END:VCALENDAR

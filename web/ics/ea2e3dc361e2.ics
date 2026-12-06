@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ea2e3dc361e2@linceo
+DTSTAMP:20261206T111112Z
+DTSTART:20261210T200000Z
+DTEND:20261210T220000Z
+SUMMARY:A Nice Noise
+LOCATION:Alcazar\, Alcazar\, Roma
+DESCRIPTION:Torna dal vivo la formazione che vede insieme il trio di avan
+ t-jazz romano She’s Analog e la creatività di Adele\n\nInfo: https://z
+ ero.eu/it/eventi/386515-a-nice-noise-alcazar\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/386515-a-nice-noise-alcazar,roma/
+END:VEVENT
+END:VCALENDAR

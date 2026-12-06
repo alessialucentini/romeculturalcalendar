@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:798efb05dc92@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20270309
+DTEND;VALUE=DATE:20270310
+SUMMARY:LE SERVE
+LOCATION:Teatro Quirino\, Via delle Vergini 7\, Roma
+DESCRIPTION:Info: https://www.teatroquirino.it/eventi/tre-donne-alte-2027
+ -03-09/\n\nDa Linceo
+URL:https://www.teatroquirino.it/eventi/tre-donne-alte-2027-03-09/
+END:VEVENT
+END:VCALENDAR

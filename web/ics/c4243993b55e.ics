@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c4243993b55e@linceo
+DTSTAMP:20261206T111112Z
+DTSTART:20261210T140000Z
+DTEND:20261210T160000Z
+SUMMARY:Orazio Fiume – Giornata di studi
+LOCATION:Auditorium Parco della Musica\, Viale Pietro de Coubertin 30\, R
+ oma
+DESCRIPTION:Classica\n\nInfo: https://santacecilia.it/concerto/orazio-fiu
+ me-giornata-di-studi/?replica=1872\n\nDa Linceo
+URL:https://santacecilia.it/concerto/orazio-fiume-giornata-di-studi/?repl
+ ica=1872
+END:VEVENT
+END:VCALENDAR

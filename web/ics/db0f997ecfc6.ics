@@ -5,17 +5,15 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:db0f997ecfc6@linceo
-DTSTAMP:20261129T111739Z
+DTSTAMP:20261206T111112Z
 DTSTART;VALUE=DATE:20261112
 DTEND;VALUE=DATE:20270329
 SUMMARY:Una stanza per Bene. Tracce di quattro spettacoli di Carmelo Bene
 LOCATION:MACRO - Museo di Arte Contemporanea\, MACRO - Museo di Arte Cont
  emporanea\, Roma
-DESCRIPTION:Il MACRO presenta dal 12 novembre 2026 al 28 marzo 2027 Una s
- tanza per Bene. Tracce di quattro lavori di Carmelo Bene\, una mostra a c
- ura di Claudio Fa\n\nInfo: https://www.arte.it/calendario-arte/roma/mostr
- a-una-stanza-per-bene-tracce-di-quattro-spettacoli-di-carmelo-bene-104779
- \n\nDa Linceo
+DESCRIPTION:Info: https://www.arte.it/calendario-arte/roma/mostra-una-sta
+ nza-per-bene-tracce-di-quattro-spettacoli-di-carmelo-bene-104779\n\nDa Li
+ nceo
 URL:https://www.arte.it/calendario-arte/roma/mostra-una-stanza-per-bene-t
  racce-di-quattro-spettacoli-di-carmelo-bene-104779
 END:VEVENT

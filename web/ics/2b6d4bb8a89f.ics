@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2b6d4bb8a89f@linceo
+DTSTAMP:20261206T111112Z
+DTSTART:20261211T183000Z
+DTEND:20261211T203000Z
+SUMMARY:CHRISTMAS GALA 2026
+LOCATION:Teatro dell'Opera di Roma\, Piazza Beniamino Gigli 7\, Roma
+DESCRIPTION:Info: https://www.operaroma.it/spettacoli/christmas-gala-2026
+ _1/\n\nDa Linceo
+URL:https://www.operaroma.it/spettacoli/christmas-gala-2026_1/
+END:VEVENT
+END:VCALENDAR

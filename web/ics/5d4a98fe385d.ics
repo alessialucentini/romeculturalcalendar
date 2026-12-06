@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5d4a98fe385d@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20270116
+SUMMARY:La Natività
+LOCATION:Musei di San Salvatore in Lauro\, Musei di San Salvatore in Laur
+ o\, Roma
+DESCRIPTION:Dal 4 dicembre al 15 gennaio 2027\, durante il periodo dell
+ ’Avvento e del Natale di quest’anno\, i Musei di San Salvatore in Lau
+ ro&nbsp\n\nInfo: https://www.arte.it/calendario-arte/roma/mostra-la-nativ
+ ità-104968\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-la-natività-104968
+END:VEVENT
+END:VCALENDAR

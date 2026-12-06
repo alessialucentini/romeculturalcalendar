@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:26eda721ad2d@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20270215
+SUMMARY:F.O.O.L._Falling Out of Love: 2007–2027
+LOCATION:MACRO\, MACRO\, Roma
+DESCRIPTION:Il performer e coreografo viene celebrato dal MACRO con una r
+ etrospettiva a cura di Elena Magini\, che ne ripercorre la\n\nInfo: https
+ ://zero.eu/it/eventi/386476-f-o-o-l-_falling-out-of-love-2007-2027\,roma/
+ \n\nDa Linceo
+URL:https://zero.eu/it/eventi/386476-f-o-o-l-_falling-out-of-love-2007-20
+ 27,roma/
+END:VEVENT
+END:VCALENDAR

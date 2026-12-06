@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f9416c839a12@linceo
+DTSTAMP:20261206T111112Z
+DTSTART:20261211T180000Z
+DTEND:20261211T200000Z
+SUMMARY:Sol Invictus
+LOCATION:Istituto Svizzero di Roma\, Istituto Svizzero di Roma\, Roma
+DESCRIPTION:Anche quest’anno l’Istituto Svizzero celebra il solstizio
+  d’inverno attraverso una programmazione di performance\, live e dj set
+ .\n\nInfo: https://zero.eu/it/eventi/386478-sol-invictus-2026-roma\,roma/
+ \n\nDa Linceo
+URL:https://zero.eu/it/eventi/386478-sol-invictus-2026-roma,roma/
+END:VEVENT
+END:VCALENDAR

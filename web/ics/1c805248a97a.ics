@@ -5,16 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:1c805248a97a@linceo
-DTSTAMP:20261129T111739Z
+DTSTAMP:20261206T111112Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20270301
 SUMMARY:Gordon Matta-Clark. Not the Work… The Worker
 LOCATION:MAXXI Museo nazionale delle arti del XXI secolo\, MAXXI Museo na
  zionale delle arti del XXI secolo\, Roma
-DESCRIPTION:Dal 13 novembre 2026 al 28 febbraio 2027\, il MAXXI Museo naz
- ionale delle arti del XXI secolo presenta la mostra Gordon Matta-Clark. N
- ot the Work&helli\n\nInfo: https://www.arte.it/calendario-arte/roma/mostr
- a-gordon-matta-clark-not-the-work-the-worker-104906\n\nDa Linceo
+DESCRIPTION:Info: https://www.arte.it/calendario-arte/roma/mostra-gordon-
+ matta-clark-not-the-work-the-worker-104906\n\nDa Linceo
 URL:https://www.arte.it/calendario-arte/roma/mostra-gordon-matta-clark-no
  t-the-work-the-worker-104906
 END:VEVENT

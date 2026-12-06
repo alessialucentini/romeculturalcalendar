@@ -5,15 +5,18 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:5fa475fd1782@linceo
-DTSTAMP:20261129T111739Z
+DTSTAMP:20261206T111112Z
 DTSTART:20261214T180000Z
 DTEND:20261214T200000Z
 SUMMARY:IL GRANDE GIAFFA
 LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
-DESCRIPTION:RACCONTA DI GIACOMO\, UN CINQUANTENNE CHE SI SENTE INVISIBILE
-  E IGNORATO DA TUTTI. QUANDO ARRIVA IN CITTÃ€ GIASON\, GIACOMO VEDE IN
-  LUI UN MODELLO DA IMITARE PER OTTENERE FINALMENTE LATTENZIONE E IL RIC\n
- \nInfo: https://www.cinematroisi.it\n\nDa Linceo
+DESCRIPTION:Giacomo Falta è un uomo ignorato da tutti\, incapace di trov
+ are un suo posto nel mondo. Quando incontra il carismatico Grande Giason\
+ , l'uomo rappresenta tutto ciò che ha sempre voluto essere\, Giacomo com
+ pie il passo rischioso\, convinto che basti indossare una maschera divers
+ a per sentirsi finalmente compreso. È l'inizio di una lunga notte in cui
+  il confine tra identità e illusione si sfuma sempre…\n\nInfo: https:/
+ /www.cinematroisi.it\n\nDa Linceo
 URL:https://www.cinematroisi.it
 END:VEVENT
 END:VCALENDAR

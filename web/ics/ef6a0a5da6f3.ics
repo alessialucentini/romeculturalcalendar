@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ef6a0a5da6f3@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270426
+SUMMARY:LUNA P’ART
+LOCATION:Museo del Genio\, Museo del Genio\, Roma
+DESCRIPTION:Come ci si avvicina di solito a un’opera d’arte? La osser
+ viamo\, leggiamo una didascalia\, filtriamo la conoscenza attraverso la r
+ agione\, tr\n\nInfo: https://www.arte.it/calendario-arte/roma/mostra-luna
+ -p-art-104751\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-luna-p-art-104751
+END:VEVENT
+END:VCALENDAR

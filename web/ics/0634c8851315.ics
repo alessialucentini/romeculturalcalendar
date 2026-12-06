@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0634c8851315@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Domenica al museo
+LOCATION:Roma luoghi vari\, Roma luoghi vari\, Roma
+DESCRIPTION:Ogni prima domenica del mese\, l’iniziativa ministeriale "D
+ omenica al museo" vi porta gratis nei musei e nelle aree archeologiche st
+ atali.\n\nInfo: https://zero.eu/it/eventi/385514-domenica-al-museo-6-dice
+ mbre-2026\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385514-domenica-al-museo-6-dicembre-2026,ro
+ ma/
+END:VEVENT
+END:VCALENDAR

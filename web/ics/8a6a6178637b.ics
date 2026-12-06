@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8a6a6178637b@linceo
+DTSTAMP:20261206T111112Z
+DTSTART:20261222T200000Z
+DTEND:20261222T220000Z
+SUMMARY:Noemi
+LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia\, Viale Piet
+ ro de Coubertin 30\, Roma
+DESCRIPTION:Pop/Rock\n\nInfo: https://www.auditorium.com/it/event/noemi-3
+ /\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/noemi-3/
+END:VEVENT
+END:VCALENDAR

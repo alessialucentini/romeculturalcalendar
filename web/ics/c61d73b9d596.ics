@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c61d73b9d596@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20270308
+SUMMARY:Il capolavoro ferito. La cattura di Cristo di Odessa
+LOCATION:Palazzo Barberini\, Via delle Quattro Fontane 13\, Roma
+DESCRIPTION:Il Ministero della Cultura italiano e il Ministero della Cult
+ ura ucraino presentano a Palazzo Barberini la Cattura di Cristo del Museo
+  dell’Arte Occidentale e Orientale …\n\nInfo: https://barberinicorsin
+ i.org/evento/il-capolavoro-ferito-la-cattura-di-cristo-di-odessa/\n\nDa L
+ inceo
+URL:https://barberinicorsini.org/evento/il-capolavoro-ferito-la-cattura-d
+ i-cristo-di-odessa/
+END:VEVENT
+END:VCALENDAR

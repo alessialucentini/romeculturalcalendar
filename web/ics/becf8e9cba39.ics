@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:becf8e9cba39@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261205
+DTEND;VALUE=DATE:20270510
+SUMMARY:TOC TOC. Bruno Munari 1945: dentro i libri!
+LOCATION:Casina di Raffaello\, Casina di Raffaello\, Roma
+DESCRIPTION:Dal 5 dicembre 2026 al 9 maggio 2027 a Casina di Raffaello in
+  Villa Borghese arriva la mostra TOC TOC. Bruno Munari 1945\n\nInfo: http
+ s://www.arte.it/calendario-arte/roma/mostra-toc-toc-bruno-munari-1945-den
+ tro-i-libri-104959\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-toc-toc-bruno-munari-
+ 1945-dentro-i-libri-104959
+END:VEVENT
+END:VCALENDAR

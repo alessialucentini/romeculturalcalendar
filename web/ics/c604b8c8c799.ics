@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c604b8c8c799@linceo
+DTSTAMP:20261206T111112Z
+DTSTART:20261208T110000Z
+DTEND:20261208T130000Z
+SUMMARY:The Table
+LOCATION:Porte Rosse\, Porte Rosse\, Roma
+DESCRIPTION:Una giornata dedicata alla ceramica\, all’incontro e alla c
+ ondivisione\, con un grande tavolo che riunirà ceramisti e pubblico: ogn
+ i espositore\n\nInfo: https://zero.eu/it/eventi/385662-the-table-porte-ro
+ sse\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385662-the-table-porte-rosse,roma/
+END:VEVENT
+END:VCALENDAR

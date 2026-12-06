@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5e10baae6cef@linceo
+DTSTAMP:20261206T111112Z
+DTSTART:20270512T190000Z
+DTEND:20270512T210000Z
+SUMMARY:Live 2027
+LOCATION:Teatro Brancaccio\, Via Merulana 244\, Roma
+DESCRIPTION:Dopo essersi fatto conoscere dal grande pubblico grazie a X F
+ actor 2026\, Teo Bok è pronto a portare la sua […]\n\nInfo: https://te
+ atrobrancaccio.it/spettacoli/stagione-2026-2027/live-2027/\n\nDa Linceo
+URL:https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/live-2027/
+END:VEVENT
+END:VCALENDAR

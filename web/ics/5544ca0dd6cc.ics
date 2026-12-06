@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5544ca0dd6cc@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261212
+DTEND;VALUE=DATE:20261213
+SUMMARY:Mauricio Dias & Walter Riedweg – “Follia”
+LOCATION:Auditorium Parco della Musica\, Viale Pietro de Coubertin 30\, R
+ oma
+DESCRIPTION:Mostre | Festival\n\nInfo: https://www.auditorium.com/it/even
+ t/mauricio-dias-walter-riedweg-follia/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/mauricio-dias-walter-riedweg-foll
+ ia/
+END:VEVENT
+END:VCALENDAR

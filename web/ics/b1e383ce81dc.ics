@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b1e383ce81dc@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20270201
+SUMMARY:Marco Scarpi - "Joker Smoker"
+LOCATION:Spazio Amanita\, Spazio Amanita\, Roma
+DESCRIPTION:Personale dedicata all'artista veneziano classe '98.\n\nInfo:
+  https://zero.eu/it/eventi/385655-marco-scarpi-joker-smoker\,roma/\n\nDa 
+ Linceo
+URL:https://zero.eu/it/eventi/385655-marco-scarpi-joker-smoker,roma/
+END:VEVENT
+END:VCALENDAR

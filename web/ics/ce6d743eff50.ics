@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ce6d743eff50@linceo
+DTSTAMP:20261206T111112Z
+DTSTART:20261210T210000Z
+DTEND:20261210T230000Z
+SUMMARY:Elio Gabalo
+LOCATION:30Formiche\, 30Formiche\, Roma
+DESCRIPTION:Debutto romano per il nuovo progetto cantautoriale di Stefano
+  Isaia\, già Piramide di Sangue\, Movie Star Junkies e Lame.\n\nInfo: ht
+ tps://zero.eu/it/eventi/386180-elio-gabalo\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/386180-elio-gabalo,roma/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:54f73a6cb79a@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20270123
+SUMMARY:Kim Westfall - "The Gap"
+LOCATION:T293\, T293\, Roma
+DESCRIPTION:Con fare pittorico\, l'artista coreana realizza attraverso te
+ ssuti e fibre immagini che raccontano di confini remoti e zone di esclusi
+ one\n\nInfo: https://zero.eu/it/eventi/384322-kim-westfall-the-gap\,roma/
+ \n\nDa Linceo
+URL:https://zero.eu/it/eventi/384322-kim-westfall-the-gap,roma/
+END:VEVENT
+END:VCALENDAR

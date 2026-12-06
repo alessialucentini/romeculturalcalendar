@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dc8e019acf07@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20270405
+SUMMARY:Arte e Giustizia. Volti\, Corpi\, Simboli
+LOCATION:Castel Sant'Angelo\, Castel Sant'Angelo\, Roma
+DESCRIPTION:È stata inaugurata dal Presidente della Repubblica Sergio Ma
+ ttarella\, a Castel Sant’Angelo\, la mostra Arte e Giustizia. Volti\, C
+ orpi\, Sim\n\nInfo: https://www.arte.it/calendario-arte/roma/mostra-arte-
+ e-giustizia-volti-corpi-simboli-104969\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-arte-e-giustizia-volt
+ i-corpi-simboli-104969
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:70539c9e5f96@linceo
+DTSTAMP:20261206T111112Z
+DTSTART:20261213T170000Z
+DTEND:20261213T190000Z
+SUMMARY:A Dixieland Christmas
+LOCATION:Auditorium Parco della Musica · Sala Petrassi\, Viale Pietro de
+  Coubertin 30\, Roma
+DESCRIPTION:Jazz | Festival\n\nInfo: https://www.auditorium.com/it/event/
+ a-dixieland-christmas/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/a-dixieland-christmas/
+END:VEVENT
+END:VCALENDAR

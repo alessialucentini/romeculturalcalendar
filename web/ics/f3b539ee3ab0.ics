@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f3b539ee3ab0@linceo
+DTSTAMP:20261206T111112Z
+DTSTART:20261211T210000Z
+DTEND:20261211T230000Z
+SUMMARY:Fuck Normality w/ Dame Area
+LOCATION:L'Alibi\, L'Alibi\, Roma
+DESCRIPTION:Da Barcellona\, un carico di suoni industrial neri come la pe
+ ce. Prima e dopo dj set a cura di A-Tweed\,\n\nInfo: https://zero.eu/it/e
+ venti/385298-fuck-normality-w-dame-area-alibi\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385298-fuck-normality-w-dame-area-alibi,rom
+ a/
+END:VEVENT
+END:VCALENDAR

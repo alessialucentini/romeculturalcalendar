@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:91ec48c51b26@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20270117
+SUMMARY:Liana Ghukasyan - "Chambres Séparées"
+LOCATION:AAIE Center For Contemporary Art\, AAIE Center For Contemporary 
+ Art\, Roma
+DESCRIPTION:In mostra lavori su tela e un installazione che hanno come pu
+ nto di partenza il letto\, il luogo della casa\n\nInfo: https://zero.eu/i
+ t/eventi/386734-liana-ghukasyan-chambres-separees\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/386734-liana-ghukasyan-chambres-separees,ro
+ ma/
+END:VEVENT
+END:VCALENDAR

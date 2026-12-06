@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:53469e34c229@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261214
+SUMMARY:Carlo Bernardini - "Il buio di cristallo"
+LOCATION:Fondazione Volume!\, Fondazione Volume!\, Roma
+DESCRIPTION:In mostra il nuovo lavoro dell'artista\, che con la sua fibra
+  ottica luminosa ridisegnerà gli spazi della Fondazione. Opening domenic
+ a\n\nInfo: https://zero.eu/it/eventi/386449-carlo-bernardini-il-buio-di-c
+ ristallo\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/386449-carlo-bernardini-il-buio-di-cristall
+ o,roma/
+END:VEVENT
+END:VCALENDAR

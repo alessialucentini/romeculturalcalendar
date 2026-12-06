@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9b2c0b9cf21a@linceo
+DTSTAMP:20261206T111112Z
+DTSTART:20261206T180000Z
+DTEND:20261206T200000Z
+SUMMARY:Eraserhead Soundscape
+LOCATION:Zazie nel metró\, Zazie nel metró\, Roma
+DESCRIPTION:Mauro Remiddi e Roberto Fega sonorizzeranno i suono e le sono
+ rità del lungometraggio di Lynch.\n\nInfo: https://zero.eu/it/eventi/386
+ 673-eraserhead-soundscape\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/386673-eraserhead-soundscape,roma/
+END:VEVENT
+END:VCALENDAR

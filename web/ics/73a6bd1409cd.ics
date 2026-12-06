@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:73a6bd1409cd@linceo
+DTSTAMP:20261206T111112Z
+DTSTART:20261207T150000Z
+DTEND:20261207T170000Z
+SUMMARY:Rhizome 4 Years Anniversary
+LOCATION:Rhizome\, Rhizome\, Roma
+DESCRIPTION:Quattro anni festeggiati alla grande per Rhizome\, che si reg
+ ala il live di Dana Margolin (ex Porridge Radio) e le\n\nInfo: https://ze
+ ro.eu/it/eventi/385294-rhizome-4-years-anniversary\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385294-rhizome-4-years-anniversary,roma/
+END:VEVENT
+END:VCALENDAR

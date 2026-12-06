@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5b56c16fe1ce@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20270208
+SUMMARY:Tommaso Ragnisco - "Antropolis – Fiori della conoscenza"
+LOCATION:Istituto Centrale per la Grafica c/o Palazzo Poli\, Istituto Cen
+ trale per la Grafica c/o Palazzo Poli\, Roma
+DESCRIPTION:In mostra venticinque opere realizzate tra il 2007 e il 2025:
+  sculture\, dipinti\, stampe e disegni. Insieme raccontano Antropolis\, l
+ a\n\nInfo: https://zero.eu/it/eventi/385920-tommaso-ragnisco-antropolis-f
+ iori-della-conoscenza\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385920-tommaso-ragnisco-antropolis-fiori-de
+ lla-conoscenza,roma/
+END:VEVENT
+END:VCALENDAR

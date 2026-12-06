@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bb52d604b1ab@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20270110
+SUMMARY:Art Is Light
+LOCATION:Gazometro Ostiense\, Gazometro Ostiense\, Roma
+DESCRIPTION:Dal 4 dicembre 2026 al 9 gennaio 2027\, il Gazometro Ostiense
+  ospita ART IS LIGHT\, il grande progetto espositivo ideato e prodotto da
+  G2 Eventi (C\n\nInfo: https://www.arte.it/calendario-arte/roma/mostra-ar
+ t-is-light-104962\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-art-is-light-104962
+END:VEVENT
+END:VCALENDAR

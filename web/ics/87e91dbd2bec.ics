@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:87e91dbd2bec@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20270107
+SUMMARY:La mosca Verdolina
+LOCATION:Teatro di Roma · Teatro Torlonia
+DESCRIPTION:Info: https://www.teatrodiroma.net/spettacoli/il-teatro-e-vit
+ a-la-stagione-2026-2027-del-teatro-di-roma/teatro-torlonia/la-mosca-verdo
+ lina/\n\nDa Linceo
+URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-
+ 2026-2027-del-teatro-di-roma/teatro-torlonia/la-mosca-verdolina/
+END:VEVENT
+END:VCALENDAR

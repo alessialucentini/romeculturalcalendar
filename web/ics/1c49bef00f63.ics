@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:1c49bef00f63@linceo
-DTSTAMP:20261129T111739Z
+DTSTAMP:20261206T111112Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261206
 SUMMARY:Fantafestival
 LOCATION:Casa del Cinema\, Largo Marcello Mastroianni 1\, Roma
-DESCRIPTION:In arrivo\n\nInfo: https://www.casadelcinema.it/it/event/fant
- afestival-2026/\n\nDa Linceo
+DESCRIPTION:Concluso\n\nInfo: https://www.casadelcinema.it/it/event/fanta
+ festival-2026/\n\nDa Linceo
 URL:https://www.casadelcinema.it/it/event/fantafestival-2026/
 END:VEVENT
 END:VCALENDAR

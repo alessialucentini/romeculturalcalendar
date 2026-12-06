@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a88e89f12093@linceo
+DTSTAMP:20261206T111112Z
+DTSTART:20261211T200000Z
+DTEND:20261211T220000Z
+SUMMARY:Apollo Brown & Skyzoo
+LOCATION:Alcazar\, Alcazar\, Roma
+DESCRIPTION:Due assoluti "don" del vero hip-hop di una volta.\n\nInfo: ht
+ tps://zero.eu/it/eventi/386662-apollo-brown-skyzoo\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/386662-apollo-brown-skyzoo,roma/
+END:VEVENT
+END:VCALENDAR

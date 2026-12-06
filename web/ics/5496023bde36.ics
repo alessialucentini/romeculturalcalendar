@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5496023bde36@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270308
+SUMMARY:IL BARBIERE DI SIVIGLIA
+LOCATION:Teatro Ghione
+DESCRIPTION:[vc_row][vc_column css=”.vc_custom_1659605420797{margin-top
+ : -8px !important\;}”] IL BARBIERE DI SIVIGLIA Orchestra dal vivo [vc_e
+ mpty_space height=”15px”] dal 5 al 7 Marzo 2027 [vc_empty_space heigh
+ t=”15px”][vc_column_text][/vc_column_text][vc_empty_space height=”1
+ 5px”][/vc_column][/vc_row][vc_row css_animation=”bounceIn”][vc_colu
+ mn css=”.vc_custom_1659605420797{margin-top: -8px !important\;}”][vc
+ …\n\nInfo: https://www.teatroghione.it/spettacoli/il-barbiere-di-sivigl
+ ia/\n\nDa Linceo
+URL:https://www.teatroghione.it/spettacoli/il-barbiere-di-siviglia/
+END:VEVENT
+END:VCALENDAR

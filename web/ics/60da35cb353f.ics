@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:60da35cb353f@linceo
+DTSTAMP:20261206T111112Z
+DTSTART:20261222T190000Z
+DTEND:20261222T210000Z
+SUMMARY:John Lakin & Friends
+LOCATION:Auditorium Parco della Musica · Sala Sinopoli\, Viale Pietro de
+  Coubertin 30\, Roma
+DESCRIPTION:Gospel | Festival\n\nInfo: https://www.auditorium.com/it/even
+ t/john-lakin-friends/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/john-lakin-friends/
+END:VEVENT
+END:VCALENDAR

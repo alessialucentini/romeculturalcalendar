@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:852ed732d0b1@linceo
+DTSTAMP:20261206T111112Z
+DTSTART:20261220T160000Z
+DTEND:20261220T180000Z
+SUMMARY:Ambrogio Sparagna – “Pinocchio\, le storie cantate”
+LOCATION:Auditorium Parco della Musica · Sala Petrassi\, Viale Pietro de
+  Coubertin 30\, Roma
+DESCRIPTION:Festival\n\nInfo: https://www.auditorium.com/it/event/ambrogi
+ o-sparagna-pinocchio-le-storie-cantate/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/ambrogio-sparagna-pinocchio-le-st
+ orie-cantate/
+END:VEVENT
+END:VCALENDAR

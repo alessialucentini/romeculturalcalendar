@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6bcfb3ab2144@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:Domenica nei Musei Civici
+LOCATION:Roma luoghi vari\, Roma luoghi vari\, Roma
+DESCRIPTION:Ogni prima domenica del mese i Musei Civici di Roma sono grat
+ uiti. Scopri qui i siti visitabili.\n\nInfo: https://zero.eu/it/eventi/38
+ 5515-domenica-nei-musei-civici-6-dicembre-2026\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385515-domenica-nei-musei-civici-6-dicembre
+ -2026,roma/
+END:VEVENT
+END:VCALENDAR

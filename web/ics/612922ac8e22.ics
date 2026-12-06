@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:612922ac8e22@linceo
+DTSTAMP:20261206T111112Z
+DTSTART:20261212T200000Z
+DTEND:20261212T220000Z
+SUMMARY:#ALTRNTV w/ C'mon Tigre
+LOCATION:Largo Venue\, Largo Venue\, Roma
+DESCRIPTION:I suoni pan-mediterranei dei C'mon Tigre tornano in versione 
+ live per la presentazione del nuovo album "Lumina".\n\nInfo: https://zero
+ .eu/it/eventi/385756-cmon-tigre-largo-venue\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385756-cmon-tigre-largo-venue,roma/
+END:VEVENT
+END:VCALENDAR

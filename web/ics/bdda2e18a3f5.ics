@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bdda2e18a3f5@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20270405
+SUMMARY:Et in Arcadia Ego
+LOCATION:Casa di Goethe\, Casa di Goethe\, Roma
+DESCRIPTION:Una mostra dedicata al viaggio in Italia di Johann Wolfgang v
+ on Goethe e al suo profondo rapporto con l’arte italiana\,\n\nInfo: htt
+ ps://zero.eu/it/eventi/386057-et-in-arcadia-ego\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/386057-et-in-arcadia-ego,roma/
+END:VEVENT
+END:VCALENDAR

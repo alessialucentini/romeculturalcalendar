@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:42c258409eb1@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20270118
+SUMMARY:Francesco Rocco Ferrucci - "Piombo"
+LOCATION:Casa vuota\, Casa vuota\, Roma
+DESCRIPTION:Prima mostra personale dell'artista\, a cura di Francesco Pao
+ lo Del Re e Sabino de Nichilo. Inaugurazione sabato 28 novembre 2026\,\n\
+ nInfo: https://zero.eu/it/eventi/385494-francesco-rocco-ferrucci-piombo\,
+ roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385494-francesco-rocco-ferrucci-piombo,roma
+ /
+END:VEVENT
+END:VCALENDAR

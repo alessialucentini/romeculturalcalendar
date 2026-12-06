@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:406737fd4d83@linceo
+DTSTAMP:20261206T111112Z
+DTSTART:20261209T170000Z
+DTEND:20261209T190000Z
+SUMMARY:Till Brönner & Nicola Conte
+LOCATION:Casa del Jazz\, Casa del Jazz\, Roma
+DESCRIPTION:Il trombettista tedesco e il chitarrista\, dj e produttore it
+ aliano\, sul palco attraversano jazz\, bossa nova\, soul e la library\n\n
+ Info: https://zero.eu/it/eventi/385759-till-bronner-nicola-conte\,roma/\n
+ \nDa Linceo
+URL:https://zero.eu/it/eventi/385759-till-bronner-nicola-conte,roma/
+END:VEVENT
+END:VCALENDAR

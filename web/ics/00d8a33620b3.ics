@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:00d8a33620b3@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261214
+SUMMARY:Errichetta Festival 2026
+LOCATION:Roma luoghi vari\, Roma luoghi vari\, Roma
+DESCRIPTION:Torna la grande festa della musica tradizionale e contemporan
+ ea con artisti e live dalla Grecia del Ponto al Venezuela\, passando\n\nI
+ nfo: https://zero.eu/it/eventi/385751-errichetta-festival-2026\,roma/\n\n
+ Da Linceo
+URL:https://zero.eu/it/eventi/385751-errichetta-festival-2026,roma/
+END:VEVENT
+END:VCALENDAR

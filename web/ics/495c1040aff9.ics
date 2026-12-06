@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:495c1040aff9@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20270111
+SUMMARY:Valeria Catania. Il vestito dell'anima
+LOCATION:Casa Museo Boncompagni Ludovisi\, Casa Museo Boncompagni Ludovis
+ i\, Roma
+DESCRIPTION:Dal 6 dicembre 2026 al 10 gennaio 2027\, la Casa Museo Boncom
+ pagni Ludovisi\, diretta da Maria Giuseppina Di Monte e afferente all’i
+ stituto Panthe\n\nInfo: https://www.arte.it/calendario-arte/roma/mostra-v
+ aleria-catania-il-vestito-dell-anima-104987\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-valeria-catania-il-ve
+ stito-dell-anima-104987
+END:VEVENT
+END:VCALENDAR

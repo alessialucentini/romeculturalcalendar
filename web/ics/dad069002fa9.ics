@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dad069002fa9@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20270331
+DTEND;VALUE=DATE:20270401
+SUMMARY:LE DIEU DU CARNAGE
+LOCATION:Teatro Quirino\, Via delle Vergini 7\, Roma
+DESCRIPTION:Info: https://www.teatroquirino.it/eventi/le-dieu-carnage-202
+ 7-03-31/\n\nDa Linceo
+URL:https://www.teatroquirino.it/eventi/le-dieu-carnage-2027-03-31/
+END:VEVENT
+END:VCALENDAR

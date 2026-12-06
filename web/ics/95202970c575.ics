@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:95202970c575@linceo
+DTSTAMP:20261206T111112Z
+DTSTART:20270101T103000Z
+DTEND:20270101T123000Z
+SUMMARY:Sensing the Future
+LOCATION:MAXXI\, Via Guido Reni 4A\, Roma
+DESCRIPTION:attività educativa · visite guidate\n\nInfo: https://www.ma
+ xxi.art/events/sensing-the-future-visita-guidata-1gennaio/\n\nDa Linceo
+URL:https://www.maxxi.art/events/sensing-the-future-visita-guidata-1genna
+ io/
+END:VEVENT
+END:VCALENDAR

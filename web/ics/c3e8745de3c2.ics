@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c3e8745de3c2@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20270110
+SUMMARY:Art Is Light
+LOCATION:Gazometro\, Gazometro\, Roma
+DESCRIPTION:Venti artisti internazionali\, sessanta opere\, installazioni
+  monumentali e una pista di pattinaggio interattiva firmata da Michelange
+ lo Pistoletto trasformano il Gazometro\n\nInfo: https://zero.eu/it/eventi
+ /384755-art-is-light\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/384755-art-is-light,roma/
+END:VEVENT
+END:VCALENDAR

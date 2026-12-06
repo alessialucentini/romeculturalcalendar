@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:457d3ceacd14@linceo
+DTSTAMP:20261206T111112Z
+DTSTART:20261207T213000Z
+DTEND:20261207T233000Z
+SUMMARY:Il Libro del sonno
+LOCATION:Fanfulla 5/a\, Fanfulla 5/a\, Roma
+DESCRIPTION:È possibile unire un dj set a un reading? infestarlo fino a 
+ trasformarlo in qualcosa di totalmente altro? Ci proveranno\n\nInfo: http
+ s://zero.eu/it/eventi/386742-il-libro-del-sonno\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/386742-il-libro-del-sonno,roma/
+END:VEVENT
+END:VCALENDAR

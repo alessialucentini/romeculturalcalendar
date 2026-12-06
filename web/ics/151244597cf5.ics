@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:151244597cf5@linceo
+DTSTAMP:20261206T111112Z
+DTSTART:20261221T190000Z
+DTEND:20261221T210000Z
+SUMMARY:Presentazione del disco “Lelio Luttazzi Legacy Trio”
+LOCATION:Auditorium Parco della Musica · Teatro Studio Borgna\, Viale Pi
+ etro de Coubertin 30\, Roma
+DESCRIPTION:Jazz\n\nInfo: https://www.auditorium.com/it/event/presentazio
+ ne-del-disco-lelio-luttazzi-legacy-trio/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/presentazione-del-disco-lelio-lut
+ tazzi-legacy-trio/
+END:VEVENT
+END:VCALENDAR

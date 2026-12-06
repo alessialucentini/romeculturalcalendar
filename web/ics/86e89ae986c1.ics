@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:86e89ae986c1@linceo
+DTSTAMP:20261206T111112Z
+DTSTART:20261207T190000Z
+DTEND:20261207T210000Z
+SUMMARY:Paolo Angeli & Tenore Murales de Orgosolo
+LOCATION:Auditorium Parco della Musica Ennio Morricone\, Auditorium Parco
+  della Musica Ennio Morricone\, Roma
+DESCRIPTION:L'album “Vinti ‘e Maju” unisce la tradizione musicale s
+ arda alla sperimentazione contemporanea\, mettendo in dialogo la chitarra
+  sarda preparata di\n\nInfo: https://zero.eu/it/eventi/384737-paolo-angel
+ i-tenore-murales-de-orgosolo\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/384737-paolo-angeli-tenore-murales-de-orgos
+ olo,roma/
+END:VEVENT
+END:VCALENDAR

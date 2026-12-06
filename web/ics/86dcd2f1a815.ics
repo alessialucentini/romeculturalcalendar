@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:86dcd2f1a815@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261220
+SUMMARY:Fontanesi 50
+LOCATION:Porte Rosse\, Porte Rosse\, Roma
+DESCRIPTION:Una mostra personale raccoglie cinquanta opere uniche\, mai r
+ iprodotte né esposte prima\, firmate dal Michelangelo del mash-up fotogr
+ afico. Opening sabato\n\nInfo: https://zero.eu/it/eventi/385322-fontanesi
+ -50\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385322-fontanesi-50,roma/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:527d32b510bd@linceo
+DTSTAMP:20261206T111112Z
+DTSTART:20261206T170000Z
+DTEND:20261206T190000Z
+SUMMARY:Luca Sigurtà - "I sognatori di Twin Peaks"
+LOCATION:Bar Volo\, Bar Volo\, Roma
+DESCRIPTION:L'autore presenta il suo nuovo volume per Falsopiano\, non un
+  libro dedicato alla serie culto di David Lynch\, ma ai\n\nInfo: https://
+ zero.eu/it/eventi/386453-i-sognatori-di-twin-peaks\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/386453-i-sognatori-di-twin-peaks,roma/
+END:VEVENT
+END:VCALENDAR

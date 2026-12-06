@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e80111785aab@linceo
+DTSTAMP:20261206T111112Z
+DTSTART:20261208T173000Z
+DTEND:20261208T193000Z
+SUMMARY:Sulla punta della lingua
+LOCATION:Bar San Calisto\, Bar San Calisto\, Roma
+DESCRIPTION:Spazio Giallo esce dalle sue mura e arriva in piazza a Traste
+ vere per una serata performativa con interventi di Caterina\n\nInfo: http
+ s://zero.eu/it/eventi/385785-sulla-punta-della-lingua\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385785-sulla-punta-della-lingua,roma/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:11ccfa3e4924@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261212
+SUMMARY:Fanny & Alexander - "April"
+LOCATION:Nuovo Teatro Ateneo\, Nuovo Teatro Ateneo\, Roma
+DESCRIPTION:Uno spettacolo dedicato alla figura di April Ashley\, una del
+ le prime persone in Gran Bretagna a vivere pubblicamente la propria\n\nIn
+ fo: https://zero.eu/it/eventi/385507-fanny-alexander-april-nuovo-teatro-a
+ teneo\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385507-fanny-alexander-april-nuovo-teatro-a
+ teneo,roma/
+END:VEVENT
+END:VCALENDAR

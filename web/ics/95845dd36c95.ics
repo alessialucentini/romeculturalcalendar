@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:95845dd36c95@linceo
+DTSTAMP:20261206T111112Z
+DTSTART:20261216T180000Z
+DTEND:20261216T200000Z
+SUMMARY:Una storia
+LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
+DESCRIPTION:Erika e Mauro vivono in provincia\, dentro una quotidianità 
+ semplice fatta di abitudini rassicuranti e piccoli gesti. Quando la figli
+ a Irene parte per studiare lontano\, la casa si svuota e l’equilibrio s
+ u cui la coppia ha costruito la propria esistenza sembra incrinarsi. Erik
+ a\, che ha sempre abitato il mondo attraverso la cura degli altri\, si sc
+ opre improvvisamente senza direzione. Mauro\, cresciut…\n\nInfo: https:
+ //www.cinematroisi.it\n\nDa Linceo
+URL:https://www.cinematroisi.it
+END:VEVENT
+END:VCALENDAR

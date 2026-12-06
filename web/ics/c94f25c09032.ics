@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c94f25c09032@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Melissa Febos - "Dry Season"
+LOCATION:30Formiche\, 30Formiche\, Roma
+DESCRIPTION:L'autrice presenta il suo nuovo libro per nottetempo\, in cui
+  racconta il suo anno di astinenza dalle relazioni e dal\n\nInfo: https:/
+ /zero.eu/it/eventi/386480-melissa-febos-dry-season\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/386480-melissa-febos-dry-season,roma/
+END:VEVENT
+END:VCALENDAR

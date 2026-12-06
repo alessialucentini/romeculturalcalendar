@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:82cdbc630922@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20270216
+DTEND;VALUE=DATE:20270218
+SUMMARY:IOSNO - DIVENTARE IO
+LOCATION:Teatro Ghione
+DESCRIPTION:[vc_row][vc_column][vc_single_image image=”18291″ img_siz
+ e=”full” alignment=”center” css=””][vc_empty_space height=”
+ 55px”][/vc_column][/vc_row][vc_row][vc_column width=”1/4″ css=”.v
+ c_custom_1659605420797{margin-top: -8px !important\;}”][vc_single_image
+  image=”18290″ img_size=”full” alignment=”center” css=””]
+ [vc_empty_space height=”25px”][/vc_column][vc_column width=”3/4″]
+  IOSNO - DIVENTARE IO [vc_…\n\nInfo: https://www.teatroghione.it/spetta
+ coli/iosno-diventare-io/\n\nDa Linceo
+URL:https://www.teatroghione.it/spettacoli/iosno-diventare-io/
+END:VEVENT
+END:VCALENDAR

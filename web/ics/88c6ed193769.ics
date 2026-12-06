@@ -5,16 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:88c6ed193769@linceo
-DTSTAMP:20261129T111739Z
+DTSTAMP:20261206T111112Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20270111
 SUMMARY:Shirin Neshat. Do U Dare!
 LOCATION:MAXXI Museo nazionale delle arti del XXI secolo\, MAXXI Museo na
  zionale delle arti del XXI secolo\, Roma
-DESCRIPTION:Dal 13 novembre arriva al MAXXI Museo nazionale delle arti de
- l XXI secolo Shirin Neshat. Do U Dare!\, un percorso che accompagna il vi
- sitatore tra cine\n\nInfo: https://www.arte.it/calendario-arte/roma/mostr
- a-shirin-neshat-do-u-dare-104907\n\nDa Linceo
+DESCRIPTION:Info: https://www.arte.it/calendario-arte/roma/mostra-shirin-
+ neshat-do-u-dare-104907\n\nDa Linceo
 URL:https://www.arte.it/calendario-arte/roma/mostra-shirin-neshat-do-u-da
  re-104907
 END:VEVENT

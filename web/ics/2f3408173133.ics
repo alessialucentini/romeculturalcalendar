@@ -5,15 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2f3408173133@linceo
-DTSTAMP:20261129T111739Z
+DTSTAMP:20261206T111112Z
 DTSTART;VALUE=DATE:20261110
 DTEND;VALUE=DATE:20270111
 SUMMARY:Soundshapes | All that is beautiful di Helena Uambembe
 LOCATION:Galleria Borghese\, Galleria Borghese\, Roma
-DESCRIPTION:Nell’ambito dei percorsi che la Galleria Borghese promuove 
- come occasione per rinnovare costantemente lo sguardo sul proprio patrimo
- nio storico-\n\nInfo: https://www.arte.it/calendario-arte/roma/mostra-sou
- ndshapes-all-that-is-beautiful-di-helena-uambembe-104760\n\nDa Linceo
+DESCRIPTION:Info: https://www.arte.it/calendario-arte/roma/mostra-soundsh
+ apes-all-that-is-beautiful-di-helena-uambembe-104760\n\nDa Linceo
 URL:https://www.arte.it/calendario-arte/roma/mostra-soundshapes-all-that-
  is-beautiful-di-helena-uambembe-104760
 END:VEVENT

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3ce1547edab4@linceo
+DTSTAMP:20261206T111112Z
+DTSTART:20261207T193000Z
+DTEND:20261207T213000Z
+SUMMARY:Claudia Weill - "Girlfriends"
+LOCATION:Palazzo San Lorenzo\, Palazzo San Lorenzo\, Roma
+DESCRIPTION:Per la rassegna "Cinefemminista"\, ArteSettima presenta il fi
+ lm classico della regista e sceneggiatrice newyorchese\, che sarà in sal
+ a insieme a\n\nInfo: https://zero.eu/it/eventi/386052-claudia-weill-girlf
+ riends\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/386052-claudia-weill-girlfriends,roma/
+END:VEVENT
+END:VCALENDAR

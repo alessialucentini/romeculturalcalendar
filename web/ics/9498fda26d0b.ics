@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9498fda26d0b@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20270213
+SUMMARY:Grandi Maestri della Fotografia: Martin Munkacsi
+LOCATION:Accademia d'Ungheria\, Accademia d'Ungheria\, Roma
+DESCRIPTION:Continua il ciclo dedicato ai grandi fotografi ungheresi del 
+ Novecento. In questa retrospettiva si celebra l'arte in movimento di Mart
+ in\n\nInfo: https://zero.eu/it/eventi/385652-grandi-maestri-della-fotogra
+ fia-martin-munkacsi\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385652-grandi-maestri-della-fotografia-mart
+ in-munkacsi,roma/
+END:VEVENT
+END:VCALENDAR

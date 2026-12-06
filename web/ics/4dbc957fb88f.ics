@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4dbc957fb88f@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20270324
+DTEND;VALUE=DATE:20270326
+SUMMARY:ACQUA TOFANA
+LOCATION:Teatro Ghione
+DESCRIPTION:[vc_row][vc_column width=”1/4″ css=”.vc_custom_16596054
+ 20797{margin-top: -8px !important\;}”][vc_single_image image=”18339
+ ″ img_size=”full” alignment=”center” css=””][vc_empty_space
+  height=”25px”][/vc_column][vc_column width=”3/4″] ACQUA TOFANA [
+ vc_empty_space height=”15px”] 24 e 25 Marzo 2027 ore 20:30 [vc_empty_
+ space height=”30px”] Una donna\, una scelta\, un destino da riscriver
+ e Nel cuore del Se…\n\nInfo: https://www.teatroghione.it/spettacoli/acq
+ ua-tofana/\n\nDa Linceo
+URL:https://www.teatroghione.it/spettacoli/acqua-tofana/
+END:VEVENT
+END:VCALENDAR

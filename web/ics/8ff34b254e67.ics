@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8ff34b254e67@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20270405
+SUMMARY:Marina Abramović: Historical Works and Transforming Energy
+LOCATION:Galleria Nazionale d'Arte Moderna e Contemporanea\, Galleria Naz
+ ionale d'Arte Moderna e Contemporanea\, Roma
+DESCRIPTION:Dopo l’esposizione alle Gallerie dell’Accademia di Venezi
+ a in occasione della 61ª Biennale\, "Transforming Energy" arriva a Roma 
+ in una versione\n\nInfo: https://zero.eu/it/eventi/378603-marina-abramovi
+ c-historical-works-and-transforming-energy\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/378603-marina-abramovic-historical-works-an
+ d-transforming-energy,roma/
+END:VEVENT
+END:VCALENDAR

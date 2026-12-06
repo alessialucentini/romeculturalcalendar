@@ -5,14 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:d8a2988a780f@linceo
-DTSTAMP:20261129T111739Z
+DTSTAMP:20261206T111112Z
 DTSTART;VALUE=DATE:20261205
 DTEND;VALUE=DATE:20261206
 SUMMARY:Raffaele Capasso - "Posaceneri"
 LOCATION:G-Rough\, G-Rough\, Roma
-DESCRIPTION:Una mostra dove gli oggetti di uso quotidiano vengono esplora
- ti per le loro molteplici possibilità\, trasformando le necessità di tu
- tti\n\nInfo: https://zero.eu/it/eventi/386001-raffaele-capasso-posaceneri
+DESCRIPTION:Design e vita quotidiana\, inconvenienti e fastidi che portan
+ o a riflettere sulla relazione tra gesto\, forma e funzione. Nella person
+ ale\n\nInfo: https://zero.eu/it/eventi/386001-raffaele-capasso-posaceneri
  \,roma/\n\nDa Linceo
 URL:https://zero.eu/it/eventi/386001-raffaele-capasso-posaceneri,roma/
 END:VEVENT

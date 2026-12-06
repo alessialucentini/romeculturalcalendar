@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a2f900b329d1@linceo
+DTSTAMP:20261206T111112Z
+DTSTART:20261206T170000Z
+DTEND:20261206T190000Z
+SUMMARY:The Sweet Inspiration Coro Gospel
+LOCATION:Auditorium Parco della Musica · Cavea\, Viale Pietro de Coubert
+ in 30\, Roma
+DESCRIPTION:Gospel | Rassegne\n\nInfo: https://www.auditorium.com/it/even
+ t/the-sweet-inspirations-coro-gospel/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/the-sweet-inspirations-coro-gospe
+ l/
+END:VEVENT
+END:VCALENDAR

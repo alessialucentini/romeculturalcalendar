@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:77c2ff899ecf@linceo
+DTSTAMP:20261206T111112Z
+DTSTART:20261220T153000Z
+DTEND:20261220T173000Z
+SUMMARY:Megalocoro – con Barbara Eramo e Emanuele Bultrini
+LOCATION:Auditorium Parco della Musica · Cavea\, Viale Pietro de Coubert
+ in 30\, Roma
+DESCRIPTION:Pop/Rock | Rassegne\n\nInfo: https://www.auditorium.com/it/ev
+ ent/megalocoro-con-barbara-eramo-e-emanuele-bultrini/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/megalocoro-con-barbara-eramo-e-em
+ anuele-bultrini/
+END:VEVENT
+END:VCALENDAR

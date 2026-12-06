@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d67f15cd4e10@linceo
+DTSTAMP:20261206T111112Z
+DTSTART:20261210T200000Z
+DTEND:20261210T220000Z
+SUMMARY:Da quando te ne sei andato
+LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
+DESCRIPTION:Il film racconta le difficoltà cui andò incontro il regista
+  palestinese dopo che il suo precedente documentario\, Jenin\, Jenin\, fu
+  censurato in Israele.\n\nInfo: https://www.cinematroisi.it\n\nDa Linceo
+URL:https://www.cinematroisi.it
+END:VEVENT
+END:VCALENDAR

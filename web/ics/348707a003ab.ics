@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:348707a003ab@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261221
+SUMMARY:The Shape of Sound – Liquid Conversation
+LOCATION:Mattatoio\, Mattatoio\, Roma
+DESCRIPTION:In occasione del festival Nuova Consonanza\, il Mattatoio osp
+ ita un'installazione di Francesco Pellissari\, artista che lavora sulla r
+ elazione tra acqua\n\nInfo: https://zero.eu/it/eventi/385480-the-shape-of
+ -sound-liquid-conversation\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385480-the-shape-of-sound-liquid-conversati
+ on,roma/
+END:VEVENT
+END:VCALENDAR

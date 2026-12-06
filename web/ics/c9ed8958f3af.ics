@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c9ed8958f3af@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261213
+SUMMARY:Oblivi-Off
+LOCATION:Libreria Sotterranea\, Libreria Sotterranea\, Roma
+DESCRIPTION:La fiera del libro\, del fumetto e dell’irrazionale anticip
+ a l'edizione 2027 con tre serate\, ognuna con tre panel per evocare\n\nIn
+ fo: https://zero.eu/it/eventi/384502-oblivi-off\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/384502-oblivi-off,roma/
+END:VEVENT
+END:VCALENDAR

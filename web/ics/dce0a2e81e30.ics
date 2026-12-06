@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dce0a2e81e30@linceo
+DTSTAMP:20261206T111112Z
+DTSTART:20261207T210000Z
+DTEND:20261207T230000Z
+SUMMARY:Las Grimas
+LOCATION:30Formiche\, 30Formiche\, Roma
+DESCRIPTION:Il trio egg-punk marsigliese dal vivo al Pigneto.\n\nInfo: ht
+ tps://zero.eu/it/eventi/386178-las-grimas\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/386178-las-grimas,roma/
+END:VEVENT
+END:VCALENDAR

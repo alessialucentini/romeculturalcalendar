@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:672cf5f356d3@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20270308
+SUMMARY:AMORE MIO di Valentina Vannicola
+LOCATION:Museo di Roma in Trastevere\, Museo di Roma in Trastevere\, Roma
+DESCRIPTION:Il Museo di Roma in Trastevere ospita dal 2 dicembre 2026 al 
+ 7 marzo 2027la mostra AMORE MIO di Valentina Vannicola\, un progetto foto
+ grafico nato da u\n\nInfo: https://www.arte.it/calendario-arte/roma/mostr
+ a-amore-mio-di-valentina-vannicola-104961\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-amore-mio-di-valentin
+ a-vannicola-104961
+END:VEVENT
+END:VCALENDAR

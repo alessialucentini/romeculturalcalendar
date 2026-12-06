@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ffe81291f269@linceo
+DTSTAMP:20261206T111112Z
+DTSTART:20261208T150000Z
+DTEND:20261208T170000Z
+SUMMARY:Spartiti
+LOCATION:Monk\, Monk\, Roma
+DESCRIPTION:A dieci anni da "Austerità"\, il duo di Max Collini e Jukka 
+ Reverberi torna dal vivo per promuovere la ristampa\n\nInfo: https://zero
+ .eu/it/eventi/385307-spartiti-monk\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385307-spartiti-monk,roma/
+END:VEVENT
+END:VCALENDAR

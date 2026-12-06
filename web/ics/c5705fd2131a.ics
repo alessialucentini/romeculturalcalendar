@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c5705fd2131a@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20270125
+SUMMARY:BRYAN ADAMS. #SHOTBYADAMS
+LOCATION:WeGil\, WeGil\, Roma
+DESCRIPTION:Dal 6 dicembre 2026 al 24 gennaio 2027\, WeGil a Roma ospita 
+ #SHOTBYADAMS\, la mostra dedicata alla ricerca fotografica di Bryan Adams
+ \, promossa da Regi\n\nInfo: https://www.arte.it/calendario-arte/roma/mos
+ tra-bryan-adams-shotbyadams-104967\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-bryan-adams-shotbyada
+ ms-104967
+END:VEVENT
+END:VCALENDAR

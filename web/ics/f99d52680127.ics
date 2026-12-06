@@ -5,15 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:f99d52680127@linceo
-DTSTAMP:20261129T111739Z
+DTSTAMP:20261206T111112Z
 DTSTART;VALUE=DATE:20261111
 DTEND;VALUE=DATE:20270118
 SUMMARY:Adrian Tranquilli. Tomorrow Remember Yesterday
 LOCATION:Mattatoio\, Mattatoio\, Roma
-DESCRIPTION:Dall’11 novembre 2026 al 17 gennaio 2027\, il Mattatoio di 
- Roma presenta la mostra Tomorrow Remember Yesterday\, personale di Adrian
-  Tranquilli a \n\nInfo: https://www.arte.it/calendario-arte/roma/mostra-a
- drian-tranquilli-tomorrow-remember-yesterday-104768\n\nDa Linceo
+DESCRIPTION:Info: https://www.arte.it/calendario-arte/roma/mostra-adrian-
+ tranquilli-tomorrow-remember-yesterday-104768\n\nDa Linceo
 URL:https://www.arte.it/calendario-arte/roma/mostra-adrian-tranquilli-tom
  orrow-remember-yesterday-104768
 END:VEVENT

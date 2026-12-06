@@ -5,15 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:4b732b1c42fc@linceo
-DTSTAMP:20261129T111739Z
+DTSTAMP:20261206T111112Z
 DTSTART:20261211T200000Z
 DTEND:20261211T220000Z
-SUMMARY:ERASERHEAD XIU XIU
-LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
-DESCRIPTION:IL DUO SPERIMENTALE XIU XIU RIELABORA DAL VIVO L'UNIVERSO SON
- ORO E VISIVO DEL CAPOLAVORO SURREALE DI DAVID LYNCH\, ACCOMPAGNANDO CON S
- YNTH MODULARI\, STRUMENTI AUTOCOSTRUITI E RUMORI INDUSTRIALI L'INCUBO\n\n
- Info: https://www.cinematroisi.it\n\nDa Linceo
-URL:https://www.cinematroisi.it
+SUMMARY:Eraserhead Xiu Xiu
+LOCATION:Cinema Troisi\, Cinema Troisi\, Roma
+DESCRIPTION:Il gruppo statunitense sonorizza dal vivo la versione origina
+ le del capolavoro di David Lynch.\n\nInfo: https://zero.eu/it/eventi/3865
+ 20-eraserhead-w-xiu-xiu\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/386520-eraserhead-w-xiu-xiu,roma/
 END:VEVENT
 END:VCALENDAR

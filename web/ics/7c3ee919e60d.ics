@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7c3ee919e60d@linceo
+DTSTAMP:20261206T111112Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20270314
+SUMMARY:Hao Liang - "Italian Journey"
+LOCATION:Gagosian Gallery\, Gagosian Gallery\, Roma
+DESCRIPTION:Prima mostra personale dell'artista cinese in Italia. In most
+ ra quindici lavori realizzati a seguito di un periodo di residenza\, che\
+ n\nInfo: https://zero.eu/it/eventi/384002-hao-liang-italian-journey\,roma
+ /\n\nDa Linceo
+URL:https://zero.eu/it/eventi/384002-hao-liang-italian-journey,roma/
+END:VEVENT
+END:VCALENDAR
