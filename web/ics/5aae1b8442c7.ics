@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5aae1b8442c7@linceo
+DTSTAMP:20261213T165457Z
+DTSTART:20270103T203000Z
+DTEND:20270103T223000Z
+SUMMARY:Clerks - Commessi
+LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
+DESCRIPTION:La pellicola racconta le vicende di una intera giornata di un
+  commesso di alimentari nella periferia americana\, Dante Hicks\, costret
+ to a recarsi al lavoro nel suo giorno di riposo. Tra dialoghi contorti e 
+ surreali\, scenette divertenti e grottesche (memorabile la polemica sulla
+  posizione politica dei subappaltatori che stavano costruendo la seconda 
+ Morte Nera di Guerre stellari e la scena del sign…\n\nInfo: https://www
+ .cinematroisi.it\n\nDa Linceo
+URL:https://www.cinematroisi.it
+END:VEVENT
+END:VCALENDAR

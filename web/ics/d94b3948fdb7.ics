@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d94b3948fdb7@linceo
+DTSTAMP:20261213T165457Z
+DTSTART:20270112T173000Z
+DTEND:20270112T193000Z
+SUMMARY:IL TÈ NEL DESERTO (THE SHELTERING SKY)
+LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
+DESCRIPTION:Siamo nel 1947. Port è un musicista senza ispirazione\, Kit 
+ è sua moglie\, una scrittrice a sua volta in crisi\; insieme con l'amico
+  George (che più tardi li abbandonerà) arrivano dagli Usa a Tangeri. Ce
+ rcano di risolvere i loro problemi creativi e coniugali attraverso l'ecce
+ zionalità dell'esperienza africana. Port\, però\, si ammala di tifo e m
+ uore. Kit prosegue da sola: raccolta da una carovana di T…\n\nInfo: htt
+ ps://www.cinematroisi.it\n\nDa Linceo
+URL:https://www.cinematroisi.it
+END:VEVENT
+END:VCALENDAR

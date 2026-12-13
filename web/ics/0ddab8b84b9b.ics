@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0ddab8b84b9b@linceo
+DTSTAMP:20261213T165457Z
+DTSTART:20261218T225900Z
+DTEND:20261219T005900Z
+SUMMARY:Exit 8
+LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
+DESCRIPTION:Un uomo intrappolato in un infinito corridoio sterile della m
+ etropolitana si mette alla ricerca dell'uscita 8. Le regole della sua ric
+ erca sono semplici: non trascurare nulla che sia fuori dall'ordinario. Se
+  scopri un'anomalia\, torna immediatamente indietro. Se non la trovi\, pr
+ osegui. Poi esci dall'uscita 8. Ma anche una sola svista lo riporterà al
+  punto di partenza. Riuscirà mai a raggiungere il…\n\nInfo: https://ww
+ w.cinematroisi.it\n\nDa Linceo
+URL:https://www.cinematroisi.it
+END:VEVENT
+END:VCALENDAR

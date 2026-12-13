@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:465d4a68cc4f@linceo
+DTSTAMP:20261213T165457Z
+DTSTART:20261214T210000Z
+DTEND:20261214T230000Z
+SUMMARY:Neptune
+LOCATION:Fanfulla 5/a\, Fanfulla 5/a\, Roma
+DESCRIPTION:La veterana band statunitense torna dal vivo con il suo rock 
+ sperimentale e un nuovo album su Sleeping Giant Glossolalia.\n\nInfo: htt
+ ps://zero.eu/it/eventi/385493-neptune\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385493-neptune,roma/
+END:VEVENT
+END:VCALENDAR

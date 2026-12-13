@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9047c7d9985f@linceo
+DTSTAMP:20261213T165457Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270201
+SUMMARY:La pazzia di Re Giorgio
+LOCATION:Teatro di Roma · Teatro Argentina
+DESCRIPTION:Info: https://www.teatrodiroma.net/spettacoli/il-teatro-e-vit
+ a-la-stagione-2026-2027-del-teatro-di-roma/teatro-argentina/la-pazzia-di-
+ re-giorgio-con-massimo-popolizio/\n\nDa Linceo
+URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-
+ 2026-2027-del-teatro-di-roma/teatro-argentina/la-pazzia-di-re-giorgio-con
+ -massimo-popolizio/
+END:VEVENT
+END:VCALENDAR

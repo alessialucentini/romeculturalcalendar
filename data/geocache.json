@@ -124,6 +124,10 @@
 ],
 "cantadora|cantadora, roma": null,
 "carrozzerie_n.o.t|carrozzerie_n.o.t, roma": null,
+"casa del cinema|casa del cinema, roma": [
+41.9116,
+12.4912
+],
 "casa del cinema|largo marcello mastroianni 1, roma": [
 41.9116,
 12.4912
@@ -184,6 +188,7 @@
 12.478015
 ],
 "centrale preneste teatro|centrale preneste teatro, roma": null,
+"centro sperimentale di fotografia adams/kromart gallery|centro sperimentale di fotografia adams/kromart gallery, roma": null,
 "chiesa di san francesco a ripa|chiesa di san francesco a ripa, roma": [
 41.8850552,
 12.4733065
@@ -251,6 +256,7 @@
 12.5302429
 ],
 "federica schiavo gallery|federica schiavo gallery, roma": null,
+"fondazione amedeo modigliani|fondazione amedeo modigliani, roma": null,
 "fondazione d’arc|fondazione d’arc, roma": null,
 "fondazione giuliani per l'arte contemporanea|via gustavo bianchi 1, roma": [
 41.8811254,
@@ -309,6 +315,7 @@
 41.9342749,
 12.5346797
 ],
+"galleria lombardi|galleria lombardi, roma": null,
 "galleria nazionale d'arte antica a palazzo barberini|galleria nazionale d'arte antica a palazzo barberini, roma": null,
 "galleria nazionale d'arte moderna e contemporanea|galleria nazionale d'arte moderna e contemporanea, roma": [
 41.9172359,
@@ -404,6 +411,7 @@
 ],
 "lateral|lateral, roma": null,
 "lavatoio contumaciale|lavatoio contumaciale, roma": null,
+"leporello|leporello, roma": null,
 "libreria sotterranea|libreria sotterranea, roma": null,
 "liminal space|liminal space, roma": null,
 "linea bar|linea bar, roma": null,
@@ -421,7 +429,9 @@
 41.8792931,
 12.540208
 ],
+"maja arte contemporanea|maja arte contemporanea, roma": null,
 "mam – media art museum|mam – media art museum, roma": null,
+"mario iannelli|mario iannelli, roma": null,
 "mashroom|mashroom, roma": [
 41.854987,
 12.4790066
@@ -476,6 +486,7 @@
 12.5393678
 ],
 "monti8|monti8, roma": null,
+"mr. chance|mr. chance, roma": null,
 "mucciaccia project|mucciaccia project, roma": null,
 "muciv - museo delle civiltà|muciv - museo delle civiltà, roma": null,
 "muef art gallery|muef art gallery, roma": null,
@@ -522,6 +533,10 @@
 41.9061386,
 12.4754631
 ],
+"museo delle mura|museo delle mura, roma": [
+41.8735333,
+12.5016481
+],
 "museo di roma - palazzo braschi|museo di roma - palazzo braschi, roma": null,
 "museo di roma in trastevere|museo di roma in trastevere, roma": [
 41.8898257,
@@ -550,6 +565,10 @@
 41.9036482,
 12.4987226
 ],
+"museo pietro canonica|museo pietro canonica, roma": [
+41.9151245,
+12.4862373
+],
 "museo storico della fanteria|museo storico della fanteria, roma": null,
 "muta|muta, roma": null,
 "nuovo cinema aquila|nuovo cinema aquila, roma": [
@@ -564,6 +583,10 @@
 "officine fotografiche roma|officine fotografiche roma, roma": [
 41.864708,
 12.4809347
+],
+"officine nove|via del casale galvani 9 , roma": [
+41.9106932,
+12.5409269
 ],
 "palazzo barberini|palazzo barberini, roma": [
 41.9037,
@@ -624,6 +647,10 @@
 "pianeta sonoro|pianeta sonoro, roma": [
 41.8834991,
 12.5319847
+],
+"piazza mincio|piazza mincio, roma": [
+41.9186934,
+12.5023843
 ],
 "piazze e strade di tor bella monaca|tor bella monaca, roma, rm, italia": null,
 "pm23 - fondazione valentino garavani e giancarlo giammetti|pm23 - fondazione valentino garavani e giancarlo giammetti, roma": null,
@@ -696,8 +723,10 @@
 "spazio lume|spazio lume, roma": null,
 "spazio nuovo|spazio nuovo, roma": null,
 "spazio rossellini|": null,
+"spazio rossellini|spazio rossellini, roma": null,
 "spazio supernova|spazio supernova, roma": null,
 "spaziotempo|spaziotempo, roma": null,
+"straight to hell|straight to hell, roma": null,
 "studio 33|studio 33, roma": null,
 "studio 54|studio 54, roma": [
 41.8420459,
@@ -856,6 +885,10 @@
 41.9949574,
 12.4868836
 ],
+"via della collina volpi 6h|via della collina volpi 6h, roma": [
+41.8549782,
+12.4809638
+],
 "via marmorata 121|via marmorata 121, roma": [
 41.8823457,
 12.4766487
@@ -867,6 +900,10 @@
 "vigneto|vigneto, roma": [
 41.8870489,
 12.5353073
+],
+"villa adriana|villa adriana, roma": [
+41.9205845,
+12.5645196
 ],
 "villa borghese - loggia dei vini|villa borghese - loggia dei vini, roma": null,
 "villa borghese|villa borghese, roma": [

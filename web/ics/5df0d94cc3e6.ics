@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5df0d94cc3e6@linceo
+DTSTAMP:20261213T165457Z
+DTSTART:20261231T200000Z
+DTEND:20261231T220000Z
+SUMMARY:Il lago dei cigni
+LOCATION:Teatro dell'Opera di Roma\, Piazza Beniamino Gigli 7\, Roma
+DESCRIPTION:Info: https://www.operaroma.it/spettacoli/il-lago-dei-cigni-2
+ 026-2027/\n\nDa Linceo
+URL:https://www.operaroma.it/spettacoli/il-lago-dei-cigni-2026-2027/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9af174e4295a@linceo
+DTSTAMP:20261213T165457Z
+DTSTART:20261219T100000Z
+DTEND:20261219T120000Z
+SUMMARY:L'appartamento
+LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
+DESCRIPTION:Bud Baxter\, un impiegato che scalpita in una grande compagni
+ a di assicurazioni di New York\, ha trovato un modo rapido per scalare i 
+ vertici aziendali: prestare il suo appartamento ai dirigenti come luogo d
+ ove incontrare le loro amanti. L'uomo ha quindi spesso a che fare con le 
+ conseguenze delle loro visite e una notte si ritrova un grosso problema d
+ a risolvere.\n\nInfo: https://www.cinematroisi.it\n\nDa Linceo
+URL:https://www.cinematroisi.it
+END:VEVENT
+END:VCALENDAR

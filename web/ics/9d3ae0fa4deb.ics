@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9d3ae0fa4deb@linceo
+DTSTAMP:20261213T165457Z
+DTSTART;VALUE=DATE:20261031
+DTEND;VALUE=DATE:20270201
+SUMMARY:Correnti Sotterranee. Le stratificazioni del tempo e della memori
+ a. Opere di Marina Baciocchi
+LOCATION:Museo delle Mura\, Museo delle Mura\, Roma
+DESCRIPTION:Info: https://www.arte.it/calendario-arte/roma/mostra-corrent
+ i-sotterranee-le-stratificazioni-del-tempo-e-della-memoria-opere-di-marin
+ a-baciocchi-48641\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-correnti-sotterranee-
+ le-stratificazioni-del-tempo-e-della-memoria-opere-di-marina-baciocchi-48
+ 641
+END:VEVENT
+END:VCALENDAR

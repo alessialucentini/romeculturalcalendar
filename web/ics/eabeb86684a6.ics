@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:eabeb86684a6@linceo
+DTSTAMP:20261213T165457Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20270124
+SUMMARY:Bianco Vibrante
+LOCATION:PRIMALINEA Studio\, PRIMALINEA Studio\, Roma
+DESCRIPTION:IL corso di Arti Multimediali dell'Accademia di Belle Arti di
+  Roma presenta una collettiva con i lavori di oltre dieci\n\nInfo: https:
+ //zero.eu/it/eventi/386920-bianco-vibrante\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/386920-bianco-vibrante,roma/
+END:VEVENT
+END:VCALENDAR

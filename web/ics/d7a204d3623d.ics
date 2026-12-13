@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d7a204d3623d@linceo
+DTSTAMP:20261213T165457Z
+DTSTART:20270102T190000Z
+DTEND:20270102T210000Z
+SUMMARY:Fabrizio Bosso Quartet – “Routes”
+LOCATION:Auditorium Parco della Musica · Sala Sinopoli\, Viale Pietro de
+  Coubertin 30\, Roma
+DESCRIPTION:Jazz\n\nInfo: https://www.auditorium.com/it/event/fabrizio-bo
+ sso-quartet-routes/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/fabrizio-bosso-quartet-routes/
+END:VEVENT
+END:VCALENDAR

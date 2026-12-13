@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2121aad6b87d@linceo
+DTSTAMP:20261213T165457Z
+DTSTART:20261227T203000Z
+DTEND:20261227T223000Z
+SUMMARY:JUNO
+LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
+DESCRIPTION:Un pomeriggio noioso come tanti si trasforma in qualcosa di d
+ iverso quando Juno\, una ragazza adolescente del Minnesota\, decide di fa
+ re sesso con il suo migliore amico Bleeker\, un ragazzo timido e riservat
+ o. Quando scopre di essere incinta escogita un piano per trovare una copp
+ ia di genitori per il bambino\, e dopo qualche ricerca\, incontra Mark e 
+ Vanessa\, una coppia benestante che sta cercando di…\n\nInfo: https://w
+ ww.cinematroisi.it\n\nDa Linceo
+URL:https://www.cinematroisi.it
+END:VEVENT
+END:VCALENDAR

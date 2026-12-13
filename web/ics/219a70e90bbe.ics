@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:219a70e90bbe@linceo
+DTSTAMP:20261213T165457Z
+DTSTART:20261228T190000Z
+DTEND:20261228T210000Z
+SUMMARY:“Dittico Circense” – “La Vertigine del Desiderio” e “
+ Time to Loop”
+LOCATION:Auditorium Parco della Musica · Teatro Studio Borgna\, Viale Pi
+ etro de Coubertin 30\, Roma
+DESCRIPTION:Circo contemporaneo | Rassegne\n\nInfo: https://www.auditoriu
+ m.com/it/event/dittico-circense-la-vertigine-del-desiderio-e-time-to-loop
+ -3/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/dittico-circense-la-vertigine-del
+ -desiderio-e-time-to-loop-3/
+END:VEVENT
+END:VCALENDAR

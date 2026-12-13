@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3c10c82b2837@linceo
+DTSTAMP:20261213T165457Z
+DTSTART:20270423T190000Z
+DTEND:20270423T210000Z
+SUMMARY:E Se Domani…
+LOCATION:Teatro Brancaccio\, Via Merulana 244\, Roma
+DESCRIPTION:Dopo il debutto nel 2025 e oltre 70 appuntamenti in tutta Ita
+ lia\, “E SE DOMANI…” ha continuato a conquistare il […]\n\nInfo: 
+ https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/e-se-domani-202
+ 7/\n\nDa Linceo
+URL:https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/e-se-domani
+ -2027/
+END:VEVENT
+END:VCALENDAR

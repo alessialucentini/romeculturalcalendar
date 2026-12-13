@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:14760e7efefc@linceo
+DTSTAMP:20261213T165457Z
+DTSTART:20270101T170000Z
+DTEND:20270101T190000Z
+SUMMARY:“Alla scoperta di Morricone vol.3” – Ensemble Symphony Orch
+ estra diretta da Giacomo Loprieno
+LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia\, Viale Piet
+ ro de Coubertin 30\, Roma
+DESCRIPTION:Contemporanea\n\nInfo: https://www.auditorium.com/it/event/al
+ la-scoperta-di-morricone-vol-3-ensemble-symphony-orchestra-diretta-da-gia
+ como-loprieno/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/alla-scoperta-di-morricone-vol-3-
+ ensemble-symphony-orchestra-diretta-da-giacomo-loprieno/
+END:VEVENT
+END:VCALENDAR

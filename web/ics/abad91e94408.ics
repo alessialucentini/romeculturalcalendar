@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:abad91e94408@linceo
+DTSTAMP:20261213T165457Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261221
+SUMMARY:Nordic Film Festival
+LOCATION:Casa del Cinema\, Casa del Cinema\, Roma
+DESCRIPTION:Quindicesima edizione della rassegna cinematografica dedicata
+  al cinema scandinavo\, quest'anno alla Casa del Cinema.\n\nInfo: https:/
+ /zero.eu/it/eventi/386000-nordic-film-festival-2026\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/386000-nordic-film-festival-2026,roma/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:881917b8fde3@linceo
+DTSTAMP:20261213T165457Z
+DTSTART:20261219T210000Z
+DTEND:20261219T230000Z
+SUMMARY:Alive
+LOCATION:Tevere Art Gallery\, Tevere Art Gallery\, Roma
+DESCRIPTION:Una notte dedicata all'elettronica analogica. Con i live di A
+ symptote\, Dungeon Crawlers\, Evorak\, Mahatmos e Sobryio\, amplificati d
+ al Tommy Sound\n\nInfo: https://zero.eu/it/eventi/387046-alive\,roma/\n\n
+ Da Linceo
+URL:https://zero.eu/it/eventi/387046-alive,roma/
+END:VEVENT
+END:VCALENDAR

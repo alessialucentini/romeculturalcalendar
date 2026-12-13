@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5ffd558db104@linceo
+DTSTAMP:20261213T165457Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261221
+SUMMARY:SOTTERRANEA - Gli anni sconvenienti della Fortezza Prenestina
+LOCATION:Forte Prenestino\, Forte Prenestino\, Roma
+DESCRIPTION:Il Forte racconta i suoi 40 anni con foto\, manifesti\, flyer
+ \, documenti e video. Ogni cella è destinata ad un\n\nInfo: https://zero
+ .eu/it/eventi/387093-sotterranea-gli-anni-sconvenienti-della-fortezza-pre
+ nestina\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/387093-sotterranea-gli-anni-sconvenienti-de
+ lla-fortezza-prenestina,roma/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:11203af9f625@linceo
+DTSTAMP:20261213T165457Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261221
+SUMMARY:Nardinocchi/Matcovich - "Ancora primavera"
+LOCATION:Carrozzerie_n.o.t\, Carrozzerie_n.o.t\, Roma
+DESCRIPTION:Uno spettacolo che nasce dalla relazione e dalla paura che La
+ ura e Niccolò hanno del futuro: lei si sente già\n\nInfo: https://zero.
+ eu/it/eventi/384620-nardinocchi-matcovich-ancora-primavera\,roma/\n\nDa L
+ inceo
+URL:https://zero.eu/it/eventi/384620-nardinocchi-matcovich-ancora-primave
+ ra,roma/
+END:VEVENT
+END:VCALENDAR

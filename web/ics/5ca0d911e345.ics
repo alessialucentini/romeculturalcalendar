@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5ca0d911e345@linceo
+DTSTAMP:20261213T165457Z
+DTSTART:20261215T100000Z
+DTEND:20261215T120000Z
+SUMMARY:Club Kid - VOS (CINEMINI)
+LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
+DESCRIPTION:Diretto da Jordan Firstman\n\nInfo: https://www.cinematroisi.
+ it\n\nDa Linceo
+URL:https://www.cinematroisi.it
+END:VEVENT
+END:VCALENDAR

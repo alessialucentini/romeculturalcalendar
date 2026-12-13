@@ -5,13 +5,13 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:19d92d68a75b@linceo
-DTSTAMP:20261206T111112Z
+DTSTAMP:20261213T165457Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20270112
 SUMMARY:Al cinema con la Galleria Borghese
 LOCATION:Casa del Cinema\, Largo Marcello Mastroianni 1\, Roma
-DESCRIPTION:In arrivo\n\nInfo: https://www.casadelcinema.it/it/event/cine
- ma-galleria-borghese/\n\nDa Linceo
+DESCRIPTION:In sala\n\nInfo: https://www.casadelcinema.it/it/event/cinema
+ -galleria-borghese/\n\nDa Linceo
 URL:https://www.casadelcinema.it/it/event/cinema-galleria-borghese/
 END:VEVENT
 END:VCALENDAR

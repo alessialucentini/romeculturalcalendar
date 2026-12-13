@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:361076185867@linceo
+DTSTAMP:20261213T165457Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270125
+SUMMARY:Muse a Venezia
+LOCATION:MAXXI\, Via Guido Reni 4A\, Roma
+DESCRIPTION:evento · film screening\n\nInfo: https://www.maxxi.art/event
+ s/muse-a-venezia/\n\nDa Linceo
+URL:https://www.maxxi.art/events/muse-a-venezia/
+END:VEVENT
+END:VCALENDAR

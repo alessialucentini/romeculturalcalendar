@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fb9c683218d9@linceo
+DTSTAMP:20261213T165457Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20270210
+SUMMARY:Navid Azimi Sajadi - "The World Becoming"
+LOCATION:Mario Iannelli\, Mario Iannelli\, Roma
+DESCRIPTION:In mostra opere dai cicli "Pelagos" (2023) e "Sigillum" (2021
+ )\, che mettendo in relazione diversi momenti della ricerca dell'artista:
+  dalla\n\nInfo: https://zero.eu/it/eventi/386374-navid-azimi-sajadi-the-w
+ orld-becoming\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/386374-navid-azimi-sajadi-the-world-becomin
+ g,roma/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5c2436253fc4@linceo
+DTSTAMP:20261213T165457Z
+DTSTART:20261227T170000Z
+DTEND:20261227T190000Z
+SUMMARY:Fabio Concato – “Altro di me”
+LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia\, Viale Piet
+ ro de Coubertin 30\, Roma
+DESCRIPTION:D'autore\n\nInfo: https://www.auditorium.com/it/event/fabio-c
+ oncato-altro-di-me/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/fabio-concato-altro-di-me/
+END:VEVENT
+END:VCALENDAR

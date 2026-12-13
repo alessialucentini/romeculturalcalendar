@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5750e1375bf7@linceo
+DTSTAMP:20261213T165457Z
+DTSTART:20270217T170000Z
+DTEND:20270217T190000Z
+SUMMARY:Building Cuts
+LOCATION:MAXXI\, Via Guido Reni 4A\, Roma
+DESCRIPTION:evento · tavola rotonda · Tra arte e architettura\n\nInfo: 
+ https://www.maxxi.art/events/building-cuts/\n\nDa Linceo
+URL:https://www.maxxi.art/events/building-cuts/
+END:VEVENT
+END:VCALENDAR

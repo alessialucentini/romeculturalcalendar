@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8cfa4c962dd8@linceo
+DTSTAMP:20261213T165457Z
+DTSTART:20261226T190000Z
+DTEND:20261226T210000Z
+SUMMARY:Max Gazzè – “L’ornamento delle cose secondarie”
+LOCATION:Auditorium Parco della Musica · Sala Petrassi\, Viale Pietro de
+  Coubertin 30\, Roma
+DESCRIPTION:Pop/Rock\n\nInfo: https://www.auditorium.com/it/event/max-gaz
+ ze-lornamento-delle-cose-secondarie/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/max-gazze-lornamento-delle-cose-s
+ econdarie/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4f76b9bd2a5f@linceo
+DTSTAMP:20261213T165457Z
+DTSTART:20261225T200000Z
+DTEND:20261225T220000Z
+SUMMARY:Harlem Gospel Choir – “Remembering Whitney & Tina”
+LOCATION:Auditorium Parco della Musica\, Viale Pietro de Coubertin 30\, R
+ oma
+DESCRIPTION:Gospel | Festival\n\nInfo: https://www.auditorium.com/it/even
+ t/harlem-gospel-choir-remembering-whitney-tina-2/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/harlem-gospel-choir-remembering-w
+ hitney-tina-2/
+END:VEVENT
+END:VCALENDAR

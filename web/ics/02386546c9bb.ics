@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:02386546c9bb@linceo
+DTSTAMP:20261213T165457Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20261216
+SUMMARY:Fern L. Nesson - "Sacred Geometry"
+LOCATION:Centro Sperimentale di Fotografia Adams/Kromart Gallery\, Centro
+  Sperimentale di Fotografia Adams/Kromart Gallery\, Roma
+DESCRIPTION:La fotografa porta in mostra alcuni scatti che indagano gli a
+ spetti più sacrali e spirituali della geometria. Opening venerdì 4\n\nI
+ nfo: https://zero.eu/it/eventi/386594-fern-l-nesson-sacred-geometry\,roma
+ /\n\nDa Linceo
+URL:https://zero.eu/it/eventi/386594-fern-l-nesson-sacred-geometry,roma/
+END:VEVENT
+END:VCALENDAR

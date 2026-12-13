@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3a096f98da78@linceo
+DTSTAMP:20261213T165457Z
+DTSTART:20261217T170000Z
+DTEND:20261217T190000Z
+SUMMARY:IUNO Turns Five
+LOCATION:IUNO\, IUNO\, Roma
+DESCRIPTION:Per celebrare il suo quinto anniversario\, IUNO presenta una 
+ speciale collezione di ornamenti realizzati da artist* che hanno generosa
+ mente accolto\n\nInfo: https://zero.eu/it/eventi/387197-iuno-turns-five\,
+ roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/387197-iuno-turns-five,roma/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:17534ed717ae@linceo
+DTSTAMP:20261213T165457Z
+DTSTART:20261227T160000Z
+DTEND:20261227T180000Z
+SUMMARY:MuSa Jazz Orchestra diretta da Roberto Spadoni
+LOCATION:Auditorium Parco della Musica · Cavea\, Viale Pietro de Coubert
+ in 30\, Roma
+DESCRIPTION:Jazz | Rassegne\n\nInfo: https://www.auditorium.com/it/event/
+ musa-jazz-orchestra-diretta-da-roberto-spadoni/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/musa-jazz-orchestra-diretta-da-ro
+ berto-spadoni/
+END:VEVENT
+END:VCALENDAR

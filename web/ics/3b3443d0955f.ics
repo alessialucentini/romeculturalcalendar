@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3b3443d0955f@linceo
+DTSTAMP:20261213T165457Z
+DTSTART:20261221T170000Z
+DTEND:20261221T190000Z
+SUMMARY:Fuksas - Da tutta la vita
+LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
+DESCRIPTION:Quanti anni sono che abbiamo iniziato a girare questo film?. 
+ Chiede la regista al protagonista. E lui: da tutta la vita.\n\nInfo: http
+ s://www.cinematroisi.it\n\nDa Linceo
+URL:https://www.cinematroisi.it
+END:VEVENT
+END:VCALENDAR

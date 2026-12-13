@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2c2713fe0cb8@linceo
+DTSTAMP:20261213T165457Z
+DTSTART:20261216T180000Z
+DTEND:20261216T200000Z
+SUMMARY:Baptiste Lignel - "Mythos"
+LOCATION:Leporello\, Leporello\, Roma
+DESCRIPTION:Presentazione del libro del fotografo francese\, edito da The
+  Eriskay Connection. Un volume che affronta l'eredità delle arti classic
+ he nella\n\nInfo: https://zero.eu/it/eventi/386929-baptiste-lignel-mythos
+ \,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/386929-baptiste-lignel-mythos,roma/
+END:VEVENT
+END:VCALENDAR

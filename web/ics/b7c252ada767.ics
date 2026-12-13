@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b7c252ada767@linceo
+DTSTAMP:20261213T165457Z
+DTSTART:20261220T140000Z
+DTEND:20261220T160000Z
+SUMMARY:Reveries: Soundsystem Sunday
+LOCATION:Borgo della Mistica\, Borgo della Mistica\, Roma
+DESCRIPTION:Dieci ore pre-natalizie con la crew romana\, amplificata dal 
+ Dread Lion Soundsystem. Ai controlli Atoloi\, Bunny Dakota b2b Mantis\, D
+ elta\n\nInfo: https://zero.eu/it/eventi/386668-reveries-soundsystem-sunda
+ y\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/386668-reveries-soundsystem-sunday,roma/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0822a3305036@linceo
+DTSTAMP:20261213T165457Z
+DTSTART:20261229T150000Z
+DTEND:20261229T170000Z
+SUMMARY:“Mamma ho perso l’aereo!” in concerto
+LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia\, Viale Piet
+ ro de Coubertin 30\, Roma
+DESCRIPTION:Colonne sonore\n\nInfo: https://www.auditorium.com/it/event/m
+ amma-ho-perso-laereo-in-concerto/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/mamma-ho-perso-laereo-in-concerto
+ /
+END:VEVENT
+END:VCALENDAR

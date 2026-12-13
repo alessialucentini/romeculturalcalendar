@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d241d4be4d43@linceo
+DTSTAMP:20261213T165457Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20270412
+SUMMARY:MCML. Villa Adriana e Salvatore Aurigemma
+LOCATION:Villa Adriana\, Villa Adriana\, Roma
+DESCRIPTION:Immagini d’epoca\, fotografie aeree\, documenti d’archivi
+ o\, disegni\, manoscritti\, libri\, riviste\, un filmato originale del 19
+ 52 dell’I\n\nInfo: https://www.arte.it/calendario-arte/roma/mostra-mcml
+ -villa-adriana-e-salvatore-aurigemma-105020\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-mcml-villa-adriana-e-
+ salvatore-aurigemma-105020
+END:VEVENT
+END:VCALENDAR

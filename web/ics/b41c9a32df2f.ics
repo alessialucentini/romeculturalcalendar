@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b41c9a32df2f@linceo
+DTSTAMP:20261213T165457Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20270201
+SUMMARY:Dove il cielo mette radici. Risonanze artistiche\, un ascolto com
+ une
+LOCATION:Museo Pietro Canonica\, Museo Pietro Canonica\, Roma
+DESCRIPTION:Info: https://www.arte.it/calendario-arte/roma/mostra-dove-il
+ -cielo-mette-radici-risonanze-artistiche-un-ascolto-comune-1200\n\nDa Lin
+ ceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-dove-il-cielo-mette-r
+ adici-risonanze-artistiche-un-ascolto-comune-1200
+END:VEVENT
+END:VCALENDAR

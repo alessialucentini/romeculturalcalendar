@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:586eae73887a@linceo
+DTSTAMP:20261213T165457Z
+DTSTART:20270110T203000Z
+DTEND:20270110T223000Z
+SUMMARY:NAPOLEON DYNAMITE
+LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
+DESCRIPTION:Un teen-ager depresso e alienato decide di dare una mano all'
+ amico Pedro\, candidato alla presidenza del corpo studentesco\, mentre fa
+  i conti con una bizzarra situazione familiare.\n\nInfo: https://www.cine
+ matroisi.it\n\nDa Linceo
+URL:https://www.cinematroisi.it
+END:VEVENT
+END:VCALENDAR

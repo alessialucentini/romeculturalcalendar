@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f02571bed9a3@linceo
+DTSTAMP:20261213T165457Z
+DTSTART;VALUE=DATE:20261104
+DTEND;VALUE=DATE:20270401
+SUMMARY:Dedica dei Vigili ai Severi. Dalla riscoperta al restauro virtual
+ e
+LOCATION:Musei Capitolini\, Musei Capitolini\, Roma
+DESCRIPTION:Info: https://www.arte.it/calendario-arte/roma/mostra-dedica-
+ dei-vigili-ai-severi-dalla-riscoperta-al-restauro-virtuale-2419\n\nDa Lin
+ ceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-dedica-dei-vigili-ai-
+ severi-dalla-riscoperta-al-restauro-virtuale-2419
+END:VEVENT
+END:VCALENDAR

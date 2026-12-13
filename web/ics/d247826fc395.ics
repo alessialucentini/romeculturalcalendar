@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d247826fc395@linceo
+DTSTAMP:20261213T165457Z
+DTSTART:20270621T190000Z
+DTEND:20270621T210000Z
+SUMMARY:Mortacci Tour
+LOCATION:Teatro Brancaccio\, Via Merulana 244\, Roma
+DESCRIPTION:Francesco De Carlo torna in scena con Mortacci Tour – Stori
+ a di Roma per gente allegra\, il suo spettacolo di […]\n\nInfo: https:/
+ /teatrobrancaccio.it/spettacoli/stagione-2026-2027/mortacci-tour-2027/\n\
+ nDa Linceo
+URL:https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/mortacci-to
+ ur-2027/
+END:VEVENT
+END:VCALENDAR

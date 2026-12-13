@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9effa263ff08@linceo
+DTSTAMP:20261213T165457Z
+DTSTART:20261226T160000Z
+DTEND:20261226T180000Z
+SUMMARY:CDJO Casa del Jazz Orchestra diretta da Mario Corvini
+LOCATION:Auditorium Parco della Musica · Cavea\, Viale Pietro de Coubert
+ in 30\, Roma
+DESCRIPTION:Jazz | Rassegne\n\nInfo: https://www.auditorium.com/it/event/
+ cdjo-casa-del-jazz-orchestra-diretta-da-mario-corvini/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/cdjo-casa-del-jazz-orchestra-dire
+ tta-da-mario-corvini/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f0d8f4f45c3f@linceo
+DTSTAMP:20261213T165457Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270301
+SUMMARY:Otello in tournée
+LOCATION:Teatro di Roma · Tournée 2025/2026 Tournée 2026/2027
+DESCRIPTION:Info: https://www.teatrodiroma.net/spettacoli/il-teatro-e-vit
+ a-la-stagione-2026-2027-del-teatro-di-roma/tournee-2025-2026/otello-2/\n\
+ nDa Linceo
+URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-
+ 2026-2027-del-teatro-di-roma/tournee-2025-2026/otello-2/
+END:VEVENT
+END:VCALENDAR

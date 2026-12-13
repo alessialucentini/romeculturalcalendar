@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2e5ccdbefa79@linceo
+DTSTAMP:20261213T165457Z
+DTSTART:20261220T193000Z
+DTEND:20261220T213000Z
+SUMMARY:Cinewave: "Hometown Mutonia"
+LOCATION:30Formiche\, 30Formiche\, Roma
+DESCRIPTION:Proiezione del documentario del 2013 diretto e prodotto dal c
+ ollettivo ZimmerFrei e distribuito da Open DDB\, dedicato ai Mutoid di\n\
+ nInfo: https://zero.eu/it/eventi/386223-cinewave-hometown-mutonia\,roma/\
+ n\nDa Linceo
+URL:https://zero.eu/it/eventi/386223-cinewave-hometown-mutonia,roma/
+END:VEVENT
+END:VCALENDAR

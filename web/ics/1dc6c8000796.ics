@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1dc6c8000796@linceo
+DTSTAMP:20261213T165457Z
+DTSTART:20261229T190000Z
+DTEND:20261229T210000Z
+SUMMARY:“Ricordati”
+LOCATION:Auditorium Parco della Musica · Teatro Studio Borgna\, Viale Pi
+ etro de Coubertin 30\, Roma
+DESCRIPTION:Circo contemporaneo | Rassegne\n\nInfo: https://www.auditoriu
+ m.com/it/event/ricordati/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/ricordati/
+END:VEVENT
+END:VCALENDAR

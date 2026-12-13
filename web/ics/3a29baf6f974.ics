@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3a29baf6f974@linceo
+DTSTAMP:20261213T165457Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20270104
+SUMMARY:At home i feel like a tourist
+LOCATION:OFFICINE NOVE\, Via del Casale Galvani 9 \, Roma
+DESCRIPTION:Mostra collettiva.\n\nInfo: https://www.artribune.com/mostre-
+ evento-arte/at-home-i-feel-like-a-tourist/\n\nDa Linceo
+URL:https://www.artribune.com/mostre-evento-arte/at-home-i-feel-like-a-to
+ urist/
+END:VEVENT
+END:VCALENDAR

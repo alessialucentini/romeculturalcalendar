@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1363bfb0a0fd@linceo
+DTSTAMP:20261213T165457Z
+DTSTART:20270101T170000Z
+DTEND:20270101T190000Z
+SUMMARY:Vincent Tharpe & Kenosis
+LOCATION:Auditorium Parco della Musica · Sala Sinopoli\, Viale Pietro de
+  Coubertin 30\, Roma
+DESCRIPTION:Gospel | Festival\n\nInfo: https://www.auditorium.com/it/even
+ t/vincent-tharpe-kenosis-2/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/vincent-tharpe-kenosis-2/
+END:VEVENT
+END:VCALENDAR

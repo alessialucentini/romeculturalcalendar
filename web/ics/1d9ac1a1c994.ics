@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1d9ac1a1c994@linceo
+DTSTAMP:20261213T165457Z
+DTSTART:20261222T130000Z
+DTEND:20261222T150000Z
+SUMMARY:Il canto della foresta
+LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
+DESCRIPTION:Un nonno\, suo figlio e il figlio del figlio: Michel\, Vincen
+ t (il regista) e Simon. Tre maschi di età diverse che condividono l'espe
+ rienza\, più che consapevoli della sua rarità\, di osservare da vicinis
+ simo la natura. Rispettandola. Nelle foreste di conifere del dipartimento
+  francese dei Vosgi\, come a una base sicura dopo le loro esplorazioni\, 
+ tornano in una baita di legno illuminata solo da candel…\n\nInfo: https
+ ://www.cinematroisi.it\n\nDa Linceo
+URL:https://www.cinematroisi.it
+END:VEVENT
+END:VCALENDAR
