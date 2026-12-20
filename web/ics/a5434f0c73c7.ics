@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a5434f0c73c7@linceo
+DTSTAMP:20261220T085618Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20270125
+SUMMARY:#SHOTBYADAMS
+LOCATION:WeGil\, WeGil\, Roma
+DESCRIPTION:Sapevate che Bryan Adams è anche un fotografo? Una mostra ne
+ gli spazi di WeGil vi racconta questa meno nota passione\n\nInfo: https:/
+ /zero.eu/it/eventi/386932-shotbyadams\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/386932-shotbyadams,roma/
+END:VEVENT
+END:VCALENDAR

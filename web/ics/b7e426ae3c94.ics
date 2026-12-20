@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b7e426ae3c94@linceo
+DTSTAMP:20261220T085618Z
+DTSTART:20261223T213000Z
+DTEND:20261223T233000Z
+SUMMARY:La Korrida
+LOCATION:Fanfulla 5/a\, Fanfulla 5/a\, Roma
+DESCRIPTION:I corpi di Real Isteria e le radiofonie di Tosunian agitano i
+ l Fanfulla\, riprendendo una delle trasmissione più fortunate della\n\nI
+ nfo: https://zero.eu/it/eventi/385450-la-korrida-fanfulla-2026-dicembre\,
+ roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385450-la-korrida-fanfulla-2026-dicembre,ro
+ ma/
+END:VEVENT
+END:VCALENDAR

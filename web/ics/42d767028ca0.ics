@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:42d767028ca0@linceo
+DTSTAMP:20261220T085618Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20270201
+SUMMARY:Bruno Aller. Ri/tratti per un corteo inattuale a Roma
+LOCATION:Palazzo Esposizioni Roma\, Palazzo Esposizioni Roma\, Roma
+DESCRIPTION:Ri/tratti per un corteo inattuale a Roma è il titolo della m
+ ostra di Bruno Aller\, a cura di Claudia Terenzi\, in programma dal&nb\n\
+ nInfo: https://www.arte.it/calendario-arte/roma/mostra-bruno-aller-ri-tra
+ tti-per-un-corteo-inattuale-a-roma-105050\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-bruno-aller-ri-tratti
+ -per-un-corteo-inattuale-a-roma-105050
+END:VEVENT
+END:VCALENDAR

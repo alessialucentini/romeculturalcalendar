@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:efbf28be5e82@linceo
+DTSTAMP:20261220T085618Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261231
+SUMMARY:Giulia Mangoni - "Riunione di cicale"
+LOCATION:Una Vetrina\, Una Vetrina\, Roma
+DESCRIPTION:Frinii in vetrina.\n\nInfo: https://zero.eu/it/eventi/385768-
+ giulia-mangoni-riunione-di-cicale\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385768-giulia-mangoni-riunione-di-cicale,ro
+ ma/
+END:VEVENT
+END:VCALENDAR

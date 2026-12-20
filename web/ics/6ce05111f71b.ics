@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:6ce05111f71b@linceo
+DTSTAMP:20261220T085618Z
+DTSTART:20261231T201500Z
+DTEND:20261231T221500Z
+SUMMARY:Pulp Fiction
+LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
+DESCRIPTION:Quattro storie di violenza s'intersecano in una struttura app
+ arentemente circolare che va avanti e indietro nel tempo: si chiude 1) du
+ e balordi (T. Roth\, A. Plummer) si accingono a fare una rapina in una ta
+ vola calda\; 2) due sicari (J. Travolta\, S.L. Jackson) recuperano una va
+ ligetta preziosa\, puliscono la loro auto\, insozzata dal sangue e dal ce
+ rvello di un uomo ucciso per sbaglio\, con l'aiuto d…\n\nInfo: https://
+ www.cinematroisi.it\n\nDa Linceo
+URL:https://www.cinematroisi.it
+END:VEVENT
+END:VCALENDAR

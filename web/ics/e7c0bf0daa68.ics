@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e7c0bf0daa68@linceo
+DTSTAMP:20261220T085618Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20270503
+SUMMARY:Ecce Homo. Renzo Vespignani
+LOCATION:Centrale Montemartini\, Centrale Montemartini\, Roma
+DESCRIPTION:In mostra oltre 100 opere tra quadri\, disegni\, costumi\, op
+ ere grafiche\, bozzetti e tante foto di scena\, per raccontare la\n\nInfo
+ : https://zero.eu/it/eventi/387477-ecce-homo-renzo-vespignani\,roma/\n\nD
+ a Linceo
+URL:https://zero.eu/it/eventi/387477-ecce-homo-renzo-vespignani,roma/
+END:VEVENT
+END:VCALENDAR

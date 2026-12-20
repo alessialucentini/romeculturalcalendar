@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dbfc544b8bf8@linceo
+DTSTAMP:20261220T085618Z
+DTSTART:20261220T200000Z
+DTEND:20261220T220000Z
+SUMMARY:CESSIAMO - Cedere Non essere Amare
+LOCATION:Fanfulla 5/a\, Fanfulla 5/a\, Roma
+DESCRIPTION:Secondo ciclo di mostre per il format ideato da Jacopo Natoli
+  e Nicola Rotiroti - per quest'anno con la curatela\n\nInfo: https://zero
+ .eu/it/eventi/385449-cessiamo-cedere-non-essere-amare-dicembre-2026\,roma
+ /\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385449-cessiamo-cedere-non-essere-amare-dic
+ embre-2026,roma/
+END:VEVENT
+END:VCALENDAR

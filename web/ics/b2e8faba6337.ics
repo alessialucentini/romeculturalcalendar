@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b2e8faba6337@linceo
+DTSTAMP:20261220T085618Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20270116
+SUMMARY:Entertainment Loop
+LOCATION:Spazio Supernova\, Spazio Supernova\, Roma
+DESCRIPTION:Che cosa è l’intrattenimento? Diciannove studentesse e stu
+ denti del Master in Art Management della Luiss Business School provano a 
+ rispondere\n\nInfo: https://zero.eu/it/eventi/386266-entertainment-loop\,
+ roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/386266-entertainment-loop,roma/
+END:VEVENT
+END:VCALENDAR

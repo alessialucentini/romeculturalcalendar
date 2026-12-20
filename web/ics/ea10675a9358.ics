@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ea10675a9358@linceo
+DTSTAMP:20261220T085618Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20270201
+SUMMARY:Cosa è successo? Disegni di Sophie Taricone per il romanzo di Ni
+ colo Bressan Degli Antoni
+LOCATION:Palazzo Merulana\, Palazzo Merulana\, Roma
+DESCRIPTION:Palazzo Merulana è lieto di presentare “Cosa è successo?
+ ”\, progetto espositivo\, promosso dall’Associazione C\n\nInfo: https
+ ://www.arte.it/calendario-arte/roma/mostra-cosa-è-successo-disegni-di-so
+ phie-taricone-per-il-romanzo-di-nicolo-bressan-degli-antoni-105087\n\nDa 
+ Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-cosa-è-successo-dise
+ gni-di-sophie-taricone-per-il-romanzo-di-nicolo-bressan-degli-antoni-1050
+ 87
+END:VEVENT
+END:VCALENDAR

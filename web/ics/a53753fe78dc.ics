@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a53753fe78dc@linceo
+DTSTAMP:20261220T085618Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20270119
+SUMMARY:Getulio Alviani. Assoluto
+LOCATION:Galleria La Nuvola\, Galleria La Nuvola\, Roma
+DESCRIPTION:Info: https://www.arte.it/calendario-arte/roma/mostra-getulio
+ -alviani-assoluto-105081\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-getulio-alviani-assol
+ uto-105081
+END:VEVENT
+END:VCALENDAR

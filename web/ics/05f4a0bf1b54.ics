@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:05f4a0bf1b54@linceo
+DTSTAMP:20261220T085618Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20270426
+SUMMARY:FRONTIERE. La Geopolitica dell’Architettura
+LOCATION:MAXXI Museo nazionale delle arti del XXI secolo\, MAXXI Museo na
+ zionale delle arti del XXI secolo\, Roma
+DESCRIPTION:In un presente segnato da incertezze\, conflitti e rapidi mut
+ amenti\, come cambiano lo sguardo e le responsabilità degli architetti? 
+ La mostra s\n\nInfo: https://www.arte.it/calendario-arte/roma/mostra-fron
+ tiere-la-geopolitica-dell-architettura-104911\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-frontiere-la-geopolit
+ ica-dell-architettura-104911
+END:VEVENT
+END:VCALENDAR

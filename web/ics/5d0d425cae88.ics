@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5d0d425cae88@linceo
+DTSTAMP:20261220T085618Z
+DTSTART:20270105T170000Z
+DTEND:20270105T190000Z
+SUMMARY:La ChiaraStella 2027
+LOCATION:Auditorium Parco della Musica · Sala Sinopoli\, Viale Pietro de
+  Coubertin 30\, Roma
+DESCRIPTION:World | Festival\n\nInfo: https://www.auditorium.com/it/event
+ /la-chiarastella-2027/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/la-chiarastella-2027/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:80b63612c038@linceo
+DTSTAMP:20261220T085618Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:Claudio Abate e gli artisti di San Lorenzo
+LOCATION:Auditorium Parco della Musica · Foyer Sinopoli\, Viale Pietro d
+ e Coubertin 30\, Roma
+DESCRIPTION:Mostre | Festival\n\nInfo: https://www.auditorium.com/it/even
+ t/claudio-abate-e-gli-artisti-di-san-lorenzo/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/claudio-abate-e-gli-artisti-di-sa
+ n-lorenzo/
+END:VEVENT
+END:VCALENDAR

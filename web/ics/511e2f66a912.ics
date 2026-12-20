@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:511e2f66a912@linceo
+DTSTAMP:20261220T085618Z
+DTSTART:20261226T210000Z
+DTEND:20261226T230000Z
+SUMMARY:scivoliiii w/ Autumns
+LOCATION:30Formiche\, 30Formiche\, Roma
+DESCRIPTION:Per il suo tradizionale appuntamento di Santo Stefano scivoli
+ iii ospita il progetto di Belfast\, tra elettronica\, EBM e post-punk. Pr
+ ima\n\nInfo: https://zero.eu/it/eventi/386191-scivoliiii-w-autumns\,roma/
+ \n\nDa Linceo
+URL:https://zero.eu/it/eventi/386191-scivoliiii-w-autumns,roma/
+END:VEVENT
+END:VCALENDAR

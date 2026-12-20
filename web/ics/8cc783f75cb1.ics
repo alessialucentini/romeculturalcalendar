@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8cc783f75cb1@linceo
+DTSTAMP:20261220T085618Z
+DTSTART;VALUE=DATE:20261213
+DTEND;VALUE=DATE:20270108
+SUMMARY:IPOGEA Forma del Silenzio
+LOCATION:Basilica dei Santi Bonifazio e Alessio\, Basilica dei Santi Boni
+ fazio e Alessio\, Roma
+DESCRIPTION:L’Associazione Amici dell’Aventino presenta\, a cura di A
+ dA-Cultura\, domenica 13 dicembre 2026 dalle ore 16.00\, la mostra IPOGEA
+  Forma del \n\nInfo: https://www.arte.it/calendario-arte/roma/mostra-ipog
+ ea-forma-del-silenzio-105070\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-ipogea-forma-del-sile
+ nzio-105070
+END:VEVENT
+END:VCALENDAR

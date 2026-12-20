@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:57416668801e@linceo
+DTSTAMP:20261220T085618Z
+DTSTART:20261226T213000Z
+DTEND:20261226T233000Z
+SUMMARY:Maximillian I°
+LOCATION:Fanfulla 5/a\, Fanfulla 5/a\, Roma
+DESCRIPTION:Distorsioni cosmiche direttamente dalle scorribande noise del
+ la Borgata Boredom per la presentazione del nuovo album "OMAGGIO AZIENDAL
+ E". A seguire selezioni\n\nInfo: https://zero.eu/it/eventi/385748-maximil
+ lian-i-release\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385748-maximillian-i-release,roma/
+END:VEVENT
+END:VCALENDAR

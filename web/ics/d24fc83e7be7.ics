@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d24fc83e7be7@linceo
+DTSTAMP:20261220T085618Z
+DTSTART:20261219T160000Z
+DTEND:20261219T180000Z
+SUMMARY:L863 2 Year Anniversary
+LOCATION:L863\, L863\, Roma
+DESCRIPTION:Lo spazio della Garbatella festeggia due anni di vita con i s
+ et di Herva (live)\, Cornetta e Giovanna Boffa dal\n\nInfo: https://zero.
+ eu/it/eventi/387551-l863-2-year-anniversary\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/387551-l863-2-year-anniversary,roma/
+END:VEVENT
+END:VCALENDAR

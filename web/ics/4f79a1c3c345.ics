@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4f79a1c3c345@linceo
+DTSTAMP:20261220T085618Z
+DTSTART:20261221T210000Z
+DTEND:20261221T230000Z
+SUMMARY:Alta Intimità
+LOCATION:Baronato Quattro Bellezze\, Baronato Quattro Bellezze\, Roma
+DESCRIPTION:Radio Tosunian e Real Isteria vi invitano a un’insolita e s
+ urreale riunione di famiglia\, tra confessioni indiscrete\, slanci sentim
+ entali e\n\nInfo: https://zero.eu/it/eventi/387895-alta-intimita\,roma/\n
+ \nDa Linceo
+URL:https://zero.eu/it/eventi/387895-alta-intimita,roma/
+END:VEVENT
+END:VCALENDAR

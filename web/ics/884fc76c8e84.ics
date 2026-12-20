@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:884fc76c8e84@linceo
+DTSTAMP:20261220T085618Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20270228
+SUMMARY:Toti Scialoja. Le forme del tempo tra Roma e New York
+LOCATION:Accademia Nazionale di San Luca\, Accademia Nazionale di San Luc
+ a\, Roma
+DESCRIPTION:L’Accademia Nazionale di San Luca ETS\, in collaborazione c
+ on la Fondazione Toti Scialoja\, presenta a Roma\, dal 17 dicembre 2026 a
+ l 27 febbraio 2\n\nInfo: https://www.arte.it/calendario-arte/roma/mostra-
+ toti-scialoja-le-forme-del-tempo-tra-roma-e-new-york-105084\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-toti-scialoja-le-form
+ e-del-tempo-tra-roma-e-new-york-105084
+END:VEVENT
+END:VCALENDAR

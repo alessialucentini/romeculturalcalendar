@@ -1,5 +1,5 @@
 {
- "run": "2026-12-13T16:54:35+00:00",
+ "run": "2026-12-20T08:56:06+00:00",
  "sources": [
   {
    "source": "roma-culture-zètema-estate-romana",
@@ -16,14 +16,14 @@
   {
    "source": "artribune",
    "url": "https://www.artribune.com",
-   "status": "ok",
-   "events": 1
+   "status": "vuoto (nessun JSON-LD/ICS: serve un parser dedicato)",
+   "events": 0
   },
   {
    "source": "maxxi",
    "url": "https://www.maxxi.art",
    "status": "ok",
-   "events": 44
+   "events": 41
   },
   {
    "source": "macro",
@@ -58,7 +58,7 @@
   {
    "source": "palazzo-delle-esposizioni",
    "url": "https://www.palazzoesposizioni.it",
-   "status": "vuoto (nessun JSON-LD/ICS: serve un parser dedicato)",
+   "status": "errore: HTTPError: 503 Server Error: Service Unavailable for url: https://www.palazzoesposizioniroma.it/",
    "events": 0
   },
   {
@@ -119,7 +119,7 @@
    "source": "teatro-dell-opera-di-roma",
    "url": "https://www.operaroma.it",
    "status": "ok",
-   "events": 120
+   "events": 113
   },
   {
    "source": "romaeuropa-festival",
@@ -149,7 +149,7 @@
    "source": "teatro-quirino",
    "url": "https://www.teatroquirino.it/calendario/",
    "status": "ok",
-   "events": 94
+   "events": 88
   },
   {
    "source": "teatro-biblioteca-quarticciolo",
@@ -185,13 +185,13 @@
    "source": "casa-del-cinema",
    "url": "https://www.casadelcinema.it/it/",
    "status": "ok",
-   "events": 4
+   "events": 3
   },
   {
    "source": "cinema-troisi",
    "url": "https://www.cinematroisi.it",
    "status": "ok",
-   "events": 126
+   "events": 62
   },
   {
    "source": "la-feltrinelli-eventi",
@@ -209,13 +209,13 @@
    "source": "arte-it",
    "url": "https://www.arte.it/calendario-arte/roma",
    "status": "ok",
-   "events": 64
+   "events": 73
   },
   {
    "source": "zero-roma",
    "url": "https://zero.eu/it/roma/eventi/",
    "status": "ok",
-   "events": 145
+   "events": 138
   },
   {
    "source": "romadiffusa",
@@ -227,7 +227,7 @@
    "source": "teatro-brancaccio",
    "url": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/",
    "status": "ok",
-   "events": 162
+   "events": 159
   },
   {
    "source": "teatro-vittoria",
@@ -244,7 +244,7 @@
   {
    "source": "teatro-ghione",
    "url": "https://www.teatroghione.it/",
-   "status": "errore: ReadTimeout: HTTPSConnectionPool(host='www.teatroghione.it', port=443): Read timed out. (read timeout=20)",
+   "status": "errore: HTTPError: 500 Server Error: Internal Server Error for url: https://www.teatroghione.it/spettacoli/?ical=1",
    "events": 0
   }
  ]

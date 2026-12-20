@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3f745c24a013@linceo
+DTSTAMP:20261220T085618Z
+DTSTART:20261225T220000Z
+DTEND:20261226T000000Z
+SUMMARY:A Techno Christmas w/ Philippa Pacho
+LOCATION:Cieloterra\, Cieloterra\, Roma
+DESCRIPTION:Rebel Rebel vi concia per le feste ospitando per la prima vol
+ ta a Roma la dj svedese di base a\n\nInfo: https://zero.eu/it/eventi/3858
+ 40-rebel-rebel-w-philippa-pacho\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385840-rebel-rebel-w-philippa-pacho,roma/
+END:VEVENT
+END:VCALENDAR

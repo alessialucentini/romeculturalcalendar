@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b9edee294942@linceo
+DTSTAMP:20261220T085618Z
+DTSTART:20270106T153000Z
+DTEND:20270106T173000Z
+SUMMARY:La Befana Gospel
+LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia\, Viale Piet
+ ro de Coubertin 30\, Roma
+DESCRIPTION:Festival\n\nInfo: https://www.auditorium.com/it/event/la-befa
+ na-gospel-2/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/la-befana-gospel-2/
+END:VEVENT
+END:VCALENDAR

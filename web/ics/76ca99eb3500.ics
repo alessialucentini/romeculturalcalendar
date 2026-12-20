@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:76ca99eb3500@linceo
+DTSTAMP:20261220T085618Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20270301
+SUMMARY:Nino Migliori. Codice Tempo
+LOCATION:Palazzo Altemps\, Palazzo Altemps\, Roma
+DESCRIPTION:Una retrospettiva dedicata al fotografo bolognese\, nel cente
+ nario della sua nascita. La mostra si dividerà tra Palazzo Altemps a Rom
+ a\n\nInfo: https://zero.eu/it/eventi/384977-nino-migliori-codice-tempo\,r
+ oma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/384977-nino-migliori-codice-tempo,roma/
+END:VEVENT
+END:VCALENDAR

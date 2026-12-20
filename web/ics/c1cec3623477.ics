@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c1cec3623477@linceo
+DTSTAMP:20261220T085618Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20270426
+SUMMARY:Il Villaggio Olimpico di Roma. Il mondo in trecentomila metri qua
+ dri
+LOCATION:MAXXI Museo nazionale delle arti del XXI secolo\, MAXXI Museo na
+ zionale delle arti del XXI secolo\, Roma
+DESCRIPTION:Un territorio conteso tra visione architettonica e strategia 
+ geopolitica. Durante le Olimpiadi del 1960\, il Villaggio Olimpico si tra
+ sformò in\n\nInfo: https://www.arte.it/calendario-arte/roma/mostra-il-vi
+ llaggio-olimpico-di-roma-il-mondo-in-trecentomila-metri-quadri-104909\n\n
+ Da Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-il-villaggio-olimpico
+ -di-roma-il-mondo-in-trecentomila-metri-quadri-104909
+END:VEVENT
+END:VCALENDAR

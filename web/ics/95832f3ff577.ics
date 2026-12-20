@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:95832f3ff577@linceo
+DTSTAMP:20261220T085618Z
+DTSTART;VALUE=DATE:20261028
+DTEND;VALUE=DATE:20270222
+SUMMARY:The Thin Line
+LOCATION:Museo di Roma in Trastevere\, Museo di Roma in Trastevere\, Roma
+DESCRIPTION:Info: https://www.arte.it/calendario-arte/roma/mostra-the-thi
+ n-line-105068\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-the-thin-line-105068
+END:VEVENT
+END:VCALENDAR

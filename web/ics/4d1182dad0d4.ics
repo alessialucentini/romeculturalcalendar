@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4d1182dad0d4@linceo
+DTSTAMP:20261220T085618Z
+DTSTART;VALUE=DATE:20261217
+DTEND;VALUE=DATE:20270222
+SUMMARY:Paesaggi dell’anima\, tra Rinascimento e Novecento
+LOCATION:Palazzo Caffarelli\, Palazzo Caffarelli\, Roma
+DESCRIPTION:Una ninfa insegue invano Narciso sotto un cielo striato di ro
+ sa e arancio\; una folla variopinta anima un mercato immaginario\; la luc
+ e d’autunno \n\nInfo: https://www.arte.it/calendario-arte/roma/mostra-p
+ aesaggi-dell-anima-tra-rinascimento-e-novecento-105075\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-paesaggi-dell-anima-t
+ ra-rinascimento-e-novecento-105075
+END:VEVENT
+END:VCALENDAR

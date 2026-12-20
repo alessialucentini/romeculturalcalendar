@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:084bba7fee32@linceo
+DTSTAMP:20261220T085618Z
+DTSTART:20261221T203000Z
+DTEND:20261221T223000Z
+SUMMARY:Downtown Boys
+LOCATION:Monk\, Monk\, Roma
+DESCRIPTION:Dal vivo la band di Providence\, a tutto punk e socialismo. I
+ n apertura Majakovskij.\n\nInfo: https://zero.eu/it/eventi/385309-downtow
+ n-boys-monk\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385309-downtown-boys-monk,roma/
+END:VEVENT
+END:VCALENDAR

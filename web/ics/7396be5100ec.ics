@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7396be5100ec@linceo
+DTSTAMP:20261220T085618Z
+DTSTART;VALUE=DATE:20261216
+DTEND;VALUE=DATE:20270517
+SUMMARY:Le sacre fanciulle del rito. Una straordinaria ri-scoperta archeo
+ logica dalla Sabina
+LOCATION:Museo di Scultura Antica Giovanni Barracco\, Museo di Scultura A
+ ntica Giovanni Barracco\, Roma
+DESCRIPTION:Una piccola ma pregevole scultura femminile in marmo rosso an
+ tico\, acefala\, giunta a Roma in pieno Ottocento\, priva dell’esatta i
+ ndicazione del \n\nInfo: https://www.arte.it/calendario-arte/roma/mostra-
+ le-sacre-fanciulle-del-rito-una-straordinaria-ri-scoperta-archeologica-da
+ lla-sabina-105063\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-le-sacre-fanciulle-de
+ l-rito-una-straordinaria-ri-scoperta-archeologica-dalla-sabina-105063
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e4ef8e7ec821@linceo
+DTSTAMP:20261220T085618Z
+DTSTART:20270106T160000Z
+DTEND:20270106T180000Z
+SUMMARY:Parata di pifferi e zampogne
+LOCATION:Auditorium Parco della Musica · Cavea\, Viale Pietro de Coubert
+ in 30\, Roma
+DESCRIPTION:World | Rassegne\n\nInfo: https://www.auditorium.com/it/event
+ /parata-di-pifferi-e-zampogne-3/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/parata-di-pifferi-e-zampogne-3/
+END:VEVENT
+END:VCALENDAR

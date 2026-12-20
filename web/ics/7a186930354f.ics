@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7a186930354f@linceo
+DTSTAMP:20261220T085618Z
+DTSTART:20270119T173000Z
+DTEND:20270119T193000Z
+SUMMARY:Piccolo Buddha
+LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
+DESCRIPTION:Film a due versanti: da un lato la favola moderna di Jesse\, 
+ bambino nordamericano di Seattle che\, scortato dal padre\, è portato da
+ l Lama Norbu nel Bhutan (versante sud dell'Himalaya) perché potrebbe ess
+ ere il "tulku"\, la reincarnazione del Lama Dorje\, morto otto anni prima
+ \; dall'altro la favola antica del principe Siddharta Gautama (ca. 565-48
+ 6 a.C.) detto il Buddha\, il Risvegliato.\n\nInfo: https://www.cinematroi
+ si.it\n\nDa Linceo
+URL:https://www.cinematroisi.it
+END:VEVENT
+END:VCALENDAR

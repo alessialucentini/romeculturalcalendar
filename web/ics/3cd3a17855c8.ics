@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:3cd3a17855c8@linceo
+DTSTAMP:20261220T085618Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20270111
+SUMMARY:The Talent Prize 2026
+LOCATION:Galleria Nazionale d'Arte Moderna e Contemporanea\, Galleria Naz
+ ionale d'Arte Moderna e Contemporanea\, Roma
+DESCRIPTION:In mostra le opere del vincitore della XIX edizione del premi
+ o istituto da Inside Art\, Friedrich Andreoni\, dei finalisti e\n\nInfo: 
+ https://zero.eu/it/eventi/387123-the-talent-prize-2026\,roma/\n\nDa Lince
+ o
+URL:https://zero.eu/it/eventi/387123-the-talent-prize-2026,roma/
+END:VEVENT
+END:VCALENDAR

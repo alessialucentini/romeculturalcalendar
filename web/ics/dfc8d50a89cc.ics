@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dfc8d50a89cc@linceo
+DTSTAMP:20261220T085618Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20270107
+SUMMARY:NATALE NEI MUSEI 2026
+LOCATION:Sedi varie\, Sedi varie\, Roma
+DESCRIPTION:Anche quest’anno le festività natalizie si animano nei Mus
+ ei Civici di Roma con Natale nei Musei\, il programma di attività cultur
+ a\n\nInfo: https://www.arte.it/calendario-arte/roma/mostra-natale-nei-mus
+ ei-2026-105096\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-natale-nei-musei-2026
+ -105096
+END:VEVENT
+END:VCALENDAR

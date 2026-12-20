@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0eb736a177ce@linceo
+DTSTAMP:20261220T085618Z
+DTSTART:20261220T150000Z
+DTEND:20261220T170000Z
+SUMMARY:Re_Visioni
+LOCATION:Villaggio Globale\, Villaggio Globale\, Roma
+DESCRIPTION:Una lunga giornata tra incontri\, musica e mostre\, per celeb
+ rare il decennale del murales realizzato al Villaggio da Sten •\n\nInfo
+ : https://zero.eu/it/eventi/387571-re_visioni\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/387571-re_visioni,roma/
+END:VEVENT
+END:VCALENDAR

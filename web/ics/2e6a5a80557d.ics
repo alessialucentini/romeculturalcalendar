@@ -5,16 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:2e6a5a80557d@linceo
-DTSTAMP:20261213T165457Z
+DTSTAMP:20261220T085618Z
 DTSTART;VALUE=DATE:20261125
 DTEND;VALUE=DATE:20270201
 SUMMARY:Sensing the Future
 LOCATION:MAXXI Museo nazionale delle arti del XXI secolo\, MAXXI Museo na
  zionale delle arti del XXI secolo\, Roma
-DESCRIPTION:Una mostra che si propone di portare “i futuristi nel loro 
- futuro”\, cioè oggi\, in quanto teorici e anticipatori del nostro pres
- ente\n\nInfo: https://www.arte.it/calendario-arte/roma/mostra-sensing-the
- -future-104482\n\nDa Linceo
+DESCRIPTION:Info: https://www.arte.it/calendario-arte/roma/mostra-sensing
+ -the-future-104482\n\nDa Linceo
 URL:https://www.arte.it/calendario-arte/roma/mostra-sensing-the-future-10
  4482
 END:VEVENT

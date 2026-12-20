@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1976fc05c10b@linceo
+DTSTAMP:20261220T085618Z
+DTSTART;VALUE=DATE:20270114
+DTEND;VALUE=DATE:20270125
+SUMMARY:Stato contro Nolan
+LOCATION:Teatro di Roma · Teatro Valle
+DESCRIPTION:Info: https://www.teatrodiroma.net/spettacoli/il-teatro-e-vit
+ a-la-stagione-2026-2027-del-teatro-di-roma/teatro-valle/stato-contro-nola
+ n/\n\nDa Linceo
+URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-
+ 2026-2027-del-teatro-di-roma/teatro-valle/stato-contro-nolan/
+END:VEVENT
+END:VCALENDAR

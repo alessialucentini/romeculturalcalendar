@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:17f2d87cd0e7@linceo
+DTSTAMP:20261220T085618Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20270426
+SUMMARY:Il mondo in trecentomila metri quadri. Il Villaggio Olimpico di R
+ oma
+LOCATION:MAXXI - Museo nazionale delle arti del XXI secolo\, MAXXI - Muse
+ o nazionale delle arti del XXI secolo\, Roma
+DESCRIPTION:Documenti\, fotografie d’epoca e disegni raccontano un espe
+ rimento architettonico e gepolitico che mise assieme alcune delle miglior
+ i menti dell'epoca.\n\nInfo: https://zero.eu/it/eventi/388005-il-mondo-in
+ -trecentomila-metri-quadri-il-villaggio-olimpico-di-roma\,roma/\n\nDa Lin
+ ceo
+URL:https://zero.eu/it/eventi/388005-il-mondo-in-trecentomila-metri-quadr
+ i-il-villaggio-olimpico-di-roma,roma/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:f412c71328e4@linceo
+DTSTAMP:20261220T085618Z
+DTSTART:20261223T210000Z
+DTEND:20261223T230000Z
+SUMMARY:Disbieco w/ LINBO + Hiverne
+LOCATION:30Formiche\, 30Formiche\, Roma
+DESCRIPTION:Elettronica sbilenca e rumorosa sull'asse Roma-Milano.\n\nInf
+ o: https://zero.eu/it/eventi/386189-disbieco-w-linbo-hiverne\,roma/\n\nDa
+  Linceo
+URL:https://zero.eu/it/eventi/386189-disbieco-w-linbo-hiverne,roma/
+END:VEVENT
+END:VCALENDAR

@@ -100,6 +100,7 @@
 ],
 "basement roma|basement roma, roma": null,
 "basile contemporary|basile contemporary, roma": null,
+"basilica dei santi bonifazio e alessio|basilica dei santi bonifazio e alessio, roma": null,
 "basilica di san giovanni in laterano|basilica di san giovanni in laterano, roma": [
 41.8858494,
 12.5055874
@@ -222,6 +223,10 @@
 41.8879,
 12.4688
 ],
+"circolo degli illuminati|circolo degli illuminati, roma": [
+41.8645846,
+12.4810013
+],
 "città dell'altra economia|città dell'altra economia, roma": [
 41.8749172,
 12.4729995
@@ -315,6 +320,7 @@
 41.9342749,
 12.5346797
 ],
+"galleria la nuvola|galleria la nuvola, roma": null,
 "galleria lombardi|galleria lombardi, roma": null,
 "galleria nazionale d'arte antica a palazzo barberini|galleria nazionale d'arte antica a palazzo barberini, roma": null,
 "galleria nazionale d'arte moderna e contemporanea|galleria nazionale d'arte moderna e contemporanea, roma": [
@@ -547,6 +553,10 @@
 41.8972775,
 12.4727772
 ],
+"museo di scultura antica giovanni barracco|museo di scultura antica giovanni barracco, roma": [
+41.8967967,
+12.4725923
+],
 "museo e fondazione venanzo crocetti|museo e fondazione venanzo crocetti, roma": null,
 "museo h. c. andersen|museo h. c. andersen, roma": null,
 "museo napoleonico|museo napoleonico, roma": [
@@ -588,6 +598,10 @@
 41.9106932,
 12.5409269
 ],
+"palazzo altemps|palazzo altemps, roma": [
+41.9012178,
+12.4730992
+],
 "palazzo barberini|palazzo barberini, roma": [
 41.9037,
 12.4888
@@ -599,6 +613,10 @@
 "palazzo bonaparte|palazzo bonaparte, roma": [
 41.8968936,
 12.4818627
+],
+"palazzo caffarelli|palazzo caffarelli, roma": [
+41.8961795,
+12.4750257
 ],
 "palazzo delle esposizioni|palazzo delle esposizioni, roma": [
 41.8995261,
@@ -644,6 +662,10 @@
 12.5205347
 ],
 "partenza da piazza del quarticciolo|piazza del quarticciolo, roma, rm, italia": null,
+"peppo al cosimato|peppo al cosimato, roma": [
+41.8872447,
+12.4708187
+],
 "pianeta sonoro|pianeta sonoro, roma": [
 41.8834991,
 12.5319847
@@ -726,6 +748,10 @@
 "spazio rossellini|spazio rossellini, roma": null,
 "spazio supernova|spazio supernova, roma": null,
 "spaziotempo|spaziotempo, roma": null,
+"st. paul’s within the walls|st. paul’s within the walls, roma": [
+41.9010639,
+12.4942614
+],
 "straight to hell|straight to hell, roma": null,
 "studio 33|studio 33, roma": null,
 "studio 54|studio 54, roma": [

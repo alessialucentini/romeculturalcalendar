@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c72a0b146d46@linceo
+DTSTAMP:20261220T085618Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20270503
+SUMMARY:Ecce Homo. Renzo Vespignani
+LOCATION:Centrale Montemartini\, Centrale Montemartini\, Roma
+DESCRIPTION:Dal 15 dicembre 2026 al 2 maggio 2027 i Musei Capitolini\, Ce
+ ntrale Montemartini\, in via Ostiense\, ospitano Ecce Homo. Renzo Vespig\
+ n\nInfo: https://www.arte.it/calendario-arte/roma/mostra-ecce-homo-renzo-
+ vespignani-105064\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-ecce-homo-renzo-vespi
+ gnani-105064
+END:VEVENT
+END:VCALENDAR

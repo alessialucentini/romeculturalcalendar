@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7f1a2782faa7@linceo
+DTSTAMP:20261220T085618Z
+DTSTART:20270103T170000Z
+DTEND:20270103T190000Z
+SUMMARY:“Tombolà”
+LOCATION:Auditorium Parco della Musica · Sala Petrassi\, Viale Pietro de
+  Coubertin 30\, Roma
+DESCRIPTION:Circo contemporaneo | Rassegne\n\nInfo: https://www.auditoriu
+ m.com/it/event/tombola-5/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/tombola-5/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:65fcb522dbbc@linceo
+DTSTAMP:20261220T085618Z
+DTSTART:20270103T170000Z
+DTEND:20270103T190000Z
+SUMMARY:Nicola Piovani – “Viaggi di Ulisse”
+LOCATION:Auditorium Parco della Musica · Sala Sinopoli\, Viale Pietro de
+  Coubertin 30\, Roma
+DESCRIPTION:Contemporanea\n\nInfo: https://www.auditorium.com/it/event/ni
+ cola-piovani-17/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/nicola-piovani-17/
+END:VEVENT
+END:VCALENDAR

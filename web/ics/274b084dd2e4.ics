@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:274b084dd2e4@linceo
+DTSTAMP:20261220T085618Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20261221
+SUMMARY:F.O.O.L._Falling Out of Love Live
+LOCATION:MACRO\, MACRO\, Roma
+DESCRIPTION:In occasione della mostra che celebra il ventennale della car
+ riera di Alessandro Sciarroni\, il MACRO ospita un programma di live\n\nI
+ nfo: https://zero.eu/it/eventi/386907-f-o-o-l-_falling-out-of-love-live-2
+ \,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/386907-f-o-o-l-_falling-out-of-love-live-2,
+ roma/
+END:VEVENT
+END:VCALENDAR

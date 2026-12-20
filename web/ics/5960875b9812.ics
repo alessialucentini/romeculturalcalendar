@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5960875b9812@linceo
+DTSTAMP:20261220T085618Z
+DTSTART;VALUE=DATE:20261220
+DTEND;VALUE=DATE:20270101
+SUMMARY:Giacomo Spinelli - "Mercati"
+LOCATION:Mr. Chance\, Mr. Chance\, Roma
+DESCRIPTION:Una personale nata da un periodo di residenza romano di sei m
+ esi\, inaugura un nuovo spazio dedicato all'arte contemporanea. In\n\nInf
+ o: https://zero.eu/it/eventi/387031-giacomo-spinelli-mercati\,roma/\n\nDa
+  Linceo
+URL:https://zero.eu/it/eventi/387031-giacomo-spinelli-mercati,roma/
+END:VEVENT
+END:VCALENDAR
