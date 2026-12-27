@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:781b37ed37ea@linceo
+DTSTAMP:20261227T094223Z
+DTSTART:20261230T173000Z
+DTEND:20261230T193000Z
+SUMMARY:Alice Del Castello - "Cadavere Exquis"
+LOCATION:ZIC!\, ZIC!\, Roma
+DESCRIPTION:Via Vai chiude il 2026 con una raccolta di collage dell'artis
+ ta di base a Roma\, in cui si sovrappongono e\n\nInfo: https://zero.eu/it
+ /eventi/388443-alice-del-castello-cadavere-exquis\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/388443-alice-del-castello-cadavere-exquis,r
+ oma/
+END:VEVENT
+END:VCALENDAR

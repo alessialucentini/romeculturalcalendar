@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b3b8e1cfad7f@linceo
+DTSTAMP:20261227T094223Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20270228
+SUMMARY:Toti Scialoja. Le forme del tempo tra Roma e New York
+LOCATION:Roma luoghi vari\, Roma luoghi vari\, Roma
+DESCRIPTION:L’Accademia Nazionale di San Luca\, nelle due sedi espositi
+ ve di Palazzo Carpegna e RIPENSE\, dedica una retrospettiva all'artista r
+ omano\, che\n\nInfo: https://zero.eu/it/eventi/384173-toti-scialoja-le-fo
+ rme-del-tempo-tra-roma-e-new-york\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/384173-toti-scialoja-le-forme-del-tempo-tra
+ -roma-e-new-york,roma/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:62c74d0cd012@linceo
+DTSTAMP:20261227T094223Z
+DTSTART:20270116T190000Z
+DTEND:20270116T210000Z
+SUMMARY:Kay McCarthy – “La voce dell’Irlanda”
+LOCATION:Auditorium Parco della Musica · Teatro Studio Borgna\, Viale Pi
+ etro de Coubertin 30\, Roma
+DESCRIPTION:World\n\nInfo: https://www.auditorium.com/it/event/kay-mccart
+ hy-la-voce-dellirlanda/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/kay-mccarthy-la-voce-dellirlanda/
+END:VEVENT
+END:VCALENDAR

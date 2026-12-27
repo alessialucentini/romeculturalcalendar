@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:19870777ec39@linceo
+DTSTAMP:20261227T094223Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261231
+SUMMARY:P.O.V. - Point Of View
+LOCATION:Fondazione Amedeo Modigliani\, Fondazione Amedeo Modigliani\, Ro
+ ma
+DESCRIPTION:La rubrica dedicata alla fotografia romana curata da KOBO Stu
+ dio e nata sulle pagine di Zero.eu diventa una mostra\, promossa\n\nInfo:
+  https://zero.eu/it/eventi/387051-p-o-v-point-of-view\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/387051-p-o-v-point-of-view,roma/
+END:VEVENT
+END:VCALENDAR

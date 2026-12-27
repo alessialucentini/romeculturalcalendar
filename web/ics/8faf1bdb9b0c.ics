@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8faf1bdb9b0c@linceo
+DTSTAMP:20261227T094223Z
+DTSTART:20261231T090000Z
+DTEND:20261231T110000Z
+SUMMARY:Odio il carcere
+LOCATION:Via Raffaele Majetti\, Via Raffaele Majetti\, Roma
+DESCRIPTION:Mattinata di fronte il penitenziario di Rebibbia in sostegno 
+ di detenuti e detenute.\n\nInfo: https://zero.eu/it/eventi/387464-odio-il
+ -carcere\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/387464-odio-il-carcere,roma/
+END:VEVENT
+END:VCALENDAR

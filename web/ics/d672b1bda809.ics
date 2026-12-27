@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d672b1bda809@linceo
+DTSTAMP:20261227T094223Z
+DTSTART:20270102T213000Z
+DTEND:20270102T233000Z
+SUMMARY:Vortice
+LOCATION:Fanfulla 5/a\, Fanfulla 5/a\, Roma
+DESCRIPTION:Tutta la crew del Fanfulla lavora e mette musica a ciclo cont
+ inuo per accogliere l'anno nuovo.\n\nInfo: https://zero.eu/it/eventi/3857
+ 50-vortice-2027\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385750-vortice-2027,roma/
+END:VEVENT
+END:VCALENDAR

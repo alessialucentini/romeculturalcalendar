@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:fc0cef58d5a1@linceo
+DTSTAMP:20261227T094223Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20270214
+SUMMARY:Vent’anni
+LOCATION:Maja Arte Contemporanea\, Maja Arte Contemporanea\, Roma
+DESCRIPTION:La galleria spegne venti candeline con una mostra collettiva 
+ a cura di Daina Maja Titonel che riunisce sessanta artiste e\n\nInfo: htt
+ ps://zero.eu/it/eventi/387015-ventanni\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/387015-ventanni,roma/
+END:VEVENT
+END:VCALENDAR

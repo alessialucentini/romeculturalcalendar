@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8fde1dcb573e@linceo
+DTSTAMP:20261227T094223Z
+DTSTART:20270101T140000Z
+DTEND:20270101T160000Z
+SUMMARY:Capodarte 2027 – “Il Primo Ballo. Invasione di balli sociali 
+ in Auditorium”
+LOCATION:Auditorium Parco della Musica · Spazi vari\, Viale Pietro de Co
+ ubertin 30\, Roma
+DESCRIPTION:Danza\n\nInfo: https://www.auditorium.com/it/event/capodarte-
+ 2027-il-primo-ballo-invasione-di-balli-sociali-in-auditorium/\n\nDa Lince
+ o
+URL:https://www.auditorium.com/it/event/capodarte-2027-il-primo-ballo-inv
+ asione-di-balli-sociali-in-auditorium/
+END:VEVENT
+END:VCALENDAR

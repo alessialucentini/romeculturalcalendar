@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:88e5102f3da0@linceo
+DTSTAMP:20261227T094223Z
+DTSTART:20261230T160000Z
+DTEND:20261230T180000Z
+SUMMARY:Ritrovarsi
+LOCATION:MAXXI\, Via Guido Reni 4A\, Roma
+DESCRIPTION:attività educativa · Visite guidate gratuite · Opere dalla
+  Collezione del MAXXI\n\nInfo: https://www.maxxi.art/events/ritrovarsi-vi
+ sita-guidata-30dicembre/\n\nDa Linceo
+URL:https://www.maxxi.art/events/ritrovarsi-visita-guidata-30dicembre/
+END:VEVENT
+END:VCALENDAR

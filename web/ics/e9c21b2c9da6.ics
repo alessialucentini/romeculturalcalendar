@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e9c21b2c9da6@linceo
+DTSTAMP:20261227T094223Z
+DTSTART:20261228T133000Z
+DTEND:20261228T153000Z
+SUMMARY:L'impero dei sensi
+LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
+DESCRIPTION:Tokyo\, 1936. Il legame tra la giovane cameriera Abe Sada e K
+ ichi\, il proprietario della pensione presso cui presta servizio\, è fat
+ to di un amore totalmente dominato dai sensi. La relazione parte dall’a
+ ttrazione reciproca\, si evolve attraverso l’estasi sensuale per precip
+ itare\, nel finale\, in un baratro erotico.\n\nInfo: https://www.cinematr
+ oisi.it\n\nDa Linceo
+URL:https://www.cinematroisi.it
+END:VEVENT
+END:VCALENDAR

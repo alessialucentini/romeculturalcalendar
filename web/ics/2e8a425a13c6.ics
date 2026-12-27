@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:2e8a425a13c6@linceo
+DTSTAMP:20261227T094223Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20270214
+SUMMARY:Lorenzo Silvestri - "Forse dovevo rimanere a casa"
+LOCATION:Ermes - Ermes\, Ermes - Ermes\, Roma
+DESCRIPTION:Personale dell'artista. Opening venerdì 18 dicembre dalle 17
+ :00 alle 21:00.\n\nInfo: https://zero.eu/it/eventi/387195-lorenzo-silvest
+ ri-forse-dovevo-rimanere-a-casa\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/387195-lorenzo-silvestri-forse-dovevo-riman
+ ere-a-casa,roma/
+END:VEVENT
+END:VCALENDAR

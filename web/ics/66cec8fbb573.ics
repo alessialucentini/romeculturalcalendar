@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:66cec8fbb573@linceo
+DTSTAMP:20261227T094223Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20270207
+SUMMARY:Muller Van Severen
+LOCATION:Tim Van Laere Gallery\, Tim Van Laere Gallery\, Roma
+DESCRIPTION:Personale del duo di designer belga composto dall'artista Fie
+ n Muller e dall'architetto Hannes Van Severen.\n\nInfo: https://zero.eu/i
+ t/eventi/382705-muller-van-severen\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/382705-muller-van-severen,roma/
+END:VEVENT
+END:VCALENDAR

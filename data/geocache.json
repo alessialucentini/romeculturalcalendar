@@ -252,6 +252,7 @@
 41.8904857,
 12.4981453
 ],
+"erica ravenna|erica ravenna, roma": null,
 "ermes - ermes|ermes - ermes, roma": null,
 "esc atelier occupato|esc atelier occupato, roma": null,
 "ex elettrofonica|ex elettrofonica, roma": null,
@@ -670,6 +671,10 @@
 41.8834991,
 12.5319847
 ],
+"piazza damiano sauli|piazza damiano sauli, roma": [
+41.8620146,
+12.4886207
+],
 "piazza mincio|piazza mincio, roma": [
 41.9186934,
 12.5023843
@@ -919,6 +924,10 @@
 41.8823457,
 12.4766487
 ],
+"via raffaele majetti|via raffaele majetti, roma": [
+41.9310166,
+12.5727771
+],
 "via sannio|via sannio, roma": [
 41.8841346,
 12.5074426
@@ -970,5 +979,9 @@
 "zazie nel metró|zazie nel metró, roma": [
 41.8911016,
 12.5313104
+],
+"zic!|zic!, roma": [
+41.8616523,
+12.4864207
 ]
 }

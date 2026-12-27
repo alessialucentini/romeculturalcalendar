@@ -1,5 +1,5 @@
 {
- "run": "2026-12-20T08:56:06+00:00",
+ "run": "2026-12-27T09:42:17+00:00",
  "sources": [
   {
    "source": "roma-culture-zètema-estate-romana",
@@ -23,7 +23,7 @@
    "source": "maxxi",
    "url": "https://www.maxxi.art",
    "status": "ok",
-   "events": 41
+   "events": 53
   },
   {
    "source": "macro",
@@ -58,7 +58,7 @@
   {
    "source": "palazzo-delle-esposizioni",
    "url": "https://www.palazzoesposizioni.it",
-   "status": "errore: HTTPError: 503 Server Error: Service Unavailable for url: https://www.palazzoesposizioniroma.it/",
+   "status": "errore: SSLError: HTTPSConnectionPool(host='www.palazzoesposizioni.it', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.palazzoesposizioni.it'. (_ssl.c:1011)\")))",
    "events": 0
   },
   {
@@ -119,7 +119,7 @@
    "source": "teatro-dell-opera-di-roma",
    "url": "https://www.operaroma.it",
    "status": "ok",
-   "events": 113
+   "events": 104
   },
   {
    "source": "romaeuropa-festival",
@@ -149,7 +149,7 @@
    "source": "teatro-quirino",
    "url": "https://www.teatroquirino.it/calendario/",
    "status": "ok",
-   "events": 88
+   "events": 82
   },
   {
    "source": "teatro-biblioteca-quarticciolo",
@@ -185,13 +185,13 @@
    "source": "casa-del-cinema",
    "url": "https://www.casadelcinema.it/it/",
    "status": "ok",
-   "events": 3
+   "events": 2
   },
   {
    "source": "cinema-troisi",
    "url": "https://www.cinematroisi.it",
    "status": "ok",
-   "events": 62
+   "events": 152
   },
   {
    "source": "la-feltrinelli-eventi",
@@ -209,13 +209,13 @@
    "source": "arte-it",
    "url": "https://www.arte.it/calendario-arte/roma",
    "status": "ok",
-   "events": 73
+   "events": 76
   },
   {
    "source": "zero-roma",
    "url": "https://zero.eu/it/roma/eventi/",
    "status": "ok",
-   "events": 138
+   "events": 131
   },
   {
    "source": "romadiffusa",
@@ -227,7 +227,7 @@
    "source": "teatro-brancaccio",
    "url": "https://teatrobrancaccio.it/spettacoli/stagione-2026-2027/",
    "status": "ok",
-   "events": 159
+   "events": 155
   },
   {
    "source": "teatro-vittoria",
@@ -244,8 +244,8 @@
   {
    "source": "teatro-ghione",
    "url": "https://www.teatroghione.it/",
-   "status": "errore: HTTPError: 500 Server Error: Internal Server Error for url: https://www.teatroghione.it/spettacoli/?ical=1",
-   "events": 0
+   "status": "ok",
+   "events": 30
   }
  ]
 }

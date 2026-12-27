@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8c5982b946a0@linceo
+DTSTAMP:20261227T094223Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270410
+SUMMARY:GOLDEN SALT - PARADISE IN FLAMES LIVE TOUR
+LOCATION:Teatro Ghione
+DESCRIPTION:[vc_row][vc_column][vc_single_image image=”18316″ img_siz
+ e=”full” alignment=”center” css=””][vc_empty_space height=”
+ 55px”][/vc_column][/vc_row][vc_row][vc_column width=”1/4″ css=”.v
+ c_custom_1659605420797{margin-top: -8px !important\;}”][vc_single_image
+  image=”18315″ img_size=”full” alignment=”center” css=””]
+ [vc_empty_space height=”25px”][/vc_column][vc_column width=”3/4″]
+  GOLDEN SALT - PARADISE IN…\n\nInfo: https://www.teatroghione.it/spetta
+ coli/golden-salt-paradise-in-flames-live-tour/\n\nDa Linceo
+URL:https://www.teatroghione.it/spettacoli/golden-salt-paradise-in-flames
+ -live-tour/
+END:VEVENT
+END:VCALENDAR

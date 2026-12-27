@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:aca6446436a5@linceo
+DTSTAMP:20261227T094223Z
+DTSTART:20261227T110000Z
+DTEND:20261227T130000Z
+SUMMARY:Capodaje
+LOCATION:Piazza Damiano Sauli\, Piazza Damiano Sauli\, Roma
+DESCRIPTION:Torna la festa di fine anno del Municipio Roma VIII arriva a 
+ Garbatella con il live di Giancane (alle 18:00)\,\n\nInfo: https://zero.e
+ u/it/eventi/388152-capodaje-2026\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/388152-capodaje-2026,roma/
+END:VEVENT
+END:VCALENDAR

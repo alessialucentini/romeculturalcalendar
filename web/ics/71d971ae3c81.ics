@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:71d971ae3c81@linceo
+DTSTAMP:20261227T094223Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20270308
+SUMMARY:Pierre Coulibeuf - "Dans le miroir/dentro lo specchi"
+LOCATION:Museo di Roma in Trastevere\, Museo di Roma in Trastevere\, Roma
+DESCRIPTION:Il Museo di Roma in Trastevere ospita un progetto espositivo 
+ dedicato all’artista cineasta francese\, con fotografie e installazioni
+  video concepite\n\nInfo: https://zero.eu/it/eventi/388269-pierre-coulibe
+ uf-dans-le-miroir-dentro-lo-specchi\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/388269-pierre-coulibeuf-dans-le-miroir-dent
+ ro-lo-specchi,roma/
+END:VEVENT
+END:VCALENDAR

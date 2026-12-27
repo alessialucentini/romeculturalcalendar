@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a2c3205572d2@linceo
+DTSTAMP:20261227T094223Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20270123
+SUMMARY:Amalassunte
+LOCATION:Monitor\, Monitor\, Roma
+DESCRIPTION:La galleria Monitor chiude (e inizia) l'anno con una colletti
+ va\, con lavori di Joana Coelho\, Krizia Galfo\, Anzhelika Lebedeva\, Gio
+ rgia\n\nInfo: https://zero.eu/it/eventi/385144-amalassunte\,roma/\n\nDa L
+ inceo
+URL:https://zero.eu/it/eventi/385144-amalassunte,roma/
+END:VEVENT
+END:VCALENDAR

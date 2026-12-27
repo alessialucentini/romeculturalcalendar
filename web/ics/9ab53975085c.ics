@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9ab53975085c@linceo
+DTSTAMP:20261227T094223Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20261231
+SUMMARY:Tre giorni di buio
+LOCATION:Fanfulla 5/a\, Fanfulla 5/a\, Roma
+DESCRIPTION:Visto che il mondo non è ancora finito\, tornano i tre giorn
+ i di allenamento all'apocalisse negli spazi del Fanfulla\, con\n\nInfo: h
+ ttps://zero.eu/it/eventi/385455-tre-giorni-di-buio-2026-dicemebre\,roma/\
+ n\nDa Linceo
+URL:https://zero.eu/it/eventi/385455-tre-giorni-di-buio-2026-dicemebre,ro
+ ma/
+END:VEVENT
+END:VCALENDAR

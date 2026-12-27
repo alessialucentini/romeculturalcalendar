@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1b9afa530fb0@linceo
+DTSTAMP:20261227T094223Z
+DTSTART:20261231T223000Z
+DTEND:20270101T003000Z
+SUMMARY:Technicolor w/ ManuSol
+LOCATION:Pianeta Sonoro\, Pianeta Sonoro\, Roma
+DESCRIPTION:Torna la serata dai beat globali del Pianeta Sonoro. World ba
+ ss\, folktronica\, techno obliqua e downtempo psichedelica affidata a Mon
+ docane\,\n\nInfo: https://zero.eu/it/eventi/387592-technicolor-w-manusol-
+ dicembre-2026\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/387592-technicolor-w-manusol-dicembre-2026,
+ roma/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:35c3caed4171@linceo
+DTSTAMP:20261227T094223Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20270301
+SUMMARY:4 Stanze
+LOCATION:Erica Ravenna\, Erica Ravenna\, Roma
+DESCRIPTION:Una mostra collettiva che si snoda nei quattro ambienti della
+  galleria\, ognuno pensato come un dialogo tra artisti accostati per\n\nI
+ nfo: https://zero.eu/it/eventi/388259-4-stanze\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/388259-4-stanze,roma/
+END:VEVENT
+END:VCALENDAR

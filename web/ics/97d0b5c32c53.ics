@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:97d0b5c32c53@linceo
+DTSTAMP:20261227T094223Z
+DTSTART:20270104T225800Z
+DTEND:20270105T005800Z
+SUMMARY:Il cielo sopra Berlino
+LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
+DESCRIPTION:Due angeli\, Damiel e Cassiel\, scendono dal cielo sopra Berl
+ ino sulla città ed osservano il comportamento degli umani\, la loro disp
+ erazione\, ma non possono fare nulla per aiutarli. Alla fine Damiel\, inn
+ amoratosi di una bella trapezista dal cuore puro\, perderà la sua condiz
+ ione di angelo e resterà nella città.\n\nInfo: https://www.cinematroisi
+ .it\n\nDa Linceo
+URL:https://www.cinematroisi.it
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ffcea72ca170@linceo
+DTSTAMP:20261227T094223Z
+DTSTART:20270116T190000Z
+DTEND:20270116T210000Z
+SUMMARY:Eugenio Bennato
+LOCATION:Auditorium Parco della Musica · Sala Petrassi\, Viale Pietro de
+  Coubertin 30\, Roma
+DESCRIPTION:World\n\nInfo: https://www.auditorium.com/it/event/eugenio-be
+ nnato-5/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/eugenio-bennato-5/
+END:VEVENT
+END:VCALENDAR

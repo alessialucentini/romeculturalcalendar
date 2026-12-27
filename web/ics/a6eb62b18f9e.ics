@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a6eb62b18f9e@linceo
+DTSTAMP:20261227T094223Z
+DTSTART:20270108T190000Z
+DTEND:20270108T210000Z
+SUMMARY:Luca Barbarossa – “Pepita Live Club”
+LOCATION:Auditorium Parco della Musica · Teatro Studio Borgna\, Viale Pi
+ etro de Coubertin 30\, Roma
+DESCRIPTION:D'autore\n\nInfo: https://www.auditorium.com/it/event/luca-ba
+ rbarossa-pepita-live-club-7/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/luca-barbarossa-pepita-live-club-
+ 7/
+END:VEVENT
+END:VCALENDAR

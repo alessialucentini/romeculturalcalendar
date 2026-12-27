@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:764281e227f4@linceo
+DTSTAMP:20261227T094223Z
+DTSTART:20261230T210000Z
+DTEND:20261230T230000Z
+SUMMARY:IL PERO
+LOCATION:30Formiche\, 30Formiche\, Roma
+DESCRIPTION:Per l'ultimo concerto dell'anno il Trenta Formiche ospita il 
+ progetto sperimentale del batterista underground italiano Michael Pancher
+ \, attivo dai primi\n\nInfo: https://zero.eu/it/eventi/386195-il-pero\,ro
+ ma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/386195-il-pero,roma/
+END:VEVENT
+END:VCALENDAR

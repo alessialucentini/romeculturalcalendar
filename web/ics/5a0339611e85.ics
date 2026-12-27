@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5a0339611e85@linceo
+DTSTAMP:20261227T094223Z
+DTSTART:20270101T180000Z
+DTEND:20270101T200000Z
+SUMMARY:The Beginning
+LOCATION:Circolo degli Illuminati\, Circolo degli Illuminati\, Roma
+DESCRIPTION:Circolo dei Cerchi\, Resistance is Techno\, Blaze* e Circolo 
+ degli Illuminati uniscono le forze per accogliere il nuovo anno con\n\nIn
+ fo: https://zero.eu/it/eventi/387853-the-beginning\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/387853-the-beginning,roma/
+END:VEVENT
+END:VCALENDAR

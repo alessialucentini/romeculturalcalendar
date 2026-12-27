@@ -5,19 +5,19 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:80f496764612@linceo
-DTSTAMP:20261220T085618Z
+DTSTAMP:20261227T094223Z
 DTSTART;VALUE=DATE:20270126
 DTEND;VALUE=DATE:20270127
 SUMMARY:SAN COSTANZO SHOW AMICI DI MIAZIA
 LOCATION:Teatro Ghione
 DESCRIPTION:[vc_row][vc_column css=”.vc_custom_1659605420797{margin-top
- : -8px !important\;}”] SAN COSTANZO SHOW AMICI DI MIAZIA [vc_empty_spac
- e height=”15px”] 26 gennaio 2027 ore 20:30 [vc_empty_space height=”
- 15px”][vc_column_text][/vc_column_text][vc_empty_space height=”15px
- ”][/vc_column][/vc_row][vc_row css_animation=”bounceIn”][vc_column 
- css=”.vc_custom_1659605420797{margin-top: -8px !important\;}”][vc_emp
- t…\n\nInfo: https://www.teatroghione.it/spettacoli/san-costanzo-show-am
- ici-di-miazia/\n\nDa Linceo
+ : -8px !important\;}”][vc_raw_html css=””]JTVCZXNzX2dyaWQlMjBhbGlhc
+ yUzRCUyMmdyaWQtNzclMjIlNUQlNUIlMkZlc3NfZ3JpZCU1RA==[/vc_raw_html] SAN COS
+ TANZO SHOW AMICI DI MIAZIA [vc_empty_space height=”15px”] 26 gennaio 
+ 2027 ore 20:30 [vc_empty_space height=”15px”][vc_column_text][/vc_col
+ umn_text][vc_empty_space height=”15px”][/vc_column][/vc_row][vc…\n\
+ nInfo: https://www.teatroghione.it/spettacoli/san-costanzo-show-amici-di-
+ miazia/\n\nDa Linceo
 URL:https://www.teatroghione.it/spettacoli/san-costanzo-show-amici-di-mia
  zia/
 END:VEVENT

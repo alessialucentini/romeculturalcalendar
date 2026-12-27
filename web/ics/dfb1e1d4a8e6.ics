@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:dfb1e1d4a8e6@linceo
+DTSTAMP:20261227T094223Z
+DTSTART:20261227T180000Z
+DTEND:20261227T200000Z
+SUMMARY:This Is Not A Deja Vù by Merende
+LOCATION:30Formiche\, 30Formiche\, Roma
+DESCRIPTION:Dopo la chiusura forzata dell'Angelo Mai\, Merende torna riba
+ dire l'importanza della tutela degli spazi culturali vitali della città.
+  No line-up\,\n\nInfo: https://zero.eu/it/eventi/388448-this-is-not-a-dej
+ a-vu-by-merende\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/388448-this-is-not-a-deja-vu-by-merende,rom
+ a/
+END:VEVENT
+END:VCALENDAR

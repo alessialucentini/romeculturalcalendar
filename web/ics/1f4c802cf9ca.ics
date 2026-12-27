@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1f4c802cf9ca@linceo
+DTSTAMP:20261227T094223Z
+DTSTART:20261231T225800Z
+DTEND:20270101T005800Z
+SUMMARY:ALTA FEDELTA'
+LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
+DESCRIPTION:Rob Gordon\, proprietario a Chicago del Championship Vinyl\, 
+ anomalo negozio di dischi pop\, è scaricato dall'amata Laura. L'abbandon
+ o lo porta a un bilancio dei suoi fallimenti sentimentali\, e a crescere.
+  Dal romanzo (1995) di Nick Hornby\, sceneggiato in quattro tra cui J. Cu
+ sack\, anche coproduttore. Strutturata su monologhi spiritosi e un po' au
+ tolesionistici\, detti dal protagonista guardando in m…\n\nInfo: https:
+ //www.cinematroisi.it\n\nDa Linceo
+URL:https://www.cinematroisi.it
+END:VEVENT
+END:VCALENDAR

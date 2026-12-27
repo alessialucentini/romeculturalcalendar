@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:324a26c84fdc@linceo
+DTSTAMP:20261227T094223Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20270308
+SUMMARY:Valentina Vannicola - "Amore mio"
+LOCATION:Museo di Roma in Trastevere\, Museo di Roma in Trastevere\, Roma
+DESCRIPTION:In mostra i risultati del laboratorio fotograrico partecipato
+  portato avanti dall'artista insieme alle donne rom dell’insediamento d
+ i Salone.\n\nInfo: https://zero.eu/it/eventi/385605-valentina-vannicola-a
+ more-mio\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385605-valentina-vannicola-amore-mio,roma/
+END:VEVENT
+END:VCALENDAR

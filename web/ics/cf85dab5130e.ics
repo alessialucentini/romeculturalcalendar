@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cf85dab5130e@linceo
+DTSTAMP:20261227T094223Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20270131
+SUMMARY:Ana Neifeld - "To Bow with the Rainbow"
+LOCATION:Richter Fine Art\, Richter Fine Art\, Roma
+DESCRIPTION:Prima personale in Italia e in galleria per l'artista di Oakl
+ and. In mostra una selezione di dipinti realizzati negli ultimi\n\nInfo: 
+ https://zero.eu/it/eventi/385255-ana-neifeld-to-bow-with-the-rainbow\,rom
+ a/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/385255-ana-neifeld-to-bow-with-the-rainbow,
+ roma/
+END:VEVENT
+END:VCALENDAR

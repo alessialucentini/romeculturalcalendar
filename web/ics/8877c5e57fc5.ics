@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8877c5e57fc5@linceo
+DTSTAMP:20261227T094223Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20270123
+SUMMARY:Isabelle Zetterström - "Unto the Unnamed Veil"
+LOCATION:Monti8\, Monti8\, Roma
+DESCRIPTION:Primo solo show in galleria dell'artista anglo-svedese. In mo
+ stra un nuovo corpus di dipinti\, affiancati da opere su carta e\n\nInfo:
+  https://zero.eu/it/eventi/385265-isabelle-zetterstrom\,roma/\n\nDa Lince
+ o
+URL:https://zero.eu/it/eventi/385265-isabelle-zetterstrom,roma/
+END:VEVENT
+END:VCALENDAR

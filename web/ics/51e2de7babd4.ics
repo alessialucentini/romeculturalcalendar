@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:51e2de7babd4@linceo
+DTSTAMP:20261227T094223Z
+DTSTART:20270106T100000Z
+DTEND:20270106T120000Z
+SUMMARY:Nel salotto della Regina
+LOCATION:Auditorium Parco della Musica\, Viale Pietro de Coubertin 30\, R
+ oma
+DESCRIPTION:Classica | Rassegne\n\nInfo: https://santacecilia.it/concerto
+ /margherita-la-regina-musicista-concerto/?replica=1881\n\nDa Linceo
+URL:https://santacecilia.it/concerto/margherita-la-regina-musicista-conce
+ rto/?replica=1881
+END:VEVENT
+END:VCALENDAR

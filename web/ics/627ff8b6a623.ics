@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:627ff8b6a623@linceo
+DTSTAMP:20261227T094223Z
+DTSTART:20270105T200000Z
+DTEND:20270105T220000Z
+SUMMARY:Coward
+LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
+DESCRIPTION:Un dramma ambientato nelle trincee della prima guerra mondial
+ e\, dove un giovane soldato trova un gruppo di uomini che\, attraverso il
+  teatro\, cercano di creare un fragile spazio di libertà.\n\nInfo: https
+ ://www.cinematroisi.it\n\nDa Linceo
+URL:https://www.cinematroisi.it
+END:VEVENT
+END:VCALENDAR

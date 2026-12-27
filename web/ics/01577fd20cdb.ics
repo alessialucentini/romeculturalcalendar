@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:01577fd20cdb@linceo
+DTSTAMP:20261227T094223Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20270416
+SUMMARY:Negotivm\, Roma e il mercato del mondo
+LOCATION:Roma luoghi vari\, Roma luoghi vari\, Roma
+DESCRIPTION:Otre 500 opere\, tre sedi espositive ((MUCIV\, Castel Sant’
+ Angelo\, Parco Archeologico di Ostia Antica) e grandi prestiti internazio
+ nali raccontano l’economia\n\nInfo: https://zero.eu/it/eventi/388277-ne
+ gotivm-roma-e-il-mercato-del-mondo\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/388277-negotivm-roma-e-il-mercato-del-mondo
+ ,roma/
+END:VEVENT
+END:VCALENDAR

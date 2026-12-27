@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0fc8ed090d12@linceo
+DTSTAMP:20261227T094223Z
+DTSTART:20270109T170000Z
+DTEND:20270109T190000Z
+SUMMARY:Riccardo Minasi / Beethoven “Eroica”
+LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia\, Viale Piet
+ ro de Coubertin 30\, Roma
+DESCRIPTION:Classica | Rassegne\n\nInfo: https://santacecilia.it/concerto
+ /riccardo-minasi-beethoven-eroica/?replica=1690\n\nDa Linceo
+URL:https://santacecilia.it/concerto/riccardo-minasi-beethoven-eroica/?re
+ plica=1690
+END:VEVENT
+END:VCALENDAR

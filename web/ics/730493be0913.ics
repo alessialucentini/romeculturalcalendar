@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:730493be0913@linceo
+DTSTAMP:20261227T094223Z
+DTSTART:20270102T123000Z
+DTEND:20270102T143000Z
+SUMMARY:Werwulf
+LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
+DESCRIPTION:Ambientata nell'Inghilterra del XIII secolo\, la storia si co
+ ncentra sugli abitanti dei villaggi locali perseguitati da una creatura m
+ isteriosa. Mentre gli attacchi continuano\, l'antico folklore e la supers
+ tizione sanguinano in una realtà terrificante. Sebbene i dettagli uffici
+ ali della trama siano scarsi\, il film sarà una versione storica del mit
+ o del lupo mannaro.\n\nInfo: https://www.cinematroisi.it\n\nDa Linceo
+URL:https://www.cinematroisi.it
+END:VEVENT
+END:VCALENDAR

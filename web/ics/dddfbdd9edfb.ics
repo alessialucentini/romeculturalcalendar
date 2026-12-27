@@ -5,12 +5,12 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:dddfbdd9edfb@linceo
-DTSTAMP:20261220T085618Z
+DTSTAMP:20261227T094223Z
 DTSTART:20270225T170000Z
 DTEND:20270225T190000Z
 SUMMARY:Matta-Clark in Italia
 LOCATION:MAXXI\, Via Guido Reni 4A\, Roma
-DESCRIPTION:evento · tavola rotonda · Milano\, gli anni Settanta\n\nInf
+DESCRIPTION:evento · Tavola rotonda · Milano\, gli anni Settanta\n\nInf
  o: https://www.maxxi.art/events/matta-clark-in-italia/\n\nDa Linceo
 URL:https://www.maxxi.art/events/matta-clark-in-italia/
 END:VEVENT

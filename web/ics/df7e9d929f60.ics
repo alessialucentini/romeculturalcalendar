@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:df7e9d929f60@linceo
+DTSTAMP:20261227T094223Z
+DTSTART:20270110T190000Z
+DTEND:20270110T210000Z
+SUMMARY:Lezioni di Arte. Lectio magistralis inaugurale. Massimo Osanna 
+ – “Le strade di Roma: come nasce un paesaggio culturale”
+LOCATION:Auditorium Parco della Musica · Sala Petrassi\, Viale Pietro de
+  Coubertin 30\, Roma
+DESCRIPTION:Lezioni | Rassegne\n\nInfo: https://www.auditorium.com/it/eve
+ nt/lezioni-di-arte-lectio-magistralis-inaugurale-massimo-osanna-la-strade
+ -di-roma-come-nasce-un-paesaggio-culturale/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/lezioni-di-arte-lectio-magistrali
+ s-inaugurale-massimo-osanna-la-strade-di-roma-come-nasce-un-paesaggio-cul
+ turale/
+END:VEVENT
+END:VCALENDAR

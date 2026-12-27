@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:07580e99d1aa@linceo
+DTSTAMP:20261227T094223Z
+DTSTART:20261228T103000Z
+DTEND:20261228T123000Z
+SUMMARY:Gordon Matta-Clark
+LOCATION:MAXXI\, Via Guido Reni 4A\, Roma
+DESCRIPTION:attività educativa · Visite guidate gratuite · Not the Wor
+ k... The Worker\n\nInfo: https://www.maxxi.art/events/gordon-matta-clark-
+ visita-guidata-28dicembre/\n\nDa Linceo
+URL:https://www.maxxi.art/events/gordon-matta-clark-visita-guidata-28dice
+ mbre/
+END:VEVENT
+END:VCALENDAR

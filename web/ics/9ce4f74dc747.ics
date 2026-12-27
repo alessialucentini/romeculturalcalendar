@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9ce4f74dc747@linceo
+DTSTAMP:20261227T094223Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20270503
+SUMMARY:Quasi familiare
+LOCATION:MACRO\, MACRO\, Roma
+DESCRIPTION:Un progetto che mette in dialogo l’approccio al design di M
+ artino Gamper e il lavoro scultoreo di Francis Upritchard\, per\n\nInfo: 
+ https://zero.eu/it/eventi/386345-quasi-familiare\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/386345-quasi-familiare,roma/
+END:VEVENT
+END:VCALENDAR

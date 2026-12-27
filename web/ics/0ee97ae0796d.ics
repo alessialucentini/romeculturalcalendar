@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0ee97ae0796d@linceo
+DTSTAMP:20261227T094223Z
+DTSTART:20270115T173000Z
+DTEND:20270115T193000Z
+SUMMARY:Spirito Classico – Daniele Spini
+LOCATION:Auditorium Parco della Musica · Spazio Risonanze\, Viale Pietro
+  de Coubertin 30\, Roma
+DESCRIPTION:Classica | Rassegne\n\nInfo: https://santacecilia.it/concerto
+ /spirito-classico-daniele-spini-3/?replica=1852\n\nDa Linceo
+URL:https://santacecilia.it/concerto/spirito-classico-daniele-spini-3/?re
+ plica=1852
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e3667cab8475@linceo
+DTSTAMP:20261227T094223Z
+DTSTART:20270117T163000Z
+DTEND:20270117T183000Z
+SUMMARY:Dialoghi sulla Costituzione 2027 – “Scuola e merito”
+LOCATION:Auditorium Parco della Musica · Teatro Studio Borgna\, Viale Pi
+ etro de Coubertin 30\, Roma
+DESCRIPTION:Lezioni | Rassegne\n\nInfo: https://www.auditorium.com/it/eve
+ nt/dialoghi-sulla-costituzione-2027-scuola-e-merito/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/dialoghi-sulla-costituzione-2027-
+ scuola-e-merito/
+END:VEVENT
+END:VCALENDAR

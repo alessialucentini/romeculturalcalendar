@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d46c25507dc4@linceo
+DTSTAMP:20261227T094223Z
+DTSTART:20270117T100000Z
+DTEND:20270117T120000Z
+SUMMARY:Lezioni di Storia – Massimo Bucciantini\, “Dialogo sopra i du
+ e massimi sistemi del mondo di Galileo Galilei: il potere della scienza
+ ”
+LOCATION:Auditorium Parco della Musica · Sala Sinopoli\, Viale Pietro de
+  Coubertin 30\, Roma
+DESCRIPTION:Incontri | Rassegne\n\nInfo: https://www.auditorium.com/it/ev
+ ent/lezioni-di-storia-massimo-bucciantini-dialogo-sopra-i-due-massimi-sis
+ temi-del-mondo-di-galileo-galilei-il-potere-della-scienza/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/lezioni-di-storia-massimo-buccian
+ tini-dialogo-sopra-i-due-massimi-sistemi-del-mondo-di-galileo-galilei-il-
+ potere-della-scienza/
+END:VEVENT
+END:VCALENDAR

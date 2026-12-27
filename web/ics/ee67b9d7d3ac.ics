@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ee67b9d7d3ac@linceo
+DTSTAMP:20261227T094223Z
+DTSTART:20261231T133000Z
+DTEND:20261231T153000Z
+SUMMARY:Sophie Calle
+LOCATION:MAXXI\, Via Guido Reni 4A\, Roma
+DESCRIPTION:attività educativa · Visite guidate gratuite · Matrimoni\,
+  Rotture e Funerali inclusi\n\nInfo: https://www.maxxi.art/events/sophie-
+ calle-visita-guidata-31dicembre/\n\nDa Linceo
+URL:https://www.maxxi.art/events/sophie-calle-visita-guidata-31dicembre/
+END:VEVENT
+END:VCALENDAR

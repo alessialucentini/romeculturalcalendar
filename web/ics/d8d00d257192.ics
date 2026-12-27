@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:d8d00d257192@linceo
+DTSTAMP:20261227T094223Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270617
+SUMMARY:Inaudite
+LOCATION:Teatro di Roma · Teatro India Teatro Torlonia
+DESCRIPTION:Info: https://www.teatrodiroma.net/spettacoli/il-teatro-e-vit
+ a-la-stagione-2026-2027-del-teatro-di-roma/teatro-india/inaudite/\n\nDa L
+ inceo
+URL:https://www.teatrodiroma.net/spettacoli/il-teatro-e-vita-la-stagione-
+ 2026-2027-del-teatro-di-roma/teatro-india/inaudite/
+END:VEVENT
+END:VCALENDAR

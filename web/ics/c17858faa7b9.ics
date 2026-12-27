@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c17858faa7b9@linceo
+DTSTAMP:20261227T094223Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:Roma Capodarte
+LOCATION:Roma luoghi vari\, Roma luoghi vari\, Roma
+DESCRIPTION:Il sistema culturale di Roma apre eccezionalmente a Capodanno
+ \, con mostre\, incontri\, concerti\, proiezioni\, spettacoli e moltissim
+ i eventi gratuiti. Tra\n\nInfo: https://zero.eu/it/eventi/388419-roma-cap
+ odarte-2027\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/388419-roma-capodarte-2027,roma/
+END:VEVENT
+END:VCALENDAR

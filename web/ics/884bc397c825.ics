@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:884bc397c825@linceo
+DTSTAMP:20261227T094223Z
+DTSTART:20270117T100000Z
+DTEND:20270117T120000Z
+SUMMARY:Nicola Piovani – “Fotogrammi musicali. Com’è cambiato negl
+ i anni il ruolo della musica nel cinema”
+LOCATION:Auditorium Parco della Musica · Sala Petrassi\, Viale Pietro de
+  Coubertin 30\, Roma
+DESCRIPTION:Incontri | Rassegne\n\nInfo: https://www.auditorium.com/it/ev
+ ent/nicola-piovani-spigolature-musicali-racconti-riflessioni-e-dialoghi-s
+ u-costumi-e-malcostumi-della-musica/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/nicola-piovani-spigolature-musica
+ li-racconti-riflessioni-e-dialoghi-su-costumi-e-malcostumi-della-musica/
+END:VEVENT
+END:VCALENDAR

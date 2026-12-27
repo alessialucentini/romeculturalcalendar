@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c333e1a0d1da@linceo
+DTSTAMP:20261227T094223Z
+DTSTART:20270102T225900Z
+DTEND:20270103T005900Z
+SUMMARY:La grande abbuffata
+LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
+DESCRIPTION:Quattro amici amanti del convivio\, Ugo\, Marcello\, Philippe
+  e Michel si riuniscono nella villa di Philippe\, dove un tempo soggiorn
+ ò Boileau. Nelle loro intenzioni c'è il tentativo di un 'suicidio gastr
+ onomico'\, i quattro infatti decidono di cucinare prelibatissime pietanze
+  e mangiarne senza mai smettere\, fino a morire di indigestione. Durante 
+ l'immensa abbuffata\, ospitano tre prostitute ed una mae…\n\nInfo: http
+ s://www.cinematroisi.it\n\nDa Linceo
+URL:https://www.cinematroisi.it
+END:VEVENT
+END:VCALENDAR

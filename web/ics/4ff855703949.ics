@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4ff855703949@linceo
+DTSTAMP:20261227T094223Z
+DTSTART:20270126T173000Z
+DTEND:20270126T193000Z
+SUMMARY:IO BALLO DA SOLA (STEALING BEAUTY)
+LOCATION:Cinema Troisi\, Via Girolamo Induno 1\, 00153\, Roma
+DESCRIPTION:Orfana di madre\, la diciottenne Lucy è mandata dal padre in
+  Italia per una vacanza estiva\, ospite di una coppia di inglesi che abit
+ ano in una villa di Gaiole in Chianti (Siena). Alla fine del soggiorno Lu
+ cy avrà avuto felicemente la sua prima esperienza sessuale e scoperto se
+ nza traumi l'identità del proprio padre biologico.\n\nInfo: https://www.
+ cinematroisi.it\n\nDa Linceo
+URL:https://www.cinematroisi.it
+END:VEVENT
+END:VCALENDAR

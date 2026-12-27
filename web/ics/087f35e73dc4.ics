@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:087f35e73dc4@linceo
+DTSTAMP:20261227T094223Z
+DTSTART;VALUE=DATE:20261222
+DTEND;VALUE=DATE:20270308
+SUMMARY:Pierre Coulibeuf - Dans le miroir/dentro lo specchio
+LOCATION:Museo di Roma in Trastevere\, Museo di Roma in Trastevere\, Roma
+DESCRIPTION:Dal 23 dicembre il Museo di Roma in Trastevere ospita Pierre 
+ Coulibeuf - Dans le miroir/dentro lo specchio\, un progetto espositivo de
+ di\n\nInfo: https://www.arte.it/calendario-arte/roma/mostra-pierre-coulib
+ euf-dans-le-miroir-dentro-lo-specchio-105113\n\nDa Linceo
+URL:https://www.arte.it/calendario-arte/roma/mostra-pierre-coulibeuf-dans
+ -le-miroir-dentro-lo-specchio-105113
+END:VEVENT
+END:VCALENDAR

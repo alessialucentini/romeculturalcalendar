@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:76b8201f3ca2@linceo
+DTSTAMP:20261227T094223Z
+DTSTART:20270106T153000Z
+DTEND:20270106T173000Z
+SUMMARY:Le avventure del Drago Arturo
+LOCATION:MAXXI\, Via Guido Reni 4A\, Roma
+DESCRIPTION:attività educativa · MAXXI in famiglia\n\nInfo: https://www
+ .maxxi.art/events/le-avventure-del-drago-arturo-6gennaio/\n\nDa Linceo
+URL:https://www.maxxi.art/events/le-avventure-del-drago-arturo-6gennaio/
+END:VEVENT
+END:VCALENDAR

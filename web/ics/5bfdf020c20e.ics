@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5bfdf020c20e@linceo
+DTSTAMP:20261227T094223Z
+DTSTART;VALUE=DATE:20261227
+DTEND;VALUE=DATE:20270104
+SUMMARY:Niccolò Fettarappa - "La sparanoia"
+LOCATION:Spazio Diamante\, Spazio Diamante\, Roma
+DESCRIPTION:L'autore e attore romano classe '96 porta in scena la voglia 
+ di rivoluzione (dal divano) di un'intera generazione. Un testo\n\nInfo: h
+ ttps://zero.eu/it/eventi/384681-niccolo-fettarappa-la-sparanoia-spazio-di
+ amante-2026\,roma/\n\nDa Linceo
+URL:https://zero.eu/it/eventi/384681-niccolo-fettarappa-la-sparanoia-spaz
+ io-diamante-2026,roma/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7df17e74f921@linceo
+DTSTAMP:20261227T094223Z
+DTSTART:20270115T190000Z
+DTEND:20270115T210000Z
+SUMMARY:Beethoven / Guggeis / Khachatryan
+LOCATION:Auditorium Parco della Musica · Sala Santa Cecilia\, Viale Piet
+ ro de Coubertin 30\, Roma
+DESCRIPTION:Classica | Rassegne\n\nInfo: https://santacecilia.it/concerto
+ /beethoven-guggeis-khachatryan/?replica=1692\n\nDa Linceo
+URL:https://santacecilia.it/concerto/beethoven-guggeis-khachatryan/?repli
+ ca=1692
+END:VEVENT
+END:VCALENDAR

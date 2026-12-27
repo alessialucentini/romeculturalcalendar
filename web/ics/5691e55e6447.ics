@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5691e55e6447@linceo
+DTSTAMP:20261227T094223Z
+DTSTART:20270121T173000Z
+DTEND:20270121T193000Z
+SUMMARY:À tout prix. Conversazioni sul collezionare
+LOCATION:MAXXI\, Via Guido Reni 4A\, Roma
+DESCRIPTION:evento · Talk · di Ilaria Bollati e Marta Spanevello\n\nInf
+ o: https://www.maxxi.art/events/a-tout-prix-conversazioni-sul-collezionar
+ e/\n\nDa Linceo
+URL:https://www.maxxi.art/events/a-tout-prix-conversazioni-sul-colleziona
+ re/
+END:VEVENT
+END:VCALENDAR

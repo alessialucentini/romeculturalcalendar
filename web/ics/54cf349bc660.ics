@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Linceo//Roma//IT
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:54cf349bc660@linceo
+DTSTAMP:20261227T094223Z
+DTSTART:20270114T183000Z
+DTEND:20270114T203000Z
+SUMMARY:Lezioni di Letteratura – Giancarlo De Cataldo. “Raccontare il
+  male. Due secoli in giallo”
+LOCATION:Auditorium Parco della Musica · Teatro Studio Borgna\, Viale Pi
+ etro de Coubertin 30\, Roma
+DESCRIPTION:Lezioni | Rassegne\n\nInfo: https://www.auditorium.com/it/eve
+ nt/lezioni-di-letteratura-giancarlo-de-cataldo-raccontare-il-male-due-sec
+ oli-in-giallo/\n\nDa Linceo
+URL:https://www.auditorium.com/it/event/lezioni-di-letteratura-giancarlo-
+ de-cataldo-raccontare-il-male-due-secoli-in-giallo/
+END:VEVENT
+END:VCALENDAR
